@@ -100,12 +100,12 @@ Remove the washers and nuts from the potentiometers and set them aside for now.
 
 Use a pair of needle nose pliers to break the small locating tabs off each potentiometer. (Leaving these tabs in place would stop the potentiometers from sitting flush against the enclosure.)
 
-Place the 3 clear plastic pot covers on 3 of the 10K pots. These pots will be soldered into the POT4, POT5, and POT6 positions on the PCB. The pot covers keep the backs of the pots from shorting on the back of the PCB.
+Place the 3 clear plastic pot covers on 3 of the 10K pots. These pots will be soldered into the _POT4_, _POT5_, and _POT6_ positions on the PCB. The pot covers keep the backs of the pots from shorting on the back of the PCB.
 
 ![pot456-pads](https://github.com/user-attachments/assets/8cacf50e-cabe-439f-8e43-5b42a6546e0c)  
 *Solder pads for pots 4, 5, and 6*
 
-With the masked enclosure face-up, insert the 3 pots into the corresponding KNOB 4, KNOB 5, and KNOB 6 enclosure holes with the solder pins facing up and oriented toward the bottom of the enclosure (where the foot switch holes are). Place the PCB over the pins so that all 9 pins come through the pads. Solder each pin while keeping the PCB level.
+With the masked enclosure face-up, insert the 3 pots into the corresponding _KNOB 4_, _KNOB 5_, and _KNOB 6_ enclosure holes with the solder pins facing up and oriented toward the bottom of the enclosure (where the foot switch holes are). Place the PCB over the pins so that all 9 pins come through the pads. Solder each pin while keeping the PCB level.
 
 ![pots456](https://github.com/user-attachments/assets/8a363f87-74bd-4e3a-a423-55a8e902a012)  
 *Orient the pots like this*
@@ -115,7 +115,7 @@ With the masked enclosure face-up, insert the 3 pots into the corresponding KNOB
 
 You’ll be using this jig technique for much of the rest of the build.
 
-Now, repeat the process with the remaining 3 pots, but insert them into the KNOB 1, KNOB 2, and KNOB 3 enclosure holes. Position the PCB so the pins come through the POT 1, POT2, and POT 3 pads. Solder each pin while keeping the PCB level.
+Now, repeat the process with the remaining 3 pots, but insert them into the _KNOB 1_, _KNOB 2_, and _KNOB 3_ enclosure holes. Position the PCB so the pins come through the _POT1_, _POT2_, and _POT3_ pads. Solder each pin while keeping the PCB level.
 
 ![allpots-pcb](https://github.com/user-attachments/assets/8fd7670a-fd74-40d9-8a5d-7e07c3c3e168)  
 *Solder pads for pots 1, 2, and 3*
@@ -124,22 +124,22 @@ Now, repeat the process with the remaining 3 pots, but insert them into the KNOB
 
 Remove all of the washers and nuts from from the toggle switches. Put a nut back on each toggle switch and tighten it all the way to the switch body. The interior lock washer and tabbed finish washer are optional (we usually discard them).
        
-Place the 3 switches into the corresponding SWITCH 1, SWITCH 2, and SWITCH 3 enclosure holes with the solder lugs up and oriented vertically. Ensure the writing on the side of the switches is consistent: the ON-OFF-ON writing should be facing the same direction on all 3 switches.
+Place the 3 switches into the corresponding _SWITCH 1_, _SWITCH 2_, and _SWITCH 3_ enclosure holes with the solder lugs up and oriented vertically. Ensure the writing on the side of the switches is consistent: the ON-OFF-ON writing should be facing the same direction on all 3 switches.
 
-Place the PCB on the switches so all 9 solder lugs come through the corresponding SWITCH 1, SWITCH 2, and SWITCH 3 pads on the PCB.
+Place the PCB on the switches so all 9 solder lugs come through the corresponding _SW_1_, _SW_2_, and _SW_3_ pads on the PCB.
 
-Be ready to feed a healthy dose of solder as you solder a lug on SWITCH 1. Then solder a lug on SWITCH 2. Then SWITCH 3, and so on. The idea is to round-robin the operation so you don’t overheat a switch. Repeat until all 9 lugs are soldered.
+Be ready to feed a healthy dose of solder as you solder a lug on _SW_1_. Then solder a lug on _SW_2_. Then _SW_3_, and repeat the sequence on different lugs. The idea is to round-robin the operation so you don’t overheat a switch. Repeat until all 9 lugs are soldered.
 
 If you hold the soldering iron to a lug for more than 2-3 seconds, it’s a good idea to take a break from that switch and wait a moment or two before returning to it. We don’t want to smell melting epoxy!
 
 #### 5. Solder the 2” 4-pin ribbon cables (x2)
        
-Remove the pre-scored insulation from one end of each of the 2” 4-pin ribbon cables. From the backside of the PCB, insert the pins of one ribbon cable through the IN 9V GND OUT pads so the wires protrude out the top of the PCB. The cable is stiff enough to act like a kickstand and hold the PCB up. Solder the 4 wires on the face of the PCB. In the picture below, you can see that the solder is on the top side of the PCB. 
+Remove the pre-scored insulation from one end of each of the 2” 4-pin ribbon cables. From the backside of the PCB, insert the pins of one ribbon cable through the _IN 9V GND OUT_ pads so the wires protrude out the top of the PCB. The cable is stiff enough to act like a kickstand and hold the PCB up. Solder the 4 wires on the face of the PCB. In the picture below, you can see that the solder is on the top side of the PCB. 
 
 ![from-back-cables](https://github.com/user-attachments/assets/0f878e40-2d2c-4187-9c06-7c4080c8c8b6)  
 *A finished main PCB*
 
-Repeat the process with the other ribbon cable, but use the LED2 LED1 FSW2 FSW1 pads.
+Repeat the process with the other ribbon cable, but use the _LED2 LED1 FSW2 FSW1_ pads.
 
 Set the assembled main PCB aside and move on to the switching and LED PCB.
 
@@ -152,7 +152,7 @@ Set the assembled main PCB aside and move on to the switching and LED PCB.
 
 Remove the washers and nuts from both momentary foot switches. Put a nut back on each foot switch and tighten it until about 3-4mm remain between the nut and switch body. This measurement isn’t critical, but it helps to keep the foot switches from sticking up too high on the face of the pedal. Discard the white nylon washers and set the other hardware aside for later.
 
-Insert the foot switches into the corresponding FOOTSWITCH 1 and FOOTSWITCH 2 enclosure holes with the solder lugs sticking up and the switches oriented with the curved end facing out and the straight end facing in. (The back of the PCB indicates this orientation, but remember that this is the BACK of the PCB and you will be soldering on the TOP like the image below!)
+Insert the foot switches into the corresponding _FOOTSWITCH 1_ and _FOOTSWITCH 2_ enclosure holes with the solder lugs sticking up and the switches oriented with the curved end facing out and the straight end facing in. (The back of the PCB indicates this orientation, but remember that this is the BACK of the PCB and you will be soldering on the TOP like the image below!)
 
 ![fw-pcb](https://github.com/user-attachments/assets/43ea6262-08b1-46b3-b060-2ffb43fab377)  
 *A completed Switching & LED PCB*
