@@ -205,9 +205,9 @@ A finished I/O PCB can be seen at the top of the following image.
 
 There are several ways to do this using the enclosure as a jig (be creative), but a helping hand tool might be the easiest. Use the method that is most comfortable for you.
 
-The I/O PCB is connected to the Switching & LED PCB by mating the 3.5” ribbon cable between the centered IN 9V GND OUT pads on each PCB.
+The I/O PCB is connected to the Switching & LED PCB by mating the 3.5” ribbon cable between the centered _IN 9V GND OUT_ pads on each PCB.
 
-The Main PCB is connected to the Switching & LED PCB by mating the 2” ribbon cables between the right LED2 LED1 FSW2 FSW1 pads on each PCB, and then the left IN 9V GND OUT and FX_1 9V GND FX_O pads.
+The Main PCB is connected to the Switching & LED PCB by mating the 2” ribbon cables between the right _LED2 LED1 FSW2 FSW1_ pads on each PCB, and then the left _IN 9V GND OUT_ and _FX_1 9V GND FX_O_ pads.
 
 This is all very confusing to read (and hard to explain). It’s probably best conveyed with a picture.
 
