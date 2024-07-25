@@ -146,7 +146,7 @@ Set the assembled main PCB aside and move on to the switching and LED PCB.
 ### Assemble the switching and LED PCB
 
 ![sw-led-pcb](https://github.com/user-attachments/assets/82d9372b-1bd3-48ba-aa75-f699da1b5590)  
-*Hothouse Switching & LED PCB
+*Hothouse Switching & LED PCB*
 
 #### 1. Solder the foot switches (x2)
 
@@ -251,7 +251,7 @@ You’re just about done!
 
 Congratulations! You’re ready to use your Hothouse.
 
-Some usage tips:
-* It’s highly recommended that you use the ST LINK V3 MINI Debugger with the Hothouse. This allows you to flash and debug the Daisy Seed while leaving it in the enclosure. The debugger’s flat ribbon cable rests underneath the enclosure (with the back off!) while the Hothouse sits on your work surface. Access to the JTAG header is not obstructed.
+### Some usage tips
+* It’s highly recommended that you use the [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) with the Hothouse. This allows you to flash and debug the Daisy Seed while leaving it in the enclosure. The debugger’s flat ribbon cable rests underneath the enclosure (with the back off!) while the Hothouse sits on your work surface. Access to the JTAG header is not obstructed.
 * When flashing or debugging with the ST LINK, make sure to supply 9V via the Hothouse’s DC jack.
 * You could drill a hole in the side of the enclosure to allow access to the USB port while the Daisy Seed is inserted into the pedal. Of course, this requires you to assemble the Hothouse first, measure where the hole should be, then disassemble, drill , and reassemble again. Future versions of the Hothouse will come with such a hole pre-drilled.
