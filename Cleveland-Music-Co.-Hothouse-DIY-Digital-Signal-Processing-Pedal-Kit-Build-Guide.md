@@ -117,8 +117,11 @@ You’ll be using this jig technique for much of the rest of the build.
 
 Now, repeat the process with the remaining 3 pots, but insert them into the _KNOB 1_, _KNOB 2_, and _KNOB 3_ enclosure holes. Position the PCB so the pins come through the _POT1_, _POT2_, and _POT3_ pads. Solder each pin while keeping the PCB level.
 
-![allpots-pcb](https://github.com/user-attachments/assets/8fd7670a-fd74-40d9-8a5d-7e07c3c3e168)  
+![pot123-pads](https://github.com/user-attachments/assets/1fb6c9d6-28b6-4b45-96f1-ee9d95ff5132)  
 *Solder pads for pots 1, 2, and 3*
+
+![allpots-pcb](https://github.com/user-attachments/assets/8fd7670a-fd74-40d9-8a5d-7e07c3c3e168)  
+*All 18 solder pins coming through the PCB*
 
 #### 4. Solder the toggle switches (x3)
 
