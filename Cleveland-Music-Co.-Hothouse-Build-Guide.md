@@ -1,9 +1,10 @@
 # Hothouse DIY Digital Signal Processing Pedal Kit
-## Build Guide v0.9.2 (DRAFT)
+## Build Guide
+![hothouse-front-1k](https://github.com/user-attachments/assets/739efb6c-dfa7-435d-a245-e95e415d3cec)
 
 **PLEASE READ THIS ENTIRE DOCUMENT BEFORE YOU BEGIN!** This can’t be stressed enough. Seriously. Once you’ve seen all the pictures and you’ve read all the steps, you’ll be far better able to visualize what you’re trying to accomplish as you go along. And, most importantly, you’ll be far less likely to make frustrating mistakes.
 
-This is a living document. Please check the web site regularly for updates. For suggestions, corrections, etc., please email info@clevelandmusicco.com. 
+This is a living document. Please check back regularly for updates. For suggestions, corrections, etc., please email info@clevelandmusicco.com. 
 
 ### Overview
 The Cleveland Music Co. Hothouse is a compact pedal kit for the Electrosmith Daisy Seed DSP. You can use the Hothouse to easily get your Daisy Seed DSP projects off the breadboard and onto your pedalboard, and / or you can simply compile and flash any of the code in the companion GitHub repo to your Hothouse.
