@@ -130,7 +130,8 @@ Place the PCB on the switches so all 9 solder lugs come through the correspondin
 
 Be ready to feed a healthy dose of solder as you solder a lug on _SW_1_. Then solder a lug on _SW_2_. Then _SW_3_, and repeat the sequence on different lugs. The idea is to round-robin the operation so you don’t overheat a switch. Repeat until all 9 lugs are soldered.
 
-If you hold the soldering iron to a lug for more than 2-3 seconds, it’s a good idea to take a break from that switch and wait a moment or two before returning to it. We don’t want to smell melting epoxy!
+> [!WARNING]
+> If you hold the soldering iron to a lug for more than 2-3 seconds, it’s a good idea to take a break from that switch and wait a moment or two before returning to it. We don’t want to smell melting epoxy!
 
 #### 5. Solder the 2” 4-pin ribbon cables (x2)
        
@@ -161,7 +162,8 @@ Place the PCB on the 4 solder lugs with the top side of the PCB up (matching the
 
 Be ready to feed a lot of solder as you solder each of the 4 lugs.
 
-**DO NOT solder the LEDs yet!**
+> [!IMPORTANT]
+> **DO NOT solder the LEDs yet!**
 
 ### Assemble the audio I/O and DC power PCB
 
