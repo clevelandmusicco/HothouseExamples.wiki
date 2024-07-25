@@ -23,6 +23,8 @@ What you’ll need:
 
 ### Review the kit contents
 
+![kit-content-2k](https://github.com/user-attachments/assets/16a7d579-e418-4c6b-9d69-128db93adcb5)
+
 Ensure you have all of the components pictured above:
 * 1 – enclosure with backplate and screws
 * 6 – knobs
@@ -47,7 +49,12 @@ Following these steps in the presented order will help you avoid some frustratin
 
 For reference, here’s a picture of an assembled Hothouse. As you go through the build, refer back to this image if you’re unsure of what the end product is supposed to look like. In particular, note which side of the PCBs the components go on, and which side gets soldered. It is extremely tricky to de-solder components with more than 2 solder pins, and this build is comprised of almost entirely such components.
 
+![hothouse-guts](https://github.com/user-attachments/assets/f6f4133b-f750-4569-9a85-e92fa6293c4c)
+
 ### Assemble the main PCB
+
+![main-pcb](https://github.com/user-attachments/assets/74ac1671-8d83-4d39-ad85-f13f803f58ed)
+
 #### 1. Solder the 20 pin female headers (x2)
 
 > [!NOTE] 
@@ -55,7 +62,11 @@ For reference, here’s a picture of an assembled Hothouse. As you go through th
 
 There are 2 long lines of 20 staggered pads running left-to-right on the top half of the PCB. You will be soldering 1 header into each line. The headers should be assembled so the solder joints are on the back of the PCB (the side that reads #HEYJELLYBEAN) and the black plastic bits are on the top side with all the components (refer to the pictures).
 
+![header-pads](https://github.com/user-attachments/assets/500a8da4-f022-4f19-96c4-1c2c9c823ad4)
+
 Solder 1 pin on each header and ensure the positioning is correct before soldering the rest. Adjust as necessary. Now, rinse and repeat 38 more times :)
+
+![headers-installed](https://github.com/user-attachments/assets/8bd9953a-2a94-4557-bc8b-53d089822300)
 
 Your Daisy Seed will eventually plug into these headers, so take care to ensure they are parallel and perpendicular to the PCB face as in the above image of an assembled PCB.
 
@@ -70,21 +81,32 @@ Since the hole layout on the enclosure is symmetrical (making it identical on th
 
 Cover the face of the enclosure with blue painter’s tape making the overlapping seams as thin as possible. Then use an X-Acto knife to cut an “X” into the tape over each hole (except the LED holes). Take care not to cut into the powder coat of the enclosure.
 
+![blue-tape](https://github.com/user-attachments/assets/b13aa47e-a2c1-4712-925a-599adc383e49)
+
 In the image below you can see the enclosure being used as a jig. Your pedal isn’t as far along as the one in the picture, but we’ll get there ...
        
+![enclosure-jig](https://github.com/user-attachments/assets/52479720-cdb4-4eea-9da0-7879885af3b8)
+
 #### 3. Solder the potentiometers (x6)
 
 Remove the washers and nuts from the potentiometers and set them aside for now.
 
-se a pair of needle nose pliers to break the small locating tabs off each potentiometer. (Leaving these tabs in place would stop the potentiometers from sitting flush against the enclosure.)
+Use a pair of needle nose pliers to break the small locating tabs off each potentiometer. (Leaving these tabs in place would stop the potentiometers from sitting flush against the enclosure.)
 
 Place the 3 clear plastic pot covers on 3 of the 10K pots. These pots will be soldered into the POT4, POT5, and POT6 positions on the PCB. The pot covers keep the backs of the pots from shorting on the back of the PCB.
 
+![pot456-pads](https://github.com/user-attachments/assets/8cacf50e-cabe-439f-8e43-5b42a6546e0c)
+
 With the masked enclosure face-up, insert the 3 pots into the corresponding KNOB 4, KNOB 5, and KNOB 6 enclosure holes with the solder pins facing up and oriented toward the bottom of the enclosure (where the foot switch holes are). Place the PCB over the pins so that all 9 pins come through the pads. Solder each pin while keeping the PCB level.
+
+![pots456](https://github.com/user-attachments/assets/8a363f87-74bd-4e3a-a423-55a8e902a012)
+![pots456-pcb](https://github.com/user-attachments/assets/c1044440-6db7-46b9-bfd3-7aeaf9c51d7b)
 
 You’ll be using this jig technique for much of the rest of the build.
 
 Now, repeat the process with the remaining 3 pots, but insert them into the KNOB 1, KNOB 2, and KNOB 3 enclosure holes. Position the PCB so the pins come through the POT 1, POT2, and POT 3 pads. Solder each pin while keeping the PCB level.
+
+![allpots-pcb](https://github.com/user-attachments/assets/8fd7670a-fd74-40d9-8a5d-7e07c3c3e168)
 
 #### 4. Solder the toggle switches (x3)
 
