@@ -3,7 +3,7 @@
 Right here.
 
 ![main](https://github.com/user-attachments/assets/e188c8e9-03ed-448f-8c50-e51338edc8d3)  
-*The Main PCB*
+*The Main PCB (right-click and open in a new window or tab)*
 
 ![sw_led](https://github.com/user-attachments/assets/632efdb6-b7bc-4f02-90d9-d861cda98834)  
 *The Footswitch & LED PCB*
