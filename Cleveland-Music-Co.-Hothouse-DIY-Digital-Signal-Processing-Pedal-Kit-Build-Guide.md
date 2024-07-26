@@ -261,5 +261,11 @@ Congratulations! You’re ready to use your Hothouse.
 
 ### Some usage tips
 * It’s highly recommended that you use the [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) with the Hothouse. This allows you to flash and debug the Daisy Seed while leaving it in the enclosure. The debugger’s flat ribbon cable rests underneath the enclosure (with the back off!) while the Hothouse sits on your work surface. Access to the JTAG header is not obstructed.
-* When flashing or debugging with the ST LINK, make sure to supply 9V via the Hothouse’s DC jack.
+* When flashing or debugging with the ST LINK, make sure to supply 9V via the Hothouse’s DC jack. Otherwise, you will see an error similar to this when trying to program or debug the Daisy Seed:  
+```console
+Info : STLINK V3J13M4 (API v3) VID:PID 0483:3754
+Info : Target voltage: 0.003204
+Error: target voltage may be too low for reliable debugging
+Error: init mode failed (unable to connect to the target)
+```
 * You could drill a hole in the side of the enclosure to allow access to the USB port while the Daisy Seed is inserted into the pedal. Of course, this requires you to assemble the Hothouse first, measure where the hole should be, then disassemble, drill , and reassemble again. Future versions of the Hothouse will come with such a hole pre-drilled.
