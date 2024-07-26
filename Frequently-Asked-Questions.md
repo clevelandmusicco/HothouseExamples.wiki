@@ -1,6 +1,7 @@
-### Q. Where can I find the schematic for the Hothouse?
+### Q. Where can I find the Hothouse schematic(s)?
 
 Right here.
+
 ![main](https://github.com/user-attachments/assets/e188c8e9-03ed-448f-8c50-e51338edc8d3)  
 *The Main PCB*
 
