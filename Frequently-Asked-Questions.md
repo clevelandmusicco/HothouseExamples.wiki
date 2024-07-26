@@ -1,0 +1,11 @@
+### Q. Where can I find the schematic for the Hothouse?
+
+Right here.
+![main](https://github.com/user-attachments/assets/e188c8e9-03ed-448f-8c50-e51338edc8d3)  
+*The Main PCB*
+
+![sw_led](https://github.com/user-attachments/assets/632efdb6-b7bc-4f02-90d9-d861cda98834)  
+*The Footswitch & LED PCB*
+
+> [!NOTE]
+> Yes, there's an unnecessary ribbon cable in this version of the Hothouse (the long ribbon cable from the I/O PCB could just go straight to the main PCB instead of routing through the footswitch PCB). This is simply because the extra space on the footswitch PCB may be used for true bypass switching in a future version. The extra ribbon cables makes the main PCB forward-compatible.
