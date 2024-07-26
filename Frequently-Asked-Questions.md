@@ -1,6 +1,8 @@
+Below is a list of questions that are frequently asked. This is a living document, so check back often.
+
 ### Q. Where can I find the Hothouse schematic(s)?
 
-Right here.
+A. Right here.
 
 ![main](https://github.com/user-attachments/assets/e188c8e9-03ed-448f-8c50-e51338edc8d3)  
 *The Main PCB (right-click and open in a new window or tab)*
