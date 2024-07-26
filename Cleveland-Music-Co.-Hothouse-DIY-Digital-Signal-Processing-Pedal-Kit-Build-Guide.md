@@ -110,6 +110,9 @@ With the masked enclosure face-up, insert the 3 pots into the corresponding _KNO
 ![pots456](https://github.com/user-attachments/assets/8a363f87-74bd-4e3a-a423-55a8e902a012)  
 *Orient the pots like this*
 
+> [!WARNING]
+> In the picture below, the Daisy Seed headers are not soldered in to the PCB. But if you're following these steps, the headers will already be there. That's a good thing, because if you soldered the pots in first (as in the picture), you would not be able to solder the headers in since you wouldn't have access to the back of the PCB! This picture was made simply to demonstrate how to orient and solder the pots. 
+
 ![pots456-pcb](https://github.com/user-attachments/assets/c1044440-6db7-46b9-bfd3-7aeaf9c51d7b)  
 *Work the PCB down on to the pins for soldering*
 
