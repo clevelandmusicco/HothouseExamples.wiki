@@ -11,4 +11,4 @@ A. Right here.
 *The Footswitch & LED PCB*
 
 > [!NOTE]
-> Yes, there's an unnecessary ribbon cable in this version of the Hothouse (the long ribbon cable from the I/O PCB could just go straight to the main PCB instead of routing through the footswitch PCB). This is simply because the extra space on the footswitch PCB may be used for true bypass switching in a future version. The extra ribbon cable makes the main PCB forward-compatible.
+> Yes, there's an unnecessary ribbon cable in this version of the Hothouse (the long ribbon cable from the I/O PCB could just go straight to the main PCB instead of routing through the footswitch PCB). This is simply because the extra space on the footswitch PCB may be used for true bypass switching in a future version. The extra ribbon cable makes the main PCB forward-compatible. But none of this matters if you only need to see the schematic to help you better understand how your code interacts with the hardware.
