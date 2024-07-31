@@ -13,10 +13,11 @@ What you’ll need:
 * An Electrosmith Daisy Seed (65MB RAM recommended!)
 * Some experience with soldering and basic electronics DIY
 * A soldering iron and solder
+* A flush cut soft wire cutter ([these are great](https://www.amazon.com/gp/product/B00FZPDG1K/))
 * A small flat-blade screwdriver
 * A Philips head screwdriver
 * Small needle nose pliers
-* 8mm, 10mm, and 14mm deep sockets with wrench or spinner handle
+* 8mm, 10mm, and 14mm deep sockets with wrench or spinner handle ([try these](https://lovemyswitches.com/rocket-sockets-pedal-building-socket-set/))
 * Third hand / helping hand tool (optional)
 * Blue painter’s tape (optional)
 
