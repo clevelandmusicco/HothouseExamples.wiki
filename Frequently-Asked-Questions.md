@@ -12,3 +12,42 @@ A. Right here.
 
 > [!NOTE]
 > Yes, there's an unnecessary ribbon cable in this version of the Hothouse (the long ribbon cable from the I/O PCB could just go straight to the main PCB instead of routing through the footswitch PCB). This is simply because the extra space on the footswitch PCB may be used for true bypass switching in a future version. The extra ribbon cable makes the main PCB forward-compatible. But none of this matters if you only need to see the schematic to help you better understand how your code interacts with the hardware.
+
+### Q. DaisySP-LGPL classes like ReverbSc aren't recognized by VS Code IntelliSense. Why?
+
+A. The short answer is, "It's hard to say."
+
+Multiple users have reported this but we haven't been able to reproduce it in our development environments (which run Ubuntu Linux 24.04). Apparently, in some VS Code configurations, the projects will compile just fine whether from the command line or using the tasks in `tasks.json`, but IntelliSense simply doesn't resolve the LGPL classes at development time.
+
+Currently, the best fix seems to be to explicitly include the DaisySP LGPL header file. This line is added for you by the `create_new_proj.py` script, but it is commented out:
+
+```cpp
+[...]
+// Needed for some VS Code configs; uncomment if ReverbSc
+// and other LGPL stuff is not recognized by Intellisense ¯\_(ツ)_/¯
+// #include "daisysp-lgpl.h"
+#include "daisysp.h"
+#include "hothouse.h"
+
+using clevelandmusicco::Hothouse;
+using daisy::AudioHandle;
+[...]
+```
+
+So, if you run into this problem, try adding or uncommenting that line.
+
+Another option is to add a macro to the top of your .cpp file: `#define USE_DAISYSP_LGPL=1`, but this is not recommended for [various reasons](https://google.github.io/styleguide/cppguide.html#Preprocessor_Macros).
+
+Still another option (to be used as a last resort) might be to add it to the `c_cpp_properties.json` file:
+```json
+[...]
+"defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "USE_DAISYSP_LGPL"
+            ],
+[...]
+```
+
+But this one is definitely "use at your own risk" because it's easy to forget it's there when you're trying to sort out some wonky unexpected behavior weeks from now.
