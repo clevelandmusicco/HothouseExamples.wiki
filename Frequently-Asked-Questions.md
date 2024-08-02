@@ -36,7 +36,7 @@ using daisy::AudioHandle;
 
 So, if you run into this problem, try adding or uncommenting that line.
 
-Another option is to add a macro to the top of your .cpp file: `#define USE_DAISYSP_LGPL=1`, but this is not recommended for [various reasons](https://google.github.io/styleguide/cppguide.html#Preprocessor_Macros).
+Another option is to add a macro to the top of your .cpp file: `#define USE_DAISYSP_LGPL=1`. However, this is not recommended for [various reasons](https://google.github.io/styleguide/cppguide.html#Preprocessor_Macros).
 
 Still another option (to be used as a last resort) might be to add it to the `c_cpp_properties.json` file:
 ```json
