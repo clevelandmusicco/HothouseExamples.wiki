@@ -13,9 +13,9 @@ What you’ll need:
 * An Electrosmith Daisy Seed (65MB RAM recommended!)
 * Some experience with soldering and basic electronics DIY
 * A soldering iron and solder
-* A flush cut soft wire cutter ([these are great](https://www.amazon.com/gp/product/B00FZPDG1K/))
+* Flush cut soft wire cutters ([these are great](https://www.amazon.com/gp/product/B00FZPDG1K/))
 * A small flat-blade screwdriver
-* A Philips head screwdriver
+* A Phillips head screwdriver
 * Small needle nose pliers
 * 8mm, 10mm, and 14mm deep sockets with wrench or spinner handle ([try these](https://lovemyswitches.com/rocket-sockets-pedal-building-socket-set/))
 * Third hand / helping hand tool (optional)
@@ -256,7 +256,7 @@ You’re just about done!
 2. Use your small flat head screwdriver to put the knobs on the potentiometers.
 3. Insert your Daisy Seed into the headers with pin 1 in the lower left hand position (and the USB connector facing left as in the pictures).
 4. Insert the audio jacks through the top holes of the enclosure and secure them with the provided nuts. There is a little bit of tolerance in this operation; use it to position the DC jack so it is roughly centered in the hole drilled for the barrel connector.
-5. Put the enclosure backing on with the provided screws and a Philips head screwdriver.
+5. Put the enclosure backing on with the provided screws and a Phillips head screwdriver.
 
 Congratulations! You’re ready to use your Hothouse.
 
