@@ -40,9 +40,9 @@ using daisy::AudioHandle;
 
 So, if you run into this problem, try adding or uncommenting that line.
 
-Another option is to add a macro to the top of your .cpp file: `#define USE_DAISYSP_LGPL=1`. However, this is not recommended for [various reasons](https://google.github.io/styleguide/cppguide.html#Preprocessor_Macros).
+Another option is to add a macro to the top of your `.cpp` file: `#define USE_DAISYSP_LGPL=1`. However, this is not recommended for [various reasons](https://google.github.io/styleguide/cppguide.html#Preprocessor_Macros).
 
-Still another option (to be used as a last resort) might be to add it to the `c_cpp_properties.json` file:
+Still another option (to be used as a last resort) might be to add it to the defines in the `c_cpp_properties.json` file:
 ```json
 "defines": [
                 "_DEBUG",
@@ -52,4 +52,4 @@ Still another option (to be used as a last resort) might be to add it to the `c_
             ],
 ```
 
-But this one is definitely "use at your own risk" because it's easy to forget it's there when you're trying to sort out some wonky unexpected behavior weeks from now.
+But this one is definitely "use at your own risk" because it's easy to forget it's there when you're trying to sort out some wonky unexpected behavior weeks or months later.
