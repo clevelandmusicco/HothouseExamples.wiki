@@ -8,7 +8,7 @@
 
 This is a living document. Please check back regularly for updates. For suggestions, corrections, etc., please email info@clevelandmusicco.com. 
 
-### Overview
+## Overview
 The [Cleveland Music Co. Hothouse](https://clevelandmusicco.com/hothouse-diy-digital-signal-processing-platform-kit/) is a compact pedal kit for the [Electrosmith Daisy Seed DSP](https://electro-smith.com/products/daisy-seed). You can use the Hothouse to easily get your Daisy Seed DSP projects off the breadboard and onto your pedalboard, and / or you can simply compile and flash any of the code in [the companion GitHub repo](https://github.com/clevelandmusicco/HothouseExamples) to your Hothouse.
 
 What you’ll need:
@@ -24,7 +24,7 @@ What you’ll need:
 * Third hand / helping hand tool (optional)
 * Blue painter’s tape (optional)
 
-### Review the kit contents
+## Review the kit contents
 
 ![kit-content-2k](https://github.com/user-attachments/assets/16a7d579-e418-4c6b-9d69-128db93adcb5)  
 *Kit contents*
@@ -56,12 +56,12 @@ For reference, here’s a picture of an assembled Hothouse. As you go through th
 ![hothouse-guts](https://github.com/user-attachments/assets/f6f4133b-f750-4569-9a85-e92fa6293c4c)  
 *Gut shot of a finished Hothouse pedal*
 
-### Assemble the main PCB
+## Assemble the main PCB
 
 ![main-pcb](https://github.com/user-attachments/assets/74ac1671-8d83-4d39-ad85-f13f803f58ed)  
 *Hothouse Main PCB*
 
-#### 1. Solder the 20 pin female headers (x2)
+### 1. Solder the 20 pin female headers (x2)
 
 > [!NOTE] 
 > A helping hand tool might be useful for this step.
@@ -82,7 +82,7 @@ Solder 1 pin on each header and ensure the positioning is correct before solderi
 > [!TIP]
 > Some builders have reported that putting the headers on the pins of their Daisy Seed before soldering them to the PCB makes it easy to keep the headers perpendicular. With this approach, the Daisy Seed is used as a makeshift jig.
 
-#### 2. Mask the enclosure with blue painter’s tape (optional but worth it)
+### 2. Mask the enclosure with blue painter’s tape (optional but worth it)
 
 Why blue painter’s tape? Because it is lower tack than the white stuff. The latter can leave behind gunk you don’t want to deal with.
 
@@ -98,7 +98,7 @@ In the image below you can see the enclosure being used as a jig. Your pedal isn
 ![enclosure-jig](https://github.com/user-attachments/assets/52479720-cdb4-4eea-9da0-7879885af3b8)  
 *This is what we mean by "jig"*
 
-#### 3. Solder the potentiometers (x6)
+### 3. Solder the potentiometers (x6)
 
 Remove the washers and nuts from the potentiometers and set them aside for now.
 
@@ -130,7 +130,7 @@ Now, repeat the process with the remaining 3 pots, but insert them into the _KNO
 ![allpots-pcb](https://github.com/user-attachments/assets/8fd7670a-fd74-40d9-8a5d-7e07c3c3e168)  
 *All 18 solder pins coming through the PCB*
 
-#### 4. Solder the toggle switches (x3)
+### 4. Solder the toggle switches (x3)
 
 Remove all of the washers and nuts from from the toggle switches. Put a nut back on each toggle switch and tighten it all the way to the switch body. The interior lock washer and tabbed finish washer are optional (we usually discard them).
        
@@ -143,7 +143,7 @@ Be ready to feed a healthy dose of solder as you solder a lug on _SW_1_. Then so
 > [!WARNING]
 > If you hold the soldering iron to a lug for more than 2-3 seconds, it’s a good idea to take a break from that switch and wait a moment or two before returning to it. We don’t want to smell melting epoxy!
 
-#### 5. Solder the 2” 4-pin ribbon cables (x2)
+### 5. Solder the 2” 4-pin ribbon cables (x2)
        
 Remove the pre-scored insulation from one end of each of the 2” 4-pin ribbon cables. From the backside of the PCB, insert the pins of one ribbon cable through the _IN 9V GND OUT_ pads so the wires protrude out the top of the PCB. The cable is stiff enough to act like a kickstand and hold the PCB up. Solder the 4 wires on the face of the PCB. In the picture below, you can see that the solder is on the top side of the PCB. 
 
@@ -159,7 +159,7 @@ Set the assembled main PCB aside and move on to the switching and LED PCB.
 ![sw-led-pcb](https://github.com/user-attachments/assets/82d9372b-1bd3-48ba-aa75-f699da1b5590)  
 *Hothouse Switching & LED PCB*
 
-#### 1. Solder the foot switches (x2)
+### 1. Solder the foot switches (x2)
 
 Remove the washers and nuts from both momentary foot switches. Put a nut back on each foot switch and tighten it until about 3-4mm remain between the nut and switch body. This measurement isn’t critical, but it helps to keep the foot switches from sticking up too high on the face of the pedal. Discard the white nylon washers and set the other hardware aside for later.
 
@@ -175,19 +175,19 @@ Be ready to feed a lot of solder as you solder each of the 4 lugs.
 > [!IMPORTANT]
 > **DO NOT solder the LEDs yet!**
 
-### Assemble the audio I/O and DC power PCB
+## Assemble the audio I/O and DC power PCB
 
 ![io-pcb](https://github.com/user-attachments/assets/699dff24-faf8-4734-9813-221f05245e99)  
 *Hothouse Audio I/O and DC Power PCB*
 
-#### 1. Solder the DC jack (x1)
+### 1. Solder the DC jack (x1)
 
 > [!NOTE]
 > A helping hand tool could be useful here.
 
 Place the DC power jack on the BACK of the PCB (there is a footprint on the silkscreen) and solder the pins on the TOP. The side you should be soldering reads “Solder this side”. The jack should protrude from the edge of the PCB.
 
-#### 2. Solder the audio jacks (x2)
+### 2. Solder the audio jacks (x2)
 
 Insert the audio jack pins through the BACK of the PCB with the female jacks facing the same direction as the DC power jack. All three jacks should be oriented the same direction and slightly protrude from the edge of the PCB.
 
@@ -196,7 +196,7 @@ The audio jacks make a handy table that you can easily rest the PCB On while you
 ![table](https://github.com/user-attachments/assets/eb1f28dc-9771-47d6-8ed0-b7bde0d4fd6f)  
 *Using the audio jacks as a table jig*
 
-#### 3. Solder the 3.5” 4-pin ribbon cable (x1)
+### 3. Solder the 3.5” 4-pin ribbon cable (x1)
 
 Remove the pre-scored insulation from one end of the 3.5” 4-pin ribbon cable. Insert the 4 wires through the back of the PCB so the wires protrude from the top. Solder the 4 wires in place.
 
@@ -210,8 +210,9 @@ A finished I/O PCB can be seen at the top of the following image.
 ![io-finished](https://github.com/user-attachments/assets/639fd7a2-8c0f-4215-a788-a6d445cc0c81)  
 *A finished I/O PCB*
 
-### Final assembly
-#### 1. Solder the PCBs together with the ribbon cables.
+## Final assembly
+
+### 1. Solder the PCBs together with the ribbon cables.
 
 There are several ways to do this using the enclosure as a jig (be creative), but a helping hand tool might be the easiest. Use the method that is most comfortable for you.
 
@@ -224,7 +225,7 @@ This is all very confusing to read (and hard to explain). It’s probably best c
 ![hothouse-guts](https://github.com/user-attachments/assets/ac78019d-023b-4888-8049-3ebdb52d699d)  
 *Remember this picture? Here it is again for convenience*
        
-#### 2. Dry fit the assembly
+### 2. Dry fit the assembly
 
 1. Remove the blue painter’s tape from the enclosure.
 2. Now you’re going to load the whole PCB assembly into the enclosure as in the previous picture. This will require you to bend and shape the ribbon cables a little bit; particularly the 2” cables. Gently push the Switching & LED PCB toward the Main PCB until the entire assembly fits into the enclosure.
@@ -233,7 +234,7 @@ This is all very confusing to read (and hard to explain). It’s probably best c
 
 At this point, everything should fit without force. The only adjustments you might need to make are to the shape of the ribbon cables.
 
-#### 3. Final assembly
+### 3. Final assembly
 
 1. Remove the dry fitted PCB assembly.
 2. Insert the 2 LEDs through the provided pads on the Switching & LED PCB so that the LEDs will feed through from the back of the enclosure. The longer leg goes in the pad marked with a + (this is the anode). To hold the LEDs in place while you do final assembly, splay the legs just slightly; only enough to keep the LEDs from falling out easily.  
@@ -251,7 +252,7 @@ At this point, everything should fit without force. The only adjustments you mig
 ![leds-in](https://github.com/user-attachments/assets/e2f99daf-a105-47da-9468-5879b2eec2f1)  
 *The LEDs pushed down through the holes and ready to be soldered and trimmed*
 
-#### 4. Hardware dressing
+### 4. Hardware dressing
 
 You’re just about done!
 
