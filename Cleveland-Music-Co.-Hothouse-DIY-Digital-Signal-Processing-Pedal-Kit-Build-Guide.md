@@ -24,7 +24,7 @@ What you’ll need:
 * Third hand / helping hand tool (optional)
 * Blue painter’s tape (optional)
 
-## Review the kit contents
+### Review the kit contents
 
 ![kit-content-2k](https://github.com/user-attachments/assets/16a7d579-e418-4c6b-9d69-128db93adcb5)  
 *Kit contents*
