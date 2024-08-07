@@ -1,6 +1,8 @@
 ![hothouse-front-1k](https://github.com/user-attachments/assets/739efb6c-dfa7-435d-a245-e95e415d3cec)  
 *The Cleveland Music Co. Hothouse DIY Digital Signal Processing Pedal Kit*
 
+**IF YOU PURCHASED AN ASSEMBLED HOTHOUSE, SKIP TO [INSTALLING THE DAISY SEED IN AN ASSEMBLED HOTHOUSE](#installing-the-daisy-seed-into-an-assembled-hothouse)**
+
 **PLEASE READ THIS ENTIRE DOCUMENT BEFORE YOU BEGIN!** This can’t be stressed enough. Seriously. Once you’ve seen all the pictures and you’ve read all the steps, you’ll be far better able to visualize what you’re trying to accomplish as you go along. And, most importantly, you’ll be far less likely to make frustrating mistakes.
 
 This is a living document. Please check back regularly for updates. For suggestions, corrections, etc., please email info@clevelandmusicco.com. 
@@ -270,3 +272,5 @@ Error: target voltage may be too low for reliable debugging
 Error: init mode failed (unable to connect to the target)
 ```
 * You could drill a hole in the side of the enclosure to allow access to the USB port while the Daisy Seed is inserted into the pedal. Of course, this requires you to assemble the Hothouse first, measure where the hole should be, then disassemble, drill , and reassemble again. Future versions of the Hothouse will come with such a hole pre-drilled.
+
+## Installing the Daisy Seed into an assembled Hothouse
