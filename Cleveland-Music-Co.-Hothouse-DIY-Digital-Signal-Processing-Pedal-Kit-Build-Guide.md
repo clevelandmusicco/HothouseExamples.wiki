@@ -262,7 +262,22 @@ You’re just about done!
 
 Congratulations! You’re ready to use your Hothouse.
 
-### Some usage tips
+## Installing the Daisy Seed into an assembled Hothouse
+
+If the Hothouse is already assembled and you want to replace or install the Daisy Seed, the procedure is really simple.
+
+1. Use a Phillips head screwdriver to remove the screws from the enclosure backing and set the backing and screws aside.
+2. Using a 14mm deep socket to loosen and remove the audio jack nuts on the top of the Hothouse.
+3. Gently push the audio jacks through the holes so you can remove the I/O daughterboard PCB out the back (we say "gently" because it will still be attached via the ribbon cable).
+4. With the ribbon cable and daughterboard out of the way, insert the Daisy Seed into the headers with pin 1 in the lower left hand position (and the USB connector facing left as in the pictures).
+5. Insert the audio jacks through the top holes of the enclosure and secure them with the provided nuts. There is a little bit of tolerance in this operation; use it to position the DC jack so it is roughly centered in the hole drilled for the DC barrel connector.
+6. Put the enclosure backing on with the provided screws and a Phillips head screwdriver.
+
+> [!WARNING]
+> It might be tempting to simply bend the ribbon cable up and out of the way without removing the I/O daughterboard PCB. It is possible to install the Daisy Seed this way, but the solder joints and the wires inside the ribbon cables can only be bent or stressed so many times before they will break. It is highly recommended you spend the extra 30 seconds when installing or replacing the Daisy Seed.
+
+## Some usage tips
+
 * It’s highly recommended that you use the [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) with the Hothouse. This allows you to flash and debug the Daisy Seed while leaving it in the enclosure. The debugger’s flat ribbon cable rests underneath the enclosure (with the back off!) while the Hothouse sits on your work surface. Access to the JTAG header is not obstructed.
 * When flashing or debugging with the ST LINK, make sure to supply 9V via the Hothouse’s DC jack. Otherwise, you will see an error similar to this when trying to program or debug the Daisy Seed:  
 ```console
@@ -272,5 +287,3 @@ Error: target voltage may be too low for reliable debugging
 Error: init mode failed (unable to connect to the target)
 ```
 * You could drill a hole in the side of the enclosure to allow access to the USB port while the Daisy Seed is inserted into the pedal. Of course, this requires you to assemble the Hothouse first, measure where the hole should be, then disassemble, drill , and reassemble again. Future versions of the Hothouse will come with such a hole pre-drilled.
-
-## Installing the Daisy Seed into an assembled Hothouse
