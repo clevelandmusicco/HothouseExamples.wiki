@@ -154,7 +154,7 @@ Repeat the process with the other ribbon cable, but use the _LED2 LED1 FSW2 FSW1
 
 Set the assembled main PCB aside and move on to the switching and LED PCB.
 
-### Assemble the switching and LED PCB
+## Assemble the switching and LED PCB
 
 ![sw-led-pcb](https://github.com/user-attachments/assets/82d9372b-1bd3-48ba-aa75-f699da1b5590)  
 *Hothouse Switching & LED PCB*
