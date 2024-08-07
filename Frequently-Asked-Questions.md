@@ -44,14 +44,12 @@ Another option is to add a macro to the top of your .cpp file: `#define USE_DAIS
 
 Still another option (to be used as a last resort) might be to add it to the `c_cpp_properties.json` file:
 ```json
-[...]
 "defines": [
                 "_DEBUG",
                 "UNICODE",
                 "_UNICODE",
                 "USE_DAISYSP_LGPL"
             ],
-[...]
 ```
 
 But this one is definitely "use at your own risk" because it's easy to forget it's there when you're trying to sort out some wonky unexpected behavior weeks from now.
