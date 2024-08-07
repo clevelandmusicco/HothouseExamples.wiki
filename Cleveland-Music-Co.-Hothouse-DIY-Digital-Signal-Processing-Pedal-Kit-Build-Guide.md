@@ -1,7 +1,8 @@
 ![hothouse-front-1k](https://github.com/user-attachments/assets/739efb6c-dfa7-435d-a245-e95e415d3cec)  
 *The Cleveland Music Co. Hothouse DIY Digital Signal Processing Pedal Kit*
 
-**IF YOU PURCHASED AN ASSEMBLED HOTHOUSE, SKIP TO [INSTALLING THE DAISY SEED IN AN ASSEMBLED HOTHOUSE](#installing-the-daisy-seed-into-an-assembled-hothouse)**
+> [!TIP]
+> **IF YOU PURCHASED AN ASSEMBLED HOTHOUSE, YOU CAN SKIP TO [INSTALLING THE DAISY SEED IN AN ASSEMBLED HOTHOUSE](#installing-the-daisy-seed-into-an-assembled-hothouse),** but it's still recommended that you read (or at least skim) through the guide so you understand what has already been done to this point. The pictures of the inside of the pedal are helpful in any case.
 
 **PLEASE READ THIS ENTIRE DOCUMENT BEFORE YOU BEGIN!** This can’t be stressed enough. Seriously. Once you’ve seen all the pictures and you’ve read all the steps, you’ll be far better able to visualize what you’re trying to accomplish as you go along. And, most importantly, you’ll be far less likely to make frustrating mistakes.
 
@@ -273,7 +274,7 @@ If the Hothouse is already assembled and you want to replace or install the Dais
 5. Insert the audio jacks through the top holes of the enclosure and secure them with the provided nuts. There is a little bit of tolerance in this operation; use it to position the DC jack so it is roughly centered in the hole drilled for the DC barrel connector.
 6. Put the enclosure backing on with the provided screws and a Phillips head screwdriver.
 
-> [!WARNING]
+> [!CAUTION]
 > It might be tempting to simply bend the ribbon cable up and out of the way without removing the I/O daughterboard PCB. It is possible to install the Daisy Seed this way, but the solder joints and the wires inside the ribbon cables can only be bent or stressed so many times before they will break. It is highly recommended you spend the extra 30 seconds when installing or replacing the Daisy Seed.
 
 ## Some usage tips
