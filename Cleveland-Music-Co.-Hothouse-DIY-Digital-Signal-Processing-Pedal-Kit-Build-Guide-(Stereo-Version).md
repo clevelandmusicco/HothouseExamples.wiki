@@ -1,6 +1,9 @@
 > [!NOTE]
 > **THIS IS THE BUILD DOC FOR THE STEREO VERSION OF THE HOTHOUSE.** If you bought the older mono version, that build guide can be found [here](https://github.com/clevelandmusicco/HothouseExamples/wiki/Cleveland-Music-Co.-Hothouse-DIY-Digital-Signal-Processing-Pedal-Kit-Build-Guide-(Mono-Version)). If you're not sure what you have, look at the largest PCB in the kit to confirm: it will read "Stereo" along the right edge of the face.
 
+> [!WARNING]
+> Many of the pictures in this guide feature the mono version of the PCBs, and some steps have no pictures at all. Apologies in advance for any confusion! We're working to take more pictures and update the guide as quickly as possible. In the meantime, the picture of the guts of a fully-assembled pedal near the top of this guide is the best source of truth.
+
 ![hothouse-front-1k](https://github.com/user-attachments/assets/739efb6c-dfa7-435d-a245-e95e415d3cec)  
 *The Cleveland Music Co. Hothouse DIY Digital Signal Processing Pedal Kit*
 
@@ -116,9 +119,6 @@ Cover the face of the enclosure with blue painter’s tape making the overlappin
 
 ### 4. Solder the potentiometers (x6)
 
-> [!IMPORTANT]
-> The rest of the pictures in this guide feature the mono version of the PCBs, or no pictures at all. Apologies in advance for any confusion! We're working to take more pictures and update the guide as quickly as possible. In the meantime, the picture of a fully-assembled pedal near the top of this guide is the best source of truth.
-
 Remove the washers and nuts from the potentiometers and set them aside for now.
 
 Use a pair of needle nose pliers to break the small locating tabs off each potentiometer. (Leaving these tabs in place would stop the potentiometers from sitting flush against the enclosure.)
@@ -182,8 +182,8 @@ Remove the washers and nuts from both momentary foot switches. Put a nut back on
 
 Insert the foot switches into the corresponding _FOOTSWITCH 1_ and _FOOTSWITCH 2_ enclosure holes with the solder lugs sticking up and the switches oriented with the curved end facing out and the straight end facing in. (The back of the PCB indicates this orientation, but remember that this is the BACK of the PCB and you will be soldering on the TOP like the image below!)
 
-![fw-pcb](https://github.com/user-attachments/assets/43ea6262-08b1-46b3-b060-2ffb43fab377)  
-*A completed Switching & LED PCB*
+![footswitch-solder](https://github.com/user-attachments/assets/56075720-b0d6-4943-9521-ea178253f9cf)  
+*Solder on this side!*
 
 Place the PCB on the 4 solder lugs with the top side of the PCB up (matching the picture above). There is some available wiggle room to allow for manufacturing tolerances, but it’s best to try to solder the switches as close to one another as possible. This ensures clearance between the switches and the enclosure walls later.
 
@@ -219,29 +219,28 @@ Remove the remaining pre-scored insulation from the 1” 6-pin ribbon cable. Ins
 
 ## Final assembly
 
-### 1. Solder the PCBs together with the ribbon cables.
+### 1. Solder the Main PCB to the Switching & LED PCB with the ribbon cable.
 
 There are several ways to do this using the enclosure as a jig (be creative), but a helping hand tool might be the easiest. Use the method that is most comfortable for you.
 
-The I/O PCB is connected to the Switching & LED PCB by mating the 3.5” ribbon cable between the centered _IN 9V GND OUT_ pads on each PCB.
+The Main PCB is connected to the Switching & LED PCB by mating the 2” ribbon cable to the corresponding pads. Again, it’s probably best conveyed with a picture.
 
-The Main PCB is connected to the Switching & LED PCB by mating the 2” ribbon cables between the right _LED2 LED1 FSW2 FSW1_ pads on each PCB, and then the left _IN 9V GND OUT_ and _FX_1 9V GND FX_O_ pads.
-
-This is all very confusing to read (and hard to explain). It’s probably best conveyed with a picture.
-
-![hothouse-guts](https://github.com/user-attachments/assets/ac78019d-023b-4888-8049-3ebdb52d699d)  
+![hothouse-stereo-guts](https://github.com/user-attachments/assets/c8018be4-bf6a-4546-8475-5d9b87e67c6f)   
 *Remember this picture? Here it is again for convenience*
        
 ### 2. Dry fit the assembly
 
 1. Remove the blue painter’s tape from the enclosure.
 2. Now you’re going to load the whole PCB assembly into the enclosure as in the previous picture. This will require you to bend and shape the ribbon cables a little bit; particularly the 2” cables. Gently push the Switching & LED PCB toward the Main PCB until the entire assembly fits into the enclosure.
-3. While holding the rather floppy I/O PCB out of the way, insert the foot switches, toggle switches, and potentiometers into the back of the enclosure, through the holes and out the face side. Ensure there is a snug fit. You may have to push down on the main PCB a little to further shape the 2” ribbon cables.
-4. Test the fit of the I/O PCB by inserting the shafts of the audio jacks through the holes on the top of the enclosure.
+3. Gently bend the short ribbon cable so the I/O PCB moves toward the 20-pin headers, insert the foot switches, toggle switches, and potentiometers into the back of the enclosure, through the holes and out the face side. Ensure there is a snug fit. You may have to push down on the main PCB a little to further shape the 2” ribbon cables.
+4. Test the fit of the I/O PCB by inserting the shafts of the audio jacks through the holes on the top of the enclosure. This is a tight fit, so be patient and take your time.
 
 At this point, everything should fit without force. The only adjustments you might need to make are to the shape of the ribbon cables.
 
 ### 3. Final assembly
+
+> [!NOTE]
+> The pictures in the following section are outdated and show the old mono version of the Hothouse, which had more ribbon cables. Please ignore these and refer to the LEDs in these images.
 
 1. Remove the dry fitted PCB assembly.
 2. Insert the 2 LEDs through the provided pads on the Switching & LED PCB so that the LEDs will feed through from the back of the enclosure. The longer leg goes in the pad marked with a + (this is the anode). To hold the LEDs in place while you do final assembly, splay the legs just slightly; only enough to keep the LEDs from falling out easily.  
