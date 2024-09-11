@@ -29,6 +29,8 @@ What you’ll need:
 
 ### Review the kit contents
 
+*TODO: add picture of full kit contents*
+
 Ensure you have all of the components pictured above:
 * 1 – enclosure with backplate and screws
 * 6 – knobs
@@ -58,13 +60,12 @@ As great as the above video is, there are a few things that differ from the buil
 
 For reference, here’s a picture of an assembled Hothouse. As you go through the build, refer back to this image if you’re unsure of what the end product is supposed to look like. In particular, note which side of the PCBs the components go on, and which side gets soldered. It is extremely tricky to de-solder components with more than 2 solder pins, and this build is comprised of almost entirely such components.
 
-![hothouse-stereo-guts](https://github.com/user-attachments/assets/c8018be4-bf6a-4546-8475-5d9b87e67c6f)
+![hothouse-stereo-guts](https://github.com/user-attachments/assets/c8018be4-bf6a-4546-8475-5d9b87e67c6f)  
 *Gut shot of a finished Hothouse pedal*
 
 ## Assemble the main PCB
 
-![top_09_09_2024, 14_59_59](https://github.com/user-attachments/assets/ee4579b8-5a63-4f5b-a885-610c28596cf6)
-
+![top_09_09_2024, 14_59_59](https://github.com/user-attachments/assets/ee4579b8-5a63-4f5b-a885-610c28596cf6)  
 *Hothouse Main PCB*
 
 ### 1. Solder the 20 pin female headers (x2)
@@ -94,12 +95,12 @@ It might seem strange doing this so soon, but it must be done before soldering i
 
 Flip the main PCB over to the side that reads "#HEYJELLYBEAN". Remove the pre-scored insulation from one end of the ribbon cable, insert the wires through the 6 holes at the top of the PCB (just above POT 2), and use the ribbon cable as a kickstand as seen below. The orientation of the red stripe is not important.
 
-![short-6-pin](https://github.com/user-attachments/assets/23657f69-dc26-48ab-b520-0758517b9bc3)
-*Use the ribbon like a kickstand*
+![short-6-pin](https://github.com/user-attachments/assets/23657f69-dc26-48ab-b520-0758517b9bc3)  
+*Use the ribbon cable like a kickstand*
 
 Use a small bead of solder on each of the bare wires. Reminder: the solder goes on the side that reads "#HEYJELLYBEAN". Ultimately, this short cable will connect to the I/O & Power daughterboard as seen in this image of a fully-assembled pedal.
 
-![6-pin-assembled](https://github.com/user-attachments/assets/c1843985-a734-4772-8a0a-4e0d8a329538)
+![6-pin-assembled](https://github.com/user-attachments/assets/c1843985-a734-4772-8a0a-4e0d8a329538)  
 *The short ribbon cable in a fully-assembled Hothouse*
 
 ### 3. Mask the enclosure with blue painter’s tape (optional but worth it)
@@ -113,12 +114,10 @@ Cover the face of the enclosure with blue painter’s tape making the overlappin
 ![blue-tape](https://github.com/user-attachments/assets/b13aa47e-a2c1-4712-925a-599adc383e49)  
 *The enclosure masked off and ready to be used as a jig*
 
-In the image below you can see the enclosure being used as a jig. Your pedal isn’t as far along as the one in the picture, but we’ll get there ...
-       
-![enclosure-jig](https://github.com/user-attachments/assets/52479720-cdb4-4eea-9da0-7879885af3b8)  
-*This is what we mean by "jig"*
-
 ### 4. Solder the potentiometers (x6)
+
+> [!IMPORTANT]
+> The rest of the pictures in this guide feature the mono version of the PCBs, or no pictures at all. Apologies in advance for any confusion! We're working to take more pictures and update the guide as quickly as possible. In the meantime, the picture of a fully-assembled pedal near the top of this guide is the best source of truth.
 
 Remove the washers and nuts from the potentiometers and set them aside for now.
 
@@ -165,12 +164,10 @@ Be ready to feed a healthy dose of solder as you solder a lug on _SW_1_. Then so
 
 ### 6. Solder the 2” 6-pin ribbon cable
        
-Remove the pre-scored insulation from one end of each of the 2” 4-pin ribbon cables. From the backside of the PCB, insert the pins of one ribbon cable through the _IN 9V GND OUT_ pads so the wires protrude out the top of the PCB. The cable is stiff enough to act like a kickstand and hold the PCB up. Solder the 4 wires on the face of the PCB. In the picture below, you can see that the solder is on the top side of the PCB. 
+Remove the pre-scored insulation from one end of the 2” 6-pin ribbon cable. From the backside of the PCB, insert the pins of the ribbon cable through the 6 solder pads along the bottom edge of the PCB, so the wires protrude out the top of the PCB. The cable is stiff enough to act like a kickstand and hold the PCB up. Solder the 6 wires on the face of the PCB. In the picture below, you can see that the solder is on the top side of the PCB. 
 
-![from-back-cables](https://github.com/user-attachments/assets/0f878e40-2d2c-4187-9c06-7c4080c8c8b6)  
-*A finished main PCB*
-
-Repeat the process with the other ribbon cable, but use the _LED2 LED1 FSW2 FSW1_ pads.
+![switching-ribbon-cable](https://github.com/user-attachments/assets/52a1eb1f-a1a4-4d3f-9832-2baa46bbf393)  
+*2" 6-pin ribbon cable ready to solder*
 
 Set the assembled main PCB aside and move on to the switching and LED PCB.
 
