@@ -1,3 +1,6 @@
+> [!NOTE]
+> **THIS IS THE BUILD DOC FOR THE STEREO VERSION OF THE HOTHOUSE.** If you bought the older mono version, that build guide can be found [here](https://github.com/clevelandmusicco/HothouseExamples/wiki/Cleveland-Music-Co.-Hothouse-DIY-Digital-Signal-Processing-Pedal-Kit-Build-Guide-(Mono-Version)). If you're not sure what you have, look at the largest PCB in the kit and it will read "Stereo Version" if that's the one you have.
+
 ![hothouse-front-1k](https://github.com/user-attachments/assets/739efb6c-dfa7-435d-a245-e95e415d3cec)  
 *The Cleveland Music Co. Hothouse DIY Digital Signal Processing Pedal Kit*
 
@@ -26,9 +29,6 @@ What you’ll need:
 
 ### Review the kit contents
 
-![kit-content-2k](https://github.com/user-attachments/assets/16a7d579-e418-4c6b-9d69-128db93adcb5)  
-*Kit contents*
-
 Ensure you have all of the components pictured above:
 * 1 – enclosure with backplate and screws
 * 6 – knobs
@@ -36,7 +36,8 @@ Ensure you have all of the components pictured above:
 * 1 – Hothouse Main PCB
 * 1 – Switching and LED PCB
 * 2 – 20pin 2.54mm pitch female headers
-* 1 – 3.5” 4-pin ribbon cable
+* 1 – 2” 6-pin ribbon cable
+* 1 – 1” 6-pin ribbon cable
 * 2 – Neutrik audio jacks with mounting nuts
 * 2 – momentary foot switches with mounting nuts and washers
 * 6 – B10K potentiometers with mounting nuts and washers
@@ -44,7 +45,6 @@ Ensure you have all of the components pictured above:
 * 3 – ON-OFF-ON toggle switches with mounting nuts and washers
 * 2 – red 3mm LEDs
 * 1 – DC power jack
-* 2 – 2” 4-pin ribbon cables
 
 ### Order of operations
 As of this writing, we have not done a video of the build process ... but wait ...
@@ -54,16 +54,17 @@ As of this writing, we have not done a video of the build process ... but wait .
 
 [![Electrosmith Daisy Seed with Cleveland Music Hothouse DIY pedal/synth tutorial and demo](https://img.youtube.com/vi/lpyahWmTahI/0.jpg)](https://www.youtube.com/watch?v=lpyahWmTahI)
 
-As great as the above video is, there are a few things that differ from the build guide that follows. Watch the video, skim the guide, compare the two, and then engage your thinking gland. Just know that following the steps below in the presented order will help you avoid some frustrating pitfalls. So, even if you’re an experienced solder jockey, don’t go all [MacGyver](https://youtu.be/h2KTPmrT8xY?si=MdGozeW8IVImU9Pk); do the following and in the order listed!
+As great as the above video is, there are a few things that differ from the build guide that follows: namely, Floyd assembles the MONO VERSION in the video. You are about to build the STEREO VERSION. So, watch the video, skim the guide, compare the two, and then engage your thinking gland. Just know that following the steps below in the presented order will help you avoid some frustrating pitfalls. So, even if you’re an experienced solder jockey, don’t go all [MacGyver](https://youtu.be/h2KTPmrT8xY?si=MdGozeW8IVImU9Pk); do the following and in the order listed!
 
 For reference, here’s a picture of an assembled Hothouse. As you go through the build, refer back to this image if you’re unsure of what the end product is supposed to look like. In particular, note which side of the PCBs the components go on, and which side gets soldered. It is extremely tricky to de-solder components with more than 2 solder pins, and this build is comprised of almost entirely such components.
 
-![hothouse-guts](https://github.com/user-attachments/assets/f6f4133b-f750-4569-9a85-e92fa6293c4c)  
+![hothouse-stereo-guts](https://github.com/user-attachments/assets/c8018be4-bf6a-4546-8475-5d9b87e67c6f)
 *Gut shot of a finished Hothouse pedal*
 
 ## Assemble the main PCB
 
-![main-pcb](https://github.com/user-attachments/assets/74ac1671-8d83-4d39-ad85-f13f803f58ed)  
+![top_09_09_2024, 14_59_59](https://github.com/user-attachments/assets/ee4579b8-5a63-4f5b-a885-610c28596cf6)
+
 *Hothouse Main PCB*
 
 ### 1. Solder the 20 pin female headers (x2)
@@ -87,7 +88,21 @@ Solder 1 pin on each header and ensure the positioning is correct before solderi
 > [!TIP]
 > Some builders have reported that putting the headers on the pins of their Daisy Seed before soldering them to the PCB makes it easy to keep the headers perpendicular. With this approach, the Daisy Seed is used as a makeshift jig.
 
-### 2. Mask the enclosure with blue painter’s tape (optional but worth it)
+### 2. Solder the shorter 6-pin ribbon cable
+
+It might seem strange doing this so soon, but it must be done before soldering in the potentiometers. Otherwise, you won't have access to solder this cable in after the pots are in place. This will be more clear a few steps from now.
+
+Flip the main PCB over to the side that reads "#HEYJELLYBEAN". Remove the pre-scored insulation from one end of the ribbon cable, insert the wires through the 6 holes at the top of the PCB (just above POT 2), and use the ribbon cable as a kickstand as seen below. The orientation of the red stripe is not important.
+
+![short-6-pin](https://github.com/user-attachments/assets/23657f69-dc26-48ab-b520-0758517b9bc3)
+*Use the ribbon like a kickstand*
+
+Use a small bead of solder on each of the bare wires. Reminder: the solder goes on the side that reads "#HEYJELLYBEAN". Ultimately, this short cable will connect to the I/O & Power daughterboard as seen in this image of a fully-assembled pedal.
+
+![6-pin-assembled](https://github.com/user-attachments/assets/c1843985-a734-4772-8a0a-4e0d8a329538)
+*The short ribbon cable in a fully-assembled Hothouse*
+
+### 3. Mask the enclosure with blue painter’s tape (optional but worth it)
 
 Why blue painter’s tape? Because it is lower tack than the white stuff. The latter can leave behind gunk you don’t want to deal with.
 
@@ -103,7 +118,7 @@ In the image below you can see the enclosure being used as a jig. Your pedal isn
 ![enclosure-jig](https://github.com/user-attachments/assets/52479720-cdb4-4eea-9da0-7879885af3b8)  
 *This is what we mean by "jig"*
 
-### 3. Solder the potentiometers (x6)
+### 4. Solder the potentiometers (x6)
 
 Remove the washers and nuts from the potentiometers and set them aside for now.
 
@@ -135,7 +150,7 @@ Now, repeat the process with the remaining 3 pots, but insert them into the _KNO
 ![allpots-pcb](https://github.com/user-attachments/assets/8fd7670a-fd74-40d9-8a5d-7e07c3c3e168)  
 *All 18 solder pins coming through the PCB*
 
-### 4. Solder the toggle switches (x3)
+### 5. Solder the toggle switches (x3)
 
 Remove all of the washers and nuts from from the toggle switches. Put a nut back on each toggle switch and tighten it all the way to the switch body. The interior lock washer and tabbed finish washer are optional (we usually discard them).
        
@@ -148,7 +163,7 @@ Be ready to feed a healthy dose of solder as you solder a lug on _SW_1_. Then so
 > [!WARNING]
 > If you hold the soldering iron to a lug for more than 2-3 seconds, it’s a good idea to take a break from that switch and wait a moment or two before returning to it. We don’t want to smell melting epoxy!
 
-### 5. Solder the 2” 4-pin ribbon cables (x2)
+### 6. Solder the 2” 6-pin ribbon cable
        
 Remove the pre-scored insulation from one end of each of the 2” 4-pin ribbon cables. From the backside of the PCB, insert the pins of one ribbon cable through the _IN 9V GND OUT_ pads so the wires protrude out the top of the PCB. The cable is stiff enough to act like a kickstand and hold the PCB up. Solder the 4 wires on the face of the PCB. In the picture below, you can see that the solder is on the top side of the PCB. 
 
