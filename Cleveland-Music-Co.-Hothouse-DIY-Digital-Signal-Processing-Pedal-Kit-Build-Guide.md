@@ -293,4 +293,4 @@ Info : Target voltage: 0.003204
 Error: target voltage may be too low for reliable debugging
 Error: init mode failed (unable to connect to the target)
 ```
-* You could drill a hole in the side of the enclosure to allow access to the USB port while the Daisy Seed is inserted into the pedal. Of course, this requires you to assemble the Hothouse first, measure where the hole should be, then disassemble, drill , and reassemble again. Future versions of the Hothouse will come with such a hole pre-drilled.
+* ~~You could drill a hole in the side of the enclosure to allow access to the USB port while the Daisy Seed is inserted into the pedal. Of course, this requires you to assemble the Hothouse first, measure where the hole should be, then disassemble, drill , and reassemble again. Future versions of the Hothouse will come with such a hole pre-drilled.~~ **EDIT: the Hothouse now comes with a convenient USB cutout!**
