@@ -274,14 +274,8 @@ Congratulations! You’re ready to use your Hothouse.
 If the Hothouse is already assembled and you want to replace or install the Daisy Seed, the procedure is really simple.
 
 1. Use a Phillips head screwdriver to remove the screws from the enclosure backing and set the backing and screws aside.
-2. Using a 14mm deep socket to loosen and remove the audio jack nuts on the top of the Hothouse.
-3. Gently push the audio jacks through the holes so you can remove the I/O daughterboard PCB out the back (we say "gently" because it will still be attached via the ribbon cable).
-4. With the ribbon cable and daughterboard out of the way, insert the Daisy Seed into the headers with pin 1 in the lower left hand position (and the USB connector facing left as in the pictures).
-5. Insert the audio jacks through the top holes of the enclosure and secure them with the provided nuts. There is a little bit of tolerance in this operation; use it to position the DC jack so it is roughly centered in the hole drilled for the DC barrel connector.
-6. Put the enclosure backing on with the provided screws and a Phillips head screwdriver.
-
-> [!CAUTION]
-> It might be tempting to simply bend the ribbon cable up and out of the way without removing the I/O daughterboard PCB. It is possible to install the Daisy Seed this way, but the solder joints and the wires inside the ribbon cables can only be bent or stressed so many times before they will break. It is highly recommended you spend the extra 30 seconds when installing or replacing the Daisy Seed.
+2. Insert the Daisy Seed into the headers with pin 1 in the lower left hand position (as seen in the pictures in this guide).
+3. Put the enclosure backing on with the provided screws and a Phillips head screwdriver.
 
 ## Some usage tips
 
@@ -293,4 +287,3 @@ Info : Target voltage: 0.003204
 Error: target voltage may be too low for reliable debugging
 Error: init mode failed (unable to connect to the target)
 ```
-* ~~You could drill a hole in the side of the enclosure to allow access to the USB port while the Daisy Seed is inserted into the pedal. Of course, this requires you to assemble the Hothouse first, measure where the hole should be, then disassemble, drill , and reassemble again. Future versions of the Hothouse will come with such a hole pre-drilled.~~ **EDIT: the Hothouse now comes with a convenient USB cutout!**
