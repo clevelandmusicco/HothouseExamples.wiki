@@ -1,5 +1,5 @@
 > [!NOTE]
-> **THIS IS THE BUILD DOC FOR THE STEREO VERSION OF THE HOTHOUSE.** If you bought the older mono version, that build guide can be found [here](https://github.com/clevelandmusicco/HothouseExamples/wiki/Cleveland-Music-Co.-Hothouse-DIY-Digital-Signal-Processing-Pedal-Kit-Build-Guide-(Mono-Version)). If you're not sure what you have, look at the largest PCB in the kit and it will read "Stereo Version" if that's the one you have.
+> **THIS IS THE BUILD DOC FOR THE STEREO VERSION OF THE HOTHOUSE.** If you bought the older mono version, that build guide can be found [here](https://github.com/clevelandmusicco/HothouseExamples/wiki/Cleveland-Music-Co.-Hothouse-DIY-Digital-Signal-Processing-Pedal-Kit-Build-Guide-(Mono-Version)). If you're not sure what you have, look at the largest PCB in the kit to confirm: it will read "Stereo" along the right edge of the face.
 
 ![hothouse-front-1k](https://github.com/user-attachments/assets/739efb6c-dfa7-435d-a245-e95e415d3cec)  
 *The Cleveland Music Co. Hothouse DIY Digital Signal Processing Pedal Kit*
@@ -173,7 +173,7 @@ Set the assembled main PCB aside and move on to the switching and LED PCB.
 
 ## Assemble the switching and LED PCB
 
-![sw-led-pcb](https://github.com/user-attachments/assets/82d9372b-1bd3-48ba-aa75-f699da1b5590)  
+![image](https://github.com/user-attachments/assets/7fa015e9-d35f-42b1-9dc5-11d8e7b4b8ff)  
 *Hothouse Switching & LED PCB*
 
 ### 1. Solder the foot switches (x2)
@@ -194,7 +194,7 @@ Be ready to feed a lot of solder as you solder each of the 4 lugs.
 
 ## Assemble the audio I/O and DC power PCB
 
-![io-pcb](https://github.com/user-attachments/assets/699dff24-faf8-4734-9813-221f05245e99)  
+![image](https://github.com/user-attachments/assets/16628157-e360-4f05-b403-bd6495aec96e)  
 *Hothouse Audio I/O and DC Power PCB*
 
 ### 1. Solder the DC jack (x1)
@@ -213,19 +213,9 @@ The audio jacks make a handy table that you can easily rest the PCB On while you
 ![table](https://github.com/user-attachments/assets/eb1f28dc-9771-47d6-8ed0-b7bde0d4fd6f)  
 *Using the audio jacks as a table jig*
 
-### 3. Solder the 3.5” 4-pin ribbon cable (x1)
+### 3. Solder the 1” 6-pin ribbon cable
 
-Remove the pre-scored insulation from one end of the 3.5” 4-pin ribbon cable. Insert the 4 wires through the back of the PCB so the wires protrude from the top. Solder the 4 wires in place.
-
-It might help to slightly curve the ribbon cable so gravity allows the PCB to hold it in place while you solder, or you could use a helping hand tool.
-
-![ribbon-gravity](https://github.com/user-attachments/assets/6ea5d317-e42d-4885-8ceb-1c3eb332770b)  
-*Gravity is your friend (even if it's still a theory)*
-       
-A finished I/O PCB can be seen at the top of the following image.
-
-![io-finished](https://github.com/user-attachments/assets/639fd7a2-8c0f-4215-a788-a6d445cc0c81)  
-*A finished I/O PCB*
+Remove the remaining pre-scored insulation from the 1” 6-pin ribbon cable. Insert the 6 wires through the back of the PCB so the wires protrude from the top. The cable is stiff enough to support the assembled I/O & Power PCB while you solder, but a helping hand tool might also be useful. Solder the 6 wires in place.
 
 ## Final assembly
 
