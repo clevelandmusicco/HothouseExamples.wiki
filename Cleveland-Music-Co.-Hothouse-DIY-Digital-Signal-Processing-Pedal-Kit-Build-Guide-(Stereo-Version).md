@@ -1,5 +1,5 @@
 > [!NOTE]
-> **THIS IS THE BUILD DOC FOR THE STEREO VERSION OF THE HOTHOUSE.** If you bought the older mono version, that build guide can be found [here](https://github.com/clevelandmusicco/HothouseExamples/wiki/Cleveland-Music-Co.-Hothouse-DIY-Digital-Signal-Processing-Pedal-Kit-Build-Guide-(Mono-Version)). If you're not sure what you have, look at the largest PCB in the kit to confirm: it will read "Stereo" along the right edge of the face.
+> **THIS IS THE BUILD DOC FOR THE STEREO VERSION OF THE HOTHOUSE.** If you bought the mono version, the build guide can be found [here](https://github.com/clevelandmusicco/HothouseExamples/wiki/Cleveland-Music-Co.-Hothouse-DIY-Digital-Signal-Processing-Pedal-Kit-Build-Guide-(Mono-Version)). If you're not sure what you have, look at the largest PCB in the kit to confirm: it will read "Stereo" along the right edge of the face.
 
 > [!WARNING]
 > Many of the pictures in this guide feature the mono version of the PCBs, and some steps have no pictures at all. Apologies in advance for any confusion! We're working to take more pictures and update the guide as quickly as possible. In the meantime, the picture of the guts of a fully-assembled pedal near the top of this guide is the best source of truth.
