@@ -17,7 +17,7 @@ A. Right here.
 *The Footswitch & LED PCB*
 
 > [!NOTE]
-> Yes, there's an unnecessary ribbon cable in this version of the Hothouse (the long ribbon cable from the I/O PCB could just go straight to the main PCB instead of routing through the footswitch PCB). This is simply because the extra space on the footswitch PCB may be used for true bypass switching in a future version. The extra ribbon cable makes the main PCB forward-compatible. But none of this matters if you only need to see the schematic to help you better understand how your code interacts with the hardware.
+> Yes, there's a seemingly unnecessary ribbon cable in the mono version of the Hothouse (the long ribbon cable from the I/O PCB could just go straight to the main PCB instead of routing through the footswitch PCB). This is simply because the extra space on the footswitch PCB may be used for true bypass switching in a future version. The extra ribbon cable makes the main PCB forward-compatible. But none of this matters if you only need to see the schematic to help you better understand how your code interacts with the hardware.
 
 **The stereo version:**
 
@@ -63,6 +63,29 @@ Another option might be to add it to the defines in the `c_cpp_properties.json` 
             ],
 ```
 
-This works because you're forcing the IntelliSense engine to use the same -D flag as is defined in the Makefile at compile time. (See the [schema reference](https://code.visualstudio.com/docs/cpp/c-cpp-properties-schema-reference); the defines is "a list of preprocessor definitions for the IntelliSense engine to use while parsing files".)
+This works because you're forcing the IntelliSense engine to use the same `-D` flag as is defined in the Makefile at compile time. (See the [schema reference](https://code.visualstudio.com/docs/cpp/c-cpp-properties-schema-reference); the defines is "a list of preprocessor definitions for the IntelliSense engine to use while parsing files".)
 
 Still another option (to be used as a last resort) is to add a macro to the top of your `.cpp` file: `#define USE_DAISYSP_LGPL=1`. However, this is not recommended for [various reasons](https://google.github.io/styleguide/cppguide.html#Preprocessor_Macros).
+
+### Q. `uint32_t` is not recognized as a valid type by VS Code IntelliSense. Why?
+
+A. In some development setups, code with variables of type `uint32_t` will compile without issue, but IntelliSense annoyingly does this:
+
+![image](https://github.com/user-attachments/assets/7478248b-91af-4891-8638-02e8abeb9fdc)  
+*variable "uint32_t" is not a type name*
+
+A more detailed explanation is available [here](https://stackoverflow.com/questions/53713543/uint32-t-does-not-name-a-type-vscode-with-stm32-in-windows), but to fix it, we need to add the Daisy Seed micro controller to the defines in the `c_cpp_properties.json` file.
+
+```json
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "STM32H750xx"
+            ],
+```
+
+This is essentially the same situation as the LGPL question above, in that we need to define the preprocessor that matches the `-D` flag used by our Makefile, which is `-DSTM32H750xx`.
+
+This has been added to the blank template project and is included in projects that were created with the `create_new_proj.py` helper script, as seen in [this commit](https://github.com/clevelandmusicco/HothouseExamples/commit/94102b381de2c7a182a20b44de46b10ecd1e01eb).
+
