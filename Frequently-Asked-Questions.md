@@ -8,6 +8,8 @@ A. [This is why](https://www.gofundme.com/f/hopeforhealing-support-joe-ruotos-ba
 
 A. Right here.
 
+#### The mono version:
+
 ![main](https://github.com/user-attachments/assets/e188c8e9-03ed-448f-8c50-e51338edc8d3)  
 *The Main PCB (right-click and open in a new window or tab)*
 
@@ -40,9 +42,7 @@ using daisy::AudioHandle;
 
 So, if you run into this problem, try adding or uncommenting that line.
 
-Another option is to add a macro to the top of your `.cpp` file: `#define USE_DAISYSP_LGPL=1`. However, this is not recommended for [various reasons](https://google.github.io/styleguide/cppguide.html#Preprocessor_Macros).
-
-Still another option (to be used as a last resort) might be to add it to the defines in the `c_cpp_properties.json` file:
+Another option might be to add it to the defines in the `c_cpp_properties.json` file:
 ```json
 "defines": [
                 "_DEBUG",
@@ -52,4 +52,6 @@ Still another option (to be used as a last resort) might be to add it to the def
             ],
 ```
 
-But this one is definitely "use at your own risk" because it's easy to forget it's there when you're trying to sort out some wonky unexpected behavior weeks or months later.
+This works because you're forcing the IntelliSense engine to use the same -D flag as is defined in the Makefile at compile time. (See the [schema reference](https://code.visualstudio.com/docs/cpp/c-cpp-properties-schema-reference); the defines is "a list of preprocessor definitions for the IntelliSense engine to use while parsing files".)
+
+Still another option (to be used as a last resort) is to add a macro to the top of your `.cpp` file: `#define USE_DAISYSP_LGPL=1`. However, this is not recommended for [various reasons](https://google.github.io/styleguide/cppguide.html#Preprocessor_Macros).
