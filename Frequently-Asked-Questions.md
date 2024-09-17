@@ -8,7 +8,7 @@ A. [This is why](https://www.gofundme.com/f/hopeforhealing-support-joe-ruotos-ba
 
 A. Right here.
 
-#### The mono version:
+**The mono version:**
 
 ![main](https://github.com/user-attachments/assets/e188c8e9-03ed-448f-8c50-e51338edc8d3)  
 *The Main PCB (right-click and open in a new window or tab)*
