@@ -19,6 +19,17 @@ A. Right here.
 > [!NOTE]
 > Yes, there's an unnecessary ribbon cable in this version of the Hothouse (the long ribbon cable from the I/O PCB could just go straight to the main PCB instead of routing through the footswitch PCB). This is simply because the extra space on the footswitch PCB may be used for true bypass switching in a future version. The extra ribbon cable makes the main PCB forward-compatible. But none of this matters if you only need to see the schematic to help you better understand how your code interacts with the hardware.
 
+**The stereo version:**
+
+![image](https://github.com/user-attachments/assets/3b81dbbf-c805-4ad1-b7f0-682b274ea586)  
+*The Main PCB (right-click and open in a new window or tab)*
+
+![image](https://github.com/user-attachments/assets/2f508bec-98a4-4cea-8b90-7e27fb3d4e01)  
+*The Switching & LED Daughterboard*
+
+![image](https://github.com/user-attachments/assets/fdcf3800-e20c-4987-839c-d6614ebb30d5)  
+*The DC Power & Audio I/O Daughterboard*
+
 ### Q. DaisySP-LGPL classes like ReverbSc aren't recognized by VS Code IntelliSense. Why?
 
 A. The short answer is, "It's hard to say."
