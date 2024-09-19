@@ -21,7 +21,7 @@ A. Right here.
 
 **The stereo version:**
 
-![image](https://github.com/user-attachments/assets/3b81dbbf-c805-4ad1-b7f0-682b274ea586)  
+![image](https://github.com/user-attachments/assets/2f45a7f2-9597-4587-9ab9-f0e42bafcde1)  
 *The Main PCB (right-click and open in a new window or tab)*
 
 ![image](https://github.com/user-attachments/assets/2f508bec-98a4-4cea-8b90-7e27fb3d4e01)  
