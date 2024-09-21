@@ -32,24 +32,24 @@ What you’ll need:
 
 ### Review the kit contents
 
-*TODO: add picture of full kit contents*
+![kit-inventory](https://github.com/user-attachments/assets/9bd0174c-87bb-45f4-a417-56404a05155c)
 
 Ensure you have all of the components pictured above:
 * 1 – enclosure with backplate and screws
-* 6 – knobs
 * 1 – Audio and DC I/O PCB
 * 1 – Hothouse Main PCB
 * 1 – Switching and LED PCB
-* 2 – 20pin 2.54mm pitch female headers
 * 1 – 2” 6-pin ribbon cable
 * 1 – 1” 6-pin ribbon cable
-* 2 – Neutrik audio jacks with mounting nuts
-* 2 – momentary foot switches with mounting nuts and washers
-* 6 – B10K potentiometers with mounting nuts and washers
-* 3 – pot covers
-* 3 – ON-OFF-ON toggle switches with mounting nuts and washers
+* 2 – 20pin 2.54mm pitch female headers
 * 2 – red 3mm LEDs
 * 1 – DC power jack
+* 2 – Neutrik audio jacks with mounting nuts
+* 6 – B10K potentiometers with mounting nuts and washers
+* 6 – knobs
+* 3 – pot covers
+* 3 – ON-OFF-ON toggle switches with mounting nuts and washers
+* 2 – momentary foot switches with mounting nuts and washers
 
 ### Order of operations
 As of this writing, we have not done a video of the build process ... but wait ...
