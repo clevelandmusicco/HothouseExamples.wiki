@@ -81,10 +81,10 @@ There are 2 long lines of 20 staggered pads running left-to-right on the top hal
 Solder 1 pin on each header and ensure the positioning is correct before soldering the rest. Adjust as necessary. Now, rinse and repeat 38 more times :)
 
 ![headers-installed](https://github.com/user-attachments/assets/7602a83a-aab0-473e-879f-06f71bfd198d)  
-*Headers install perpendicular to the PCB face*
+*Headers install perpendicular to the PCB face ... NO LEANING!*
 
 > [!IMPORTANT]
-> Your Daisy Seed will eventually plug into these headers, so take care to ensure they are parallel and perpendicular to the PCB face as in the above image of an assembled PCB.
+> Your Daisy Seed will eventually plug into these headers, so take care to ensure they are parallel and perpendicular to the PCB face as in the above image of an assembled PCB. This is **CRITICAL** for proper alignment of the USB port with the cutout in the enclosure.
 
 > [!TIP]
 > Some builders have reported that putting the headers on the pins of their Daisy Seed before soldering them to the PCB makes it easy to keep the headers perpendicular. With this approach, the Daisy Seed is used as a makeshift jig.
@@ -93,7 +93,7 @@ Solder 1 pin on each header and ensure the positioning is correct before solderi
 
 It might seem strange doing this so soon, but it must be done before soldering in the potentiometers. Otherwise, you won't have access to solder this cable in after the pots are in place. This will be more clear a few steps from now.
 
-Flip the main PCB over to the side that reads **#HEYJELLYBEAN**. Remove the pre-scored insulation from one end of the ribbon cable, insert the wires through the 6 holes at the top of the PCB (just above POT 2), and use the ribbon cable as a kickstand as seen below. The orientation of the red stripe is not important.
+Flip the main PCB over to the side that reads **#HEYJELLYBEAN**. Remove the pre-scored insulation from one end of the 1" ribbon cable. From underneath the PCB, insert the wires through the 6 holes at the top of the PCB (just above POT 2) and use the ribbon cable as a kickstand as seen below. The orientation of the red stripe is not important.
 
 ![short-6-pin](https://github.com/user-attachments/assets/23657f69-dc26-48ab-b520-0758517b9bc3)  
 *Use the ribbon cable like a kickstand*
@@ -116,11 +116,18 @@ Cover the face of the enclosure with blue painter’s tape making the overlappin
 
 ### 4. Solder the potentiometers (x6)
 
+> [!WARNING]
+> In the following sections, it is stated many times it is CRITICAL for the PCB to be soldered level and plumb to the pots and switches. This can't be stressed enough. If it is not plumb and level, you may have difficulty aligning the Daisy Seed's USB port with the enclosure cutout when you assemble the pedal.
+>
+> Take your time and be extra meticulous. It will pay off later with a USB port that is perfectly centered in the cutout.
+>
+> ![centered-usb](https://github.com/user-attachments/assets/5c79f580-4b6f-4367-8428-1e9eb1d92086)
+
 Remove the washers and nuts from the potentiometers and set them aside for now.
 
 Use a pair of needle nose pliers to break the small locating tabs off each potentiometer. (Leaving these tabs in place would stop the potentiometers from sitting flush against the enclosure.)
 
-Place the 3 clear plastic pot covers on 3 of the 10K pots. These pots will be soldered into the _POT4_, _POT5_, and _POT6_ positions on the PCB. The pot covers keep the backs of the pots from shorting on the back of the PCB.
+Place the 3 clear plastic pot covers on 3 of the 10K pots. There is a slight cutout in the lip of each pot cover; this cutout should be oriented toward the solder pins so the pot cover slides down as far as possible on the pot body. These pots will be soldered into the _POT4_, _POT5_, and _POT6_ positions on the PCB. The covers keep the pots from shorting on the back of the PCB.
 
 ![pot456-pads](https://github.com/user-attachments/assets/8cacf50e-cabe-439f-8e43-5b42a6546e0c)  
 *Solder pads for pots 4, 5, and 6*
