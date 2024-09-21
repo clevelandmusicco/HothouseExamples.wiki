@@ -164,7 +164,7 @@ After soldering the first lug on _SW_3_, perform the following steps **while sti
 2. Solder the middle pin on _POT5_. Recheck for level and position and reflow the solder if needed.
 3. Solder the middle pins on _POT3_ and _POT1_.
 
-At this point you have a stable base for the rest of the switch and pot soldering operations. You have soldered 5 of 27 total pins and lugs. You can proceed to place and solder the remaining pots and switches in any order you like, _**but continue to focus on keeping the PCB level, and the pots and switches flush to the enclosure.**_
+At this point you have a stable base for the rest of the switch and pot soldering operations. You have soldered 5 of 27 total pins and lugs. You can proceed to place and solder the remaining pots and switches in any order you like, _**but go slow and continue to focus on keeping the PCB level, and the pots and switches flush to the enclosure.**_
 
 ### 5. Solder the 2” 6-pin ribbon cable
        
