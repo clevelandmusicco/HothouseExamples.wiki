@@ -76,14 +76,11 @@ For reference, here’s a picture of an assembled Hothouse. As you go through th
 > [!NOTE] 
 > A helping hand tool might be useful for this step.
 
-There are 2 long lines of 20 staggered pads running left-to-right on the top half of the PCB. You will be soldering 1 header into each line. The headers should be assembled so the solder joints are on the back of the PCB (the side that reads #HEYJELLYBEAN) and the black plastic bits are on the top side with all the components (refer to the pictures).
-
-![header-pads](https://github.com/user-attachments/assets/500a8da4-f022-4f19-96c4-1c2c9c823ad4)  
-*The header solder pads*
+There are 2 long lines of 20 staggered pads running left-to-right on the top half of the PCB. You will be soldering 1 header into each line. The headers should be assembled so the solder joints are on the back of the PCB (the side that reads **#HEYJELLYBEAN**) and the black plastic bits are on the top side with all the components (refer to the pictures).
 
 Solder 1 pin on each header and ensure the positioning is correct before soldering the rest. Adjust as necessary. Now, rinse and repeat 38 more times :)
 
-![headers-installed](https://github.com/user-attachments/assets/8bd9953a-2a94-4557-bc8b-53d089822300)  
+![headers-installed](https://github.com/user-attachments/assets/7602a83a-aab0-473e-879f-06f71bfd198d)  
 *Headers install perpendicular to the PCB face*
 
 > [!IMPORTANT]
@@ -96,12 +93,12 @@ Solder 1 pin on each header and ensure the positioning is correct before solderi
 
 It might seem strange doing this so soon, but it must be done before soldering in the potentiometers. Otherwise, you won't have access to solder this cable in after the pots are in place. This will be more clear a few steps from now.
 
-Flip the main PCB over to the side that reads "#HEYJELLYBEAN". Remove the pre-scored insulation from one end of the ribbon cable, insert the wires through the 6 holes at the top of the PCB (just above POT 2), and use the ribbon cable as a kickstand as seen below. The orientation of the red stripe is not important.
+Flip the main PCB over to the side that reads **#HEYJELLYBEAN**. Remove the pre-scored insulation from one end of the ribbon cable, insert the wires through the 6 holes at the top of the PCB (just above POT 2), and use the ribbon cable as a kickstand as seen below. The orientation of the red stripe is not important.
 
 ![short-6-pin](https://github.com/user-attachments/assets/23657f69-dc26-48ab-b520-0758517b9bc3)  
 *Use the ribbon cable like a kickstand*
 
-Use a small bead of solder on each of the bare wires. Reminder: the solder goes on the side that reads "#HEYJELLYBEAN". Ultimately, this short cable will connect to the I/O & Power daughterboard as seen in this image of a fully-assembled pedal.
+Use a small bead of solder on each of the bare wires. Reminder: the solder goes on the side that reads **#HEYJELLYBEAN**. Ultimately, this short cable will connect to the I/O & Power daughterboard as seen in this image of a fully-assembled pedal.
 
 ![6-pin-assembled](https://github.com/user-attachments/assets/c1843985-a734-4772-8a0a-4e0d8a329538)  
 *The short ribbon cable in a fully-assembled Hothouse*
