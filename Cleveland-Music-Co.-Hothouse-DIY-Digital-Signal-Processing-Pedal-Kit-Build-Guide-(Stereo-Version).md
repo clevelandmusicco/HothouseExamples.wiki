@@ -1,9 +1,6 @@
 > [!NOTE]
 > **THIS IS THE BUILD DOC FOR THE STEREO VERSION OF THE HOTHOUSE.** If you bought the mono version, the build guide can be found [here](https://github.com/clevelandmusicco/HothouseExamples/wiki/Cleveland-Music-Co.-Hothouse-DIY-Digital-Signal-Processing-Pedal-Kit-Build-Guide-(Mono-Version)). If you're not sure what you have, look at the largest PCB in the kit to confirm: the stereo version will read "Stereo" along the right edge of the face.
 
-> [!WARNING]
-> Many of the pictures in this guide feature the mono version of the PCBs, and some steps have no pictures at all. Apologies in advance for any confusion! We're working to take more pictures and update the guide as quickly as possible. In the meantime, the picture of the guts of a fully-assembled pedal near the top of this guide is the best source of truth.
-
 ![hothouse-front-1k](https://github.com/user-attachments/assets/739efb6c-dfa7-435d-a245-e95e415d3cec)  
 *The Cleveland Music Co. Hothouse DIY Digital Signal Processing Pedal Kit*
 
@@ -187,12 +184,12 @@ Remove the washers and nuts from both momentary foot switches. Put a nut back on
 
 Insert the foot switches into the corresponding _FOOTSWITCH 1_ and _FOOTSWITCH 2_ enclosure holes with the solder lugs sticking up and the switches oriented with the curved end facing out and the straight end facing in. (The back of the PCB indicates this orientation, but remember that this is the BACK of the PCB and you will be soldering on the TOP like the image below!)
 
-![footswitch-solder](https://github.com/user-attachments/assets/56075720-b0d6-4943-9521-ea178253f9cf)  
+![footswitch-solder2](https://github.com/user-attachments/assets/a886227f-9bb2-48a0-94e3-4a3818e506c9)  
 *Solder on this side!*
 
-Place the PCB on the 4 solder lugs with the top side of the PCB up (matching the picture above). There is some available wiggle room to allow for manufacturing tolerances, but it’s best to try to solder the switches as close to one another as possible. This ensures clearance between the switches and the enclosure walls later.
+Place the PCB on the 4 solder lugs with the top side of the PCB up (matching the picture above). By design, there is some available wiggle room to allow for manufacturing tolerances, but it’s best to try to solder the switches as close to one another as possible and to keep them straight. This ensures clearance between the switches and the enclosure walls later.
 
-Be ready to feed a lot of solder as you solder each of the 4 lugs.
+**Be ready to feed a lot of solder as you solder each of the 4 lugs!**
 
 > [!IMPORTANT]
 > **DO NOT solder the LEDs yet!**
@@ -209,58 +206,64 @@ Be ready to feed a lot of solder as you solder each of the 4 lugs.
 
 Place the DC power jack on the BACK of the PCB (there is a footprint on the silkscreen) and solder the pins on the TOP. The side you should be soldering reads “Solder this side”. The jack should protrude from the edge of the PCB.
 
+> [!TIP]
+> If you don't have a helping hand tool, get creative; we like to use a pair of needle nose pliers.
+>
+> ![dc-jack-solder](https://github.com/user-attachments/assets/63fdcae4-0981-412c-bf1f-2edc3deddbde)
+
 ### 2. Solder the audio jacks (x2)
 
 Insert the audio jack pins through the BACK of the PCB with the female jacks facing the same direction as the DC power jack. All three jacks should be oriented the same direction and slightly protrude from the edge of the PCB.
 
 The audio jacks make a handy table that you can easily rest the PCB On while you solder.
        
-![table](https://github.com/user-attachments/assets/eb1f28dc-9771-47d6-8ed0-b7bde0d4fd6f)  
+![audio-jacks](https://github.com/user-attachments/assets/a6ad2445-19da-4dfb-a64e-f7d4b9309a61)  
 *Using the audio jacks as a table jig*
-
-### 3. Solder the 1” 6-pin ribbon cable
-
-Remove the remaining pre-scored insulation from the 1” 6-pin ribbon cable. Insert the 6 wires through the back of the PCB so the wires protrude from the top. The cable is stiff enough to support the assembled I/O & Power PCB while you solder, but a helping hand tool might also be useful. Solder the 6 wires in place.
 
 ## Final assembly
 
 ### 1. Solder the Main PCB to the Switching & LED PCB with the ribbon cable.
 
-There are several ways to do this using the enclosure as a jig (be creative), but a helping hand tool might be the easiest. Use the method that is most comfortable for you.
+There are several ways to accomplish this using the enclosure as a jig (be creative), but below is a picture of how we like to do it.
 
-The Main PCB is connected to the Switching & LED PCB by mating the 2” ribbon cable to the corresponding pads. Again, it’s probably best conveyed with a picture.
+![main-to-switch-pcb](https://github.com/user-attachments/assets/284cb70d-28e5-4c6c-91b3-067b4fb00fb8)  
+*Using the enclosure as a jig while soldering the ribbon cable to the Switching & LED PCB*
 
-![hothouse-stereo-guts](https://github.com/user-attachments/assets/c8018be4-bf6a-4546-8475-5d9b87e67c6f)   
-*Remember this picture? Here it is again for convenience*
+Remove the pre-scored insulation from the ribbon cable. Insert the 6 wires through the back of the PCB and position the assembly as in the picture. Solder the 6 wires on the top side of the Switching & LED PCB.
+
+### 2. Solder the Audio I/O & DC Power PCB to the Main PCB
+
+Again, there are several ways you can do this, but here's a picture of how we do it.
+
+![io-to-main-pcb](https://github.com/user-attachments/assets/8ed606e3-31f1-497c-806f-296177cdc358)  
+*The 1" ribbon cable is stiff enough to hold the assembled PCB up*
+
+Insert the Main and Switching PCB assembly into the enclosure while gently bending the 2" ribbon cable that joins them. Remove the pre-scored insulation from the 1" ribbon cable and rest the Audio I/O & DC Power PCB on top of the 6 wires as in the picture. Now, solder the 2 outer wires, one at a time, while holding the PCB level. Once the 2 outer wires are soldered, you can solder the remaining 4 wires without needing to level the PCB.
        
-### 2. Dry fit the assembly
-
-1. Remove the blue painter’s tape from the enclosure.
-2. Now you’re going to load the whole PCB assembly into the enclosure as in the previous picture. This will require you to bend and shape the ribbon cables a little bit; particularly the 2” cables. Gently push the Switching & LED PCB toward the Main PCB until the entire assembly fits into the enclosure.
-3. Gently bend the short ribbon cable so the I/O PCB moves toward the 20-pin headers, insert the foot switches, toggle switches, and potentiometers into the back of the enclosure, through the holes and out the face side. Ensure there is a snug fit. You may have to push down on the main PCB a little to further shape the 2” ribbon cables.
-4. Test the fit of the I/O PCB by inserting the shafts of the audio jacks through the holes on the top of the enclosure. This is a tight fit, so be patient and take your time.
-
-At this point, everything should fit without force. The only adjustments you might need to make are to the shape of the ribbon cables.
-
 ### 3. Final assembly
 
-> [!NOTE]
-> The pictures in the following section are outdated and show the old mono version of the Hothouse, which had more ribbon cables. Please ignore these and refer to the LEDs in these images.
+1. Remove the painter's tape from the enclosure.
+2. Insert the 2 LEDs through the provided pads on the Switching & LED PCB so that the LEDs will feed through from the back of the enclosure. The longer leg goes in the pad marked with a + (this is the anode). To hold the LEDs in place while you do final assembly, splay the legs just slightly; only enough to keep the LEDs from falling out easily.
 
-1. Remove the dry fitted PCB assembly.
-2. Insert the 2 LEDs through the provided pads on the Switching & LED PCB so that the LEDs will feed through from the back of the enclosure. The longer leg goes in the pad marked with a + (this is the anode). To hold the LEDs in place while you do final assembly, splay the legs just slightly; only enough to keep the LEDs from falling out easily.  
-![splayed-leds](https://github.com/user-attachments/assets/89638af7-c13d-4134-b534-aa1021e5d9ec)  
+![splayed-leds](https://github.com/user-attachments/assets/96009985-3c34-47c4-983b-df8963e8b421)  
 *Gently splay the LEDs like this so they don't fall out*
-3. Now, holding the PCB assembly with the controls facing you, lower the enclosure over the pots and switches until they all come through. This is easier said than done, so a little wiggling will be required.
-4. Once the controls are through the holes, place a washer and nut on each potentiometer and hand tighten.
-5. Place a nut (no washer included) on each toggle switch and hand tighten.
-6. Place a washer and a nut on each foot switch and hand tighten.
-7. Flip the enclosure over and carefully feed the LEDs down and through the LED holes so the bulbs poke through the face. The holes are just the right size and won’t let the LEDs fall through. Solder and trim the leads.
 
-![leds-ready](https://github.com/user-attachments/assets/73ef0a06-1578-479f-997c-f36bcdb58173)  
+3. Gently push the Audio I/O & DC Power PCB toward the Daisy Seed headers, keeping the audio jacks slightly pointed down toward the Main PCB (this will allow clearance for the next step).
+4. Now, insert the whole assembly into the enclosure so the pots and switches all come through the face while while simultaneously inserting the audio jacks through the holes on the top of the enclosure. This is easier said than done, so a little wiggling will be required. Just be patient and don't apply force.
+5. Check the alignment of the Daisy Seed headers with the USB cutout. There is a little bit of tolerance that should allow you to move the Main PCB in the control holes until everything is in alignment.
+
+![aligned-headers](https://github.com/user-attachments/assets/9c6273b9-b226-4c01-8f4a-6aec0a2b3f2c)  
+*All this attention to detail was about making sure these headers align perfectly*
+
+6. Holding the Main PCB in position, turn it over and place a nut (no washer needed) on each toggle switch and hand tighten
+7. Place a washer and nut on each potentiometer and hand tighten.
+8. Place a washer and a nut on each foot switch and hand tighten.
+9. Flip the enclosure over and carefully feed the LEDs down and through the LED holes so the bulbs poke through the face. The holes are just the right size and won’t let the LEDs fall through. Solder and trim the leads.
+
+![leds-ready](https://github.com/user-attachments/assets/8a3fe7d0-7329-4d4a-8c63-a1c41bd43e07)  
 *The LEDs ready to be pushed down through the holes*
 
-![leds-in](https://github.com/user-attachments/assets/e2f99daf-a105-47da-9468-5879b2eec2f1)  
+![leds-in](https://github.com/user-attachments/assets/2166134a-dbf7-4aad-a2ef-bbb18f5fe250)  
 *The LEDs pushed down through the holes and ready to be soldered and trimmed*
 
 ### 4. Hardware dressing
@@ -270,7 +273,13 @@ You’re just about done!
 1. Use your sockets to tighten all the nuts on the face of the enclosure.
 2. Use your small flat head screwdriver to put the knobs on the potentiometers.
 3. Insert your Daisy Seed into the headers with pin 1 in the lower left hand position (and the USB connector facing left as in the pictures).
-4. Insert the audio jacks through the top holes of the enclosure and secure them with the provided nuts. There is a little bit of tolerance in this operation; use it to position the DC jack so it is roughly centered in the hole drilled for the barrel connector.
+4. Secure the audio jacks sticking through the top holes of the enclosure with the provided nuts. There is a little bit of tolerance in this operation; use it to position the DC jack so it is roughly centered in the hole drilled for the barrel connector.
+
+> [!TIP]
+> The short ribbon cable will bend just slightly during this operation. To control the direction of the bend, use a small tool (screwdriver, needle nose pliers, etc.) to gently bow the ribbon cable away from the Daisy Seed headers.
+>
+> ![ribbon-cable-bend](https://github.com/user-attachments/assets/fdd2ce38-91e5-4fdc-afc5-34f59920e629)
+
 5. Put the enclosure backing on with the provided screws and a Phillips head screwdriver.
 
 Congratulations! You’re ready to use your Hothouse.
