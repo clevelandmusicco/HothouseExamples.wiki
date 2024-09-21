@@ -75,7 +75,7 @@ For reference, here’s a picture of an assembled Hothouse. As you go through th
 
 There are 2 long lines of 20 staggered pads running left-to-right on the top half of the PCB. You will be soldering 1 header into each line. The headers should be assembled so the solder joints are on the back of the PCB (the side that reads **#HEYJELLYBEAN**) and the black plastic bits are on the top side with all the components (refer to the pictures).
 
-Using the minimum amount of solder required, solder 1 pin on each header and ensure the positioning of the header is correct. Adjust and reflow the solder if necessary. Now, rinse and repeat 38 more times 😉 **DO NOT USE MORE SOLDER THAN NEEDED! **
+Using the minimum amount of solder required, solder 1 pin on each header and ensure the positioning of the header is correct. Adjust and reflow the solder if necessary. Now, rinse and repeat 38 more times 😉 **DO NOT USE MORE SOLDER THAN NEEDED!**
 
 ![headers-installed](https://github.com/user-attachments/assets/7602a83a-aab0-473e-879f-06f71bfd198d)  
 *Headers install perpendicular to the PCB face ... NO LEANING!*
@@ -86,7 +86,7 @@ Using the minimum amount of solder required, solder 1 pin on each header and ens
 > [!TIP]
 > Some builders have reported that putting the headers on the pins of their Daisy Seed before soldering them to the PCB makes it easy to keep the headers perpendicular. With this approach, the Daisy Seed is used as a makeshift jig.
 
-Now, trim the leads of the header pins on the back of the PCB. You don't need to trim them flush to the board, but remove any portion of the pin rising out of each solder bead. This is important for getting a level PCB later, which ultimately helps align the Daisy Seed USB with the enclosure cutout.
+Now, trim the leads of the header pins on the back of the PCB. You don't need to trim them flush to the board, but remove any portion of the pin rising out of each solder bead. This is important for getting a level PCB later, which ultimately helps align the Daisy Seed USB port with the enclosure cutout.
 
 ### 2. Solder the shorter 6-pin ribbon cable
 
