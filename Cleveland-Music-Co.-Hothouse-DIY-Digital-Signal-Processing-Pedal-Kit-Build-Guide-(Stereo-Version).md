@@ -123,7 +123,7 @@ Cover the face of the enclosure with blue painter’s tape making the overlappin
 > ![centered-usb](https://github.com/user-attachments/assets/5c79f580-4b6f-4367-8428-1e9eb1d92086)  
 > *A perfectly-centered USB port. So satisfying.*
 
-Prepare the potentiometers by removing the washers and nuts from each pot and set them aside for now. Use a pair of needle nose pliers to snap off the small locating tabs off each pot. (Leaving these tabs in place would stop the pots from sitting flush against the enclosure.)
+Prepare the potentiometers by removing the washers and nuts from each pot and set them aside for now. Use a pair of needle nose pliers to snap the small locating tabs off each pot. (Leaving these tabs in place would stop the pots from sitting flush against the enclosure.)
 
 Place the 3 clear plastic pot covers on 3 of the 10K pots. There is a slight cutout in the lip of each pot cover; this cutout should be oriented toward the solder pins so the pot cover slides down as far as possible over the pot body. The covers keep the pots from shorting on the back of the PCB.
 
