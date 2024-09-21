@@ -29,7 +29,7 @@ What you’ll need:
 
 ### Review the kit contents
 
-![kit-inventory](https://github.com/user-attachments/assets/4acbe20e-facd-42b7-b917-6c4af9221c8f)
+![kit-inventory](https://github.com/user-attachments/assets/6e4079c1-9d16-43b5-b9ac-6580988ef192)
 
 Ensure you have all of the components pictured above:
 * 1 – enclosure with backplate and screws
