@@ -114,60 +114,60 @@ Cover the face of the enclosure with blue painter’s tape making the overlappin
 ![blue-tape](https://github.com/user-attachments/assets/b13aa47e-a2c1-4712-925a-599adc383e49)  
 *The enclosure masked off and ready to be used as a jig*
 
-### 4. Solder the potentiometers (x6)
+### 4. Solder the potentiometers (x6) and toggle switches (x3)
 
 > [!CAUTION]
-> In the following sections, it is stated many times it is **CRITICAL** for the PCB to be soldered level and plumb to the pots and switches. This can't be stressed enough. **If the PCB is not plumb and level, you may have difficulty aligning the Daisy Seed's USB port with the enclosure cutout later.**
+> In the following sections, it is stated many times that it is **CRITICAL** for the PCB to be soldered level to the pots, switches, and enclosure face. This can't be stressed enough. **If the PCB is not level, you may have difficulty aligning the Daisy Seed's USB port with the enclosure cutout later.**
 >
-> Follow these steps, take your time and be extra meticulous. It will pay off later with a USB port that is perfectly centered in the cutout as in the picture below.
+> So, follow these steps, take your time and be extra meticulous. It will pay off later with a USB port that is perfectly centered in the cutout as in the picture below.
 >
 > ![centered-usb](https://github.com/user-attachments/assets/5c79f580-4b6f-4367-8428-1e9eb1d92086)  
 > *A perfectly-centered USB port. So satisfying.*
 
-Remove the washers and nuts from the potentiometers and set them aside for now.
+Prepare the potentiometers by removing the washers and nuts from each pot and set them aside for now. Use a pair of needle nose pliers to snap off the small locating tabs off each pot. (Leaving these tabs in place would stop the pots from sitting flush against the enclosure.)
 
-Use a pair of needle nose pliers to break the small locating tabs off each potentiometer. (Leaving these tabs in place would stop the potentiometers from sitting flush against the enclosure.)
+Place the 3 clear plastic pot covers on 3 of the 10K pots. There is a slight cutout in the lip of each pot cover; this cutout should be oriented toward the solder pins so the pot cover slides down as far as possible over the pot body. The covers keep the pots from shorting on the back of the PCB.
 
-Place the 3 clear plastic pot covers on 3 of the 10K pots. There is a slight cutout in the lip of each pot cover; this cutout should be oriented toward the solder pins so the pot cover slides down as far as possible on the pot body. These pots will be soldered into the _POT4_, _POT5_, and _POT6_ positions on the PCB. The covers keep the pots from shorting on the back of the PCB.
+Prepare the toggle switches by removing the washers and nuts from each switch. **Now, put a nut back on each toggle switch and tighten it all the way to the switch body, followed by a locking washer. This is important for keeping the PCB level while soldering.** Set the other three nuts aside for now. The tabbed finish washer can be discarded.
 
-![pot456-pads](https://github.com/user-attachments/assets/8cacf50e-cabe-439f-8e43-5b42a6546e0c)  
-*Solder pads for pots 4, 5, and 6*
+With the masked enclosure face-up, insert the two outer toggle switches, one covered pot in the _KNOB 5_ hole, and two bare pots into the _KNOB 1_ and _KNOB 3_ holes of the enclosure. Place the components with the solder pins and lugs facing up and oriented toward the bottom of the enclosure as in the picture below. Also, place the 2 toggle switches so that the text on the sides of the switches face the same direction. (We like the "ON OFF ON" text on the left, so the groove on the shaft of each switch points up.)
 
-With the masked enclosure face-up, insert the 3 pots into the corresponding _KNOB 4_, _KNOB 5_, and _KNOB 6_ enclosure holes with the solder pins facing up and oriented toward the bottom of the enclosure (where the foot switch holes are). Place the PCB over the pins so that all 9 pins come through the pads. Solder each pin while keeping the PCB level.
+![pots-switches](https://github.com/user-attachments/assets/e994cc18-1413-4cbb-89a5-36ea34ada293)  
+*Place the pots and switches in the enclosure*
 
-![pots456](https://github.com/user-attachments/assets/8a363f87-74bd-4e3a-a423-55a8e902a012)  
-*Orient the pots like this*
+Now carefully lower the main PCB down over the solder pins and lugs as in the following picture. The pot pins should come through the POT3, POT1, and POT5 holes (three pins each). The solder lugs should come through the _SW_3_ and _SW_1_ holes (three lugs each).
 
-> [!WARNING]
-> In the picture below, the Daisy Seed headers are not soldered in to the PCB. But if you're following these steps, the headers will already be there. That's a good thing, because if you soldered the pots in first (as in the picture), you would not be able to solder the headers in since you wouldn't have access to the back of the PCB! This picture was made simply to demonstrate how to orient and solder the pots. 
+![first-components-ready](https://github.com/user-attachments/assets/81a0ab4d-d7c0-4a26-a9ae-95d62bf510bf)  
+*The first pots and switches ready to solder*
 
-![pots456-pcb](https://github.com/user-attachments/assets/c1044440-6db7-46b9-bfd3-7aeaf9c51d7b)  
-*Work the PCB down on to the pins for soldering*
+> [!CAUTION]
+> **CHECK THAT THE PCB IS LEVEL AND THE POTS AND SWITCHES ARE FLUSH AND PERPENDICULAR TO THE ENCLOSURE!** If the PCB is higher on the toggle switch side of the PCB, try removing the locking washers to level it. The locking washers were used in the above picture, however, the washers may or may not be necessary on your build, depending on how much solder you used while soldering the Daisy Seed headers.
 
-You’ll be using this jig technique for much of the rest of the build.
+This first solder joint is important and the explanation is a little complex, so read it a few times before proceeding.
 
-Now, repeat the process with the remaining 3 pots, but insert them into the _KNOB 1_, _KNOB 2_, and _KNOB 3_ enclosure holes. Position the PCB so the pins come through the _POT1_, _POT2_, and _POT3_ pads. Solder each pin while keeping the PCB level.
+You are going to solder the lug closest to the edge of the PCB on _SW_3_. While you do this, you need to obsessively do three things:
+1. Ensure the PCB is level and parallel to the face of the enclosure,
+2. Keep the pots and switches flush and perpendicular to the enclosure face, and ...
+3. Gently apply pressure to slide the PCB toward the footswitch and LED end of the enclosure without tipping the pots or switches; just use enough pressure so that the PCB is as far toward that end of the enclosure as it can be.
 
-![pot123-pads](https://github.com/user-attachments/assets/1fb6c9d6-28b6-4b45-96f1-ee9d95ff5132)  
-*Solder pads for pots 1, 2, and 3*
+This sounds trickier than it is in practice, so read that last bit again until you're confident.
 
-![allpots-pcb](https://github.com/user-attachments/assets/8fd7670a-fd74-40d9-8a5d-7e07c3c3e168)  
-*All 18 solder pins coming through the PCB*
+Now, while performing all three of these things, solder the the lug closest to the edge of the PCB on _SW_3_. **Be prepared to feed a lot of solder!** The PCB may not be flush against the base of the toggle switch lugs, and that's OK; it is far more important that the PCB is level and as far toward the footswitch end of the enclosure as possible. Refer to the below picture to see what you will eventually accomplish, but just focus on soldering this first lug for now.
 
-### 5. Solder the toggle switches (x3)
+![pots-and-switches-soldered](https://github.com/user-attachments/assets/dca99d19-c5b3-457d-935a-2e3c71939f7a)  
+*A level PCB with the switches and pots flush against the enclosure (note we used the optional locking washers here)*
 
-Remove all of the washers and nuts from from the toggle switches. Put a nut back on each toggle switch and tighten it all the way to the switch body. The interior lock washer and tabbed finish washer are optional (we usually discard them).
-       
-Place the 3 switches into the corresponding _SWITCH 1_, _SWITCH 2_, and _SWITCH 3_ enclosure holes with the solder lugs up and oriented vertically. Ensure the writing on the side of the switches is consistent: the ON-OFF-ON writing should be facing the same direction on all 3 switches.
+> [!TIP]
+> When soldering the toggle switches, if you hold the soldering iron to a lug for more than 2-3 seconds, it’s a good idea to take a break from that switch and wait a moment or two before returning to it. We don’t want to smell melting epoxy!
 
-Place the PCB on the switches so all 9 solder lugs come through the corresponding _SW_1_, _SW_2_, and _SW_3_ pads on the PCB.
+After soldering the first lug on _SW_3_, perform the following steps **while still obsessing over the PCB level and position, and keeping the switches and pots flush to the enclosure**:
+1. Solder the lug closest to the edge of the PCB on _SW_1_. Recheck for level and position and reflow the solder if needed.
+2. Solder the middle pin on _POT5_. Recheck for level and position and reflow the solder if needed.
+3. Solder the middle pins on _POT3_ and _POT1_.
 
-Be ready to feed a healthy dose of solder as you solder a lug on _SW_1_. Then solder a lug on _SW_2_. Then _SW_3_, and repeat the sequence on different lugs. The idea is to round-robin the operation so you don’t overheat a switch. Repeat until all 9 lugs are soldered.
+At this point you have a stable base for the rest of the switch and pot soldering operations. You can proceed to place and solder the remaining pots and switches in any order you like, but do continue to focus on a level PCB and keeping the pots and switches flush to the enclosure.
 
-> [!WARNING]
-> If you hold the soldering iron to a lug for more than 2-3 seconds, it’s a good idea to take a break from that switch and wait a moment or two before returning to it. We don’t want to smell melting epoxy!
-
-### 6. Solder the 2” 6-pin ribbon cable
+### 5. Solder the 2” 6-pin ribbon cable
        
 Remove the pre-scored insulation from one end of the 2” 6-pin ribbon cable. From the backside of the PCB, insert the pins of the ribbon cable through the 6 solder pads along the bottom edge of the PCB, so the wires protrude out the top of the PCB. The cable is stiff enough to act like a kickstand and hold the PCB up. Solder the 6 wires on the face of the PCB. In the picture below, you can see that the solder is on the top side of the PCB. 
 
