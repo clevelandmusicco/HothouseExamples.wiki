@@ -116,7 +116,7 @@ Cover the face of the enclosure with blue painter’s tape making the overlappin
 
 ### 4. Solder the potentiometers (x6)
 
-> [!CRITICAL]
+> [!CAUTION]
 > In the following sections, it is stated many times it is CRITICAL for the PCB to be soldered level and plumb to the pots and switches. This can't be stressed enough. If it is not plumb and level, you may have difficulty aligning the Daisy Seed's USB port with the enclosure cutout when you assemble the pedal.
 >
 > Take your time and be extra meticulous. It will pay off later with a USB port that is perfectly centered in the cutout.
