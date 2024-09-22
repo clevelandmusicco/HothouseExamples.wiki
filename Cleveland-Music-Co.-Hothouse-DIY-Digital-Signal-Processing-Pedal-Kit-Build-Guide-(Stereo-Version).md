@@ -217,7 +217,7 @@ Place the DC power jack on the BACK of the PCB (there is a footprint on the silk
 
 Insert the audio jack pins through the BACK of the PCB with the female jacks facing the same direction as the DC power jack. All three jacks should be oriented the same direction and slightly protrude from the edge of the PCB.
 
-The audio jacks make a handy table that you can easily rest the PCB On while you solder.
+The audio jacks make a handy table that you can easily rest the PCB on while you solder.
        
 ![audio-jacks](https://github.com/user-attachments/assets/a6ad2445-19da-4dfb-a64e-f7d4b9309a61)  
 *Using the audio jacks as a table jig*
@@ -251,7 +251,7 @@ Insert the Main and Switching PCB assembly into the enclosure while gently bendi
 *Gently splay the LEDs like this so they don't fall out*
 
 3. Gently push the Audio I/O & DC Power PCB toward the Daisy Seed headers, keeping the audio jacks slightly pointed down toward the Main PCB (this will allow clearance for the next step).
-4. Now, insert the whole assembly into the enclosure so the pots and switches all come through the face while while simultaneously inserting the audio jacks through the holes on the top of the enclosure. This is easier said than done, so a little wiggling will be required. Just be patient and don't apply force.
+4. Now, insert the whole assembly into the enclosure so the pots and switches all come through the face while simultaneously inserting the audio jacks through the holes on the top of the enclosure. This is easier said than done, so a little wiggling will be required. Just be patient and don't apply force.
 5. Check the alignment of the Daisy Seed headers with the USB cutout. There is a little bit of tolerance that should allow you to move the Main PCB in the control holes until everything is in alignment.
 
 ![aligned-headers](https://github.com/user-attachments/assets/9c6273b9-b226-4c01-8f4a-6aec0a2b3f2c)  
