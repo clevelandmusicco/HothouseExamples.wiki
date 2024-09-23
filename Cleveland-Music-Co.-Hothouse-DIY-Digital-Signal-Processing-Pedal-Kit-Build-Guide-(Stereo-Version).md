@@ -277,15 +277,16 @@ You’re just about done!
 
 1. Use your sockets to tighten all the nuts on the face of the enclosure.
 2. Use your small flat head screwdriver to put the knobs on the potentiometers.
-3. Insert your Daisy Seed into the headers with pin 1 in the lower left hand position (and the USB connector facing left as in the pictures).
-4. Secure the audio jacks sticking through the top holes of the enclosure with the provided nuts. There is a little bit of tolerance in this operation; use it to position the DC jack so it is roughly centered in the hole drilled for the barrel connector.
+3. Secure the audio jacks sticking through the top holes of the enclosure with the provided nuts. There is a little bit of tolerance in this operation; use it to position the DC jack so it is roughly centered in the hole drilled for the barrel connector.
+4. Insert your Daisy Seed into the headers with pin 1 in the lower left hand position (and the USB connector facing left as in the pictures).
 
 > [!TIP]
 > The short ribbon cable will bend just slightly during this operation. To control the direction of the bend, use a small tool (screwdriver, needle nose pliers, etc.) to gently bow the ribbon cable away from the Daisy Seed headers.
 >
 > ![ribbon-cable-bend](https://github.com/user-attachments/assets/fdd2ce38-91e5-4fdc-afc5-34f59920e629)
 
-5. Put the enclosure backing on with the provided screws and a Phillips head screwdriver.
+5. Leave the enclosure backing off while you program the Daisy Seed (at least the first time!). This is because you will either be using a [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) or a USB cable to flash it. For the USB approach, by default, you will need access to the RESET and BOOT buttons on the Daisy Seed. However, you can [program the hardware controls](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/ResetToBootloader) on the Hothouse to take care of that for you, if you wish.
+6. Once you've got the Daisy Seed programmed as you like, put the enclosure backing on with the provided screws and a Phillips head screwdriver.
 
 Congratulations! You’re ready to use your Hothouse.
 
