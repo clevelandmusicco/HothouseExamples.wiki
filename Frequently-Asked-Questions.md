@@ -1,6 +1,6 @@
 Below is a list of questions that are frequently asked. This is a living document, so check back often.
 
-### Q. Why does it say #HEYJELLYBEAN on the back of the main PCB?
+### Q. Why does it say #HEYJELLYBEAN on the PCBs?
 
 A. [This is why](https://www.gofundme.com/f/hopeforhealing-support-joe-ruotos-battle-a). Joey (a.k.a. Jellybean) and I met at Berklee College of Music in Boston, MA in the early 1990s and we were roommates during and after college. He's been my best friend ever since and he even married my cousin to make us officially relatives. #HEYJELLYBEAN is an inside joke that will be printed *somewhere* on all Cleveland Music Co. products going forward.
 
