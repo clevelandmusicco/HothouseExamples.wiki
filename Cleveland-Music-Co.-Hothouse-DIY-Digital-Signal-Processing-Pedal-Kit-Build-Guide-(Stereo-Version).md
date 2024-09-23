@@ -48,6 +48,8 @@ Ensure you have all of the components pictured above:
 * 3 – ON-OFF-ON toggle switches with mounting nuts and washers
 * 2 – momentary foot switches with mounting nuts and washers
 
+Occasionally, some of the solder pins on the potentiometers get slightly bent during shipping. This is completely normal and you can gently bend the pins back into position without any issue.
+
 ### Order of operations
 As of this writing, we have not done a video of the build process ... but wait ...
 
