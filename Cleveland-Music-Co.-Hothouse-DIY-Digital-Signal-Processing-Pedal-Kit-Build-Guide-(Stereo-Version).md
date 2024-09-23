@@ -285,7 +285,7 @@ You’re just about done!
 >
 > ![ribbon-cable-bend](https://github.com/user-attachments/assets/fdd2ce38-91e5-4fdc-afc5-34f59920e629)
 
-5. Leave the enclosure backing off while you program the Daisy Seed (at least the first time!). This is because you will either be using a [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) or a USB cable to flash it. For the USB approach, by default, you will need access to the RESET and BOOT buttons on the Daisy Seed. However, you can [program the hardware controls](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/ResetToBootloader) on the Hothouse to take care of that for you, if you wish.
+5. Leave the enclosure backing off while you program the Daisy Seed (at least the first time!). This is because you will either be using a [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) or a USB cable to flash it. For the mini debugger you'll need access to the JTAG header on the Daisy Seed, while the USB approach requires access to the RESET and BOOT buttons. However, you can [program the hardware controls](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/ResetToBootloader) on the Hothouse to take care of the reset to bootloader operation for you, if you wish.
 6. Once you've got the Daisy Seed programmed as you like, put the enclosure backing on with the provided screws and a Phillips head screwdriver.
 
 Congratulations! You’re ready to use your Hothouse.
@@ -296,11 +296,12 @@ If the Hothouse is already assembled and you want to replace or install the Dais
 
 1. Use a Phillips head screwdriver to remove the screws from the enclosure backing and set the backing and screws aside.
 2. Insert the Daisy Seed into the headers with pin 1 in the lower left hand position (as seen in the pictures in this guide).
-3. Put the enclosure backing on with the provided screws and a Phillips head screwdriver.
+3. Leave the enclosure backing off while you program the Daisy Seed (at least the first time!). This is because you will either be using a [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) or a USB cable to flash it. For the mini debugger you'll need access to the JTAG header on the Daisy Seed, while the USB approach requires access to the RESET and BOOT buttons. However, you can [program the hardware controls](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/ResetToBootloader) on the Hothouse to take care of the reset to bootloader operation for you, if you wish.
+4. Once the Daisy Seed is programmed as you like, put the enclosure backing on with the provided screws and a Phillips head screwdriver.
 
 ## Some usage tips
 
-* It’s highly recommended that you use the [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) with the Hothouse. This allows you to flash and debug the Daisy Seed while leaving it in the enclosure. The debugger’s flat ribbon cable rests underneath the enclosure (with the back off!) while the Hothouse sits on your work surface. Access to the JTAG header is not obstructed.
+* While doing extensive DSP programming, it’s highly recommended that you use the [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) with the Hothouse. This allows you to flash more quickly and to debug your code while it runs on the Daisy Seed. The debugger’s flat ribbon cable rests underneath the enclosure (with the back off!) while the Hothouse sits on your work surface. Access to the JTAG header is not obstructed.
 * When flashing or debugging with the ST LINK, make sure to supply 9V via the Hothouse’s DC jack. Otherwise, you will see an error similar to this when trying to program or debug the Daisy Seed:  
 ```console
 Info : STLINK V3J13M4 (API v3) VID:PID 0483:3754
