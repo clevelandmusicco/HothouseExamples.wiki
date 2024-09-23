@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!CAUTION]
 > **THIS IS THE BUILD DOC FOR THE LEGACY MONO VERSION OF THE HOTHOUSE.** If you purchased your kit in the month of September 2024, you likely bought the stereo version. The stereo version build guide can be found [here](https://github.com/clevelandmusicco/HothouseExamples/wiki/Cleveland-Music-Co.-Hothouse-DIY-Digital-Signal-Processing-Pedal-Kit-Build-Guide-(Stereo-Version)). If you're not sure what you have, look at the largest PCB in the kit to confirm: the mono version will read "(Standard)" along the right edge of the face, the stereo version will read "Stereo".
 
 ![hothouse-front-1k](https://github.com/user-attachments/assets/739efb6c-dfa7-435d-a245-e95e415d3cec)  
