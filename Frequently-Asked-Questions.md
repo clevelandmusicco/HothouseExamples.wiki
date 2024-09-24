@@ -4,6 +4,31 @@ Below is a list of questions that are frequently asked. This is a living documen
 
 A. [This is why](https://www.gofundme.com/f/hopeforhealing-support-joe-ruotos-battle-a). Joey (a.k.a. Jellybean) and I met at Berklee College of Music in Boston, MA in the early 1990s and we were roommates during and after college. He's been my best friend ever since and he even married my cousin to make us officially relatives. #HEYJELLYBEAN is an inside joke that will be printed *somewhere* on all Cleveland Music Co. products going forward.
 
+### Q. How can I put the Daisy Seed into bootloader (DFU) mode without pressing the buttons inside the Hothouse?
+
+A. Use `Hothouse::CheckResetToBootloader()` in your code. The suggested use is within the processing loop of your `main()` function. For example:
+
+```cpp
+int main() {
+ // Init stuff omitted
+
+ hw.StartAdc();
+ hw.StartAudio(AudioCallback);
+
+ while (true) {
+   hw.DelayMs(10);
+   hw.CheckResetToBootloader(); // If left footswitch is held down for 2 seconds, reset the Daisy Seed
+ }
+ return 0;
+}
+```
+This code enables the following functionality: if the left foot switch (_FOOTSWITCH_1_) is held down for 2 seconds, the LEDs will alternately flash 3 times and the Daisy Seed will reset into bootloader mode. At that point you can `make program-dfu` to flash the Daisy Seed, or use the [Daisy Web Programmer](https://electro-smith.github.io/Programmer/) with a precompiled binary.
+
+> [!TIP]
+> As of 24 Sep 2024, most of the examples in this repo already have this code baked in. This way, it's easy to try different examples without having to write your own code or press the buttons on the Daisy Seed. Just plug in your micro USB cable and leave the enclosure backing on!
+
+It's possible we'll add a dedicated hardware button somewhere on the Hothouse at a future date. For now, though, let us know how you get on with this approach.
+
 ### Q. Where can I find the Hothouse schematic(s)?
 
 A. Right here.
