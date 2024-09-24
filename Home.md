@@ -2,7 +2,9 @@ Use the menu on the right to navigate the wiki. Be sure to check back often as t
 
 ## Cleveland Music Co. examples
 
-### Stereo Examples (more coming soon ...)
+### Stereo Examples
+
+More coming soon ...
 
 * **[StereoReverbWithTails](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/StereoReverbWithTails)** - A great-sounding reverb with pre-delay, tails, and either true stereo-to-stereo or mono-to-stereo modes
 * **[HarmonicTremVerb](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/HarmonicTremVerb)** - Tremolo with rich harmonic and stereo "seasick" modes, and a stereo spring reverb effect
