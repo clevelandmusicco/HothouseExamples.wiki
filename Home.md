@@ -35,3 +35,5 @@ Just a handful of examples intended to show how to use the Hothouse with Pure Da
 
 > [!NOTE]
 > This repo is in its early days. Over time, it will grow with contributions from Cleveland Music Co., as well as&mdash;if all goes well&mdash;many more contributions from the community!
+>
+> Have a great effect you want to add to the repo? **PULL REQUESTS ARE WELCOME!**
