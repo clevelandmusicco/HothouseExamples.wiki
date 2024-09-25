@@ -11,6 +11,7 @@ More coming soon ...
 * **[ShimmerVerb](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/ShimmerVerb)** - Shimmer reverb with modulated reverb tails (dual-mono and due for a true stereo update)
 * **ModDelay** - Coming soon ... Modulated delay with vibrato or chorus mode, and a 5-minute looper
 * **[TriChorus](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/TriChorus)** - Chorus effect with three voices; capable of lush 80s tones as well as totally broken sounds (making it a sort of Fuzz Factory of chorus pedals)
+* **[StereoTest](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/StereoTest)** - A simple but useful utility project that generates a selectable wave type with variable frequency, amplitude, and panning options
 
 #### Ported from [DaisyExamples](https://github.com/electro-smith/DaisyExamples/tree/master)
 
