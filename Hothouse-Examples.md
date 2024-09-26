@@ -1,2 +1,42 @@
-We (try to) keep this page up to date, so check back often!
+> [!IMPORTANT]
+> We (try to) keep this page up to date, so check back often and don't forget to `git pull` the repo as a habit!
 
+## Cleveland Music Co. examples
+
+### Stereo Examples
+
+More coming soon ...
+
+* **[StereoReverbWithTails](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/StereoReverbWithTails)** - A great-sounding reverb with pre-delay, tails, and either true stereo-to-stereo or mono-to-stereo modes
+* **[HarmonicTremVerb](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/HarmonicTremVerb)** - Tremolo with rich harmonic and stereo "seasick" modes, and a stereo spring reverb effect
+* **[ShimmerVerb](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/ShimmerVerb)** - Shimmer reverb with modulated reverb tails (dual-mono and due for a true stereo update)
+* **ModDelay** - Coming soon ... Modulated delay with vibrato or chorus mode, and a 5-minute looper
+* **[TriChorus](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/TriChorus)** - Chorus effect with three voices; capable of lush 80s tones as well as totally broken sounds (making it a sort of Fuzz Factory of chorus pedals)
+* **[StereoTest](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/StereoTest)** - A simple but useful utility project that generates a selectable wave type with variable frequency, amplitude, and panning options
+* **[BasicSynth](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/BasicSynth)** - Turns your Hothouse into a USB MIDI monophonic synth with multiple waveforms, Moog filter, resonance, attack and decay controls
+
+#### Ported from [DaisyExamples](https://github.com/electro-smith/DaisyExamples/tree/master)
+
+Most of these are mono-to-stereo for now.
+
+* **[BasicChorus](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/BasicChorus)** - Tweakable chorus effect
+* **[BasicFlanger](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/BasicFlanger)** - Simple flanger effect with adjustable delay and feedback
+* **[BasicMultiDelay](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/BasicMultiDelay)** - 3 delay lines, each with tweakable time and feedback
+* **[BasicPhaser](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/BasicPhaser)** - Flexible phaser with 1-8 stages (poles)
+* **[BasicSpringReverb](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/BasicSpringReverb)** - Classic spring reverb effect
+* **[BasicTremolo](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/BasicTremolo)** - Tremolo as simple as it gets
+
+## Pure Data (Pd) examples
+
+Just a handful of examples intended to show how to use the Hothouse with Pure Data/[Plugdata](https://github.com/plugdata-team/plugdata) patches and hvcc.
+
+* **[Pure Data (Pd) examples](./pd)**
+
+## Community contributions
+
+* **[TremVerb](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/TremVerb)** - Tremolo / reverb effect contributed by [tele_player](https://forum.electro-smith.com/u/tele_player/summary) on the [Electrosmith Forums](https://forum.electro-smith.com/t/hothouse-dsp-pedal-kit/5631/14).
+
+> [!NOTE]
+> This repo is in its early days. Over time, it will grow with contributions from Cleveland Music Co., as well as&mdash;if all goes well&mdash;many more contributions from the community!
+>
+> Have a great effect you want to add to the repo? **PULL REQUESTS ARE WELCOME!**
