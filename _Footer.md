@@ -1,1 +1,1 @@
-Official Website: [clevelandmusicco.com](https://clevelandmusicco.com/hothouse-diy-digital-signal-processing-platform-kit/) | [Electrosmith Daisy Form](https://forum.electro-smith.com/) | [Electrosmith Daisy Discor](https://discord.gg/SuCtUsbD)
+Official Website: [clevelandmusicco.com](https://clevelandmusicco.com/hothouse-diy-digital-signal-processing-platform-kit/) | [Electrosmith Daisy Form](https://forum.electro-smith.com/) | [Electrosmith Daisy Discord](https://discord.gg/SuCtUsbD)
