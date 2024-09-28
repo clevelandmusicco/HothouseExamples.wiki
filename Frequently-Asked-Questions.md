@@ -6,7 +6,7 @@ A. [This is why](https://www.gofundme.com/f/hopeforhealing-support-joe-ruotos-ba
 
 ### Q. The knobs on my Hothouse don't turn smoothly. How do I fix that?
 
-A. It's likely the knob has slid down the shaft of the potentiometer and is no longer clearing the dressing nut below it. It can feel like the knob is "catching" on something at points in its rotation. This can happen due to jostling or vibration during shipping (if you bought an assembled pedal), or it can happen if you tend to push down on the knobs when you turn them (like I do, owing to my Neanderthal heritage). 
+A. It's likely the knob has slid down the shaft of the potentiometer and is no longer clearing the dressing nut below it. It can feel like the knob is "catching" on something at one or more spots in its rotation. This can happen due to jostling or vibration during shipping (if you bought an assembled pedal), or it can happen if you tend to push down on the knobs when you turn them (like I do, owing to my Neanderthal heritage). 
 
 The fix is super simple: using a small flathead screwdriver, loosen the brass set screw on the side of the knob, raise the knob up the shaft of the pot a tiny amount, re-tighten the set screw. Check for clearance and repeat as necessary.
 
