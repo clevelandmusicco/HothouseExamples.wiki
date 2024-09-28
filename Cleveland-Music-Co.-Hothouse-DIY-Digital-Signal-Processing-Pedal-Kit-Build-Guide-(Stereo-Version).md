@@ -303,6 +303,18 @@ If the Hothouse is already assembled and you want to replace or install the Dais
 
 ## Some usage tips
 
+> [!CAUTION]
+> **The Hothouse requires a 9V center negative power supply!** This is the industry standard for effects pedals, so using a power supply purpose-made for a BOSS-style pedal or pedal board would be fine. There is reverse-polarity protection in the Hothouse, so if you accidentally plug in a center positive supply for a short period of time, your Daisy Seed and the Hothouse itself will probably not be damaged. However, this can't be guaranteed, so please take care when selecting your power supply. It should have this symbol on it (which matches the graphic on the Hothouse enclosure):
+>
+> ![image](https://github.com/user-attachments/assets/b55e34c8-f1f9-4722-b60f-4d760491c665)
+
+### More about power
+
+* The Hothouse uses operational amplifiers to buffer the audio in and out of the Daisy Seed. These operational amplifiers are powered by the 9V supply. So, the Hothouse cannot produce sound without the 9V supply.
+* With a USB cable plugged in but no 9V supply, you might be able to get the LEDs on the Hothouse to light up (depending on what code you have flashed on it). This is because the 5V supplied by the USB is sufficient to power the Daisy Seed itself, but you will never hear sound coming from the Hothouse without a 9V supply powering the operational amplifiers.
+
+### Other random tips
+
 * While doing extensive DSP programming, it’s highly recommended that you use the [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) with the Hothouse. This allows you to flash more quickly and to debug your code while it runs on the Daisy Seed. The debugger’s flat ribbon cable rests underneath the enclosure (with the back off!) while the Hothouse sits on your work surface. Access to the JTAG header is not obstructed.
 * When flashing or debugging with the ST LINK, make sure to supply 9V via the Hothouse’s DC jack. Otherwise, you will see an error similar to this when trying to program or debug the Daisy Seed:  
 ```console
