@@ -311,7 +311,7 @@ If the Hothouse is already assembled and you want to replace or install the Dais
 ### More about power
 
 * The Hothouse uses operational amplifiers to buffer the audio in and out of the Daisy Seed. These operational amplifiers are powered by the 9V supply. So, the Hothouse cannot produce sound without the 9V supply.
-* With a USB cable plugged in but no 9V supply, you might be able to get the LEDs on the Hothouse to light up (depending on what code you have flashed on it). This is because the 5V supplied by the USB is sufficient to power the Daisy Seed itself, but you will never hear sound coming from the Hothouse without a 9V supply powering the operational amplifiers.
+* With a USB cable plugged in but no 9V supply, you might be able to get the LEDs on the Hothouse to light up (depending on what code you have flashed on it). This is because the 5V supplied by USB is sufficient to power the Daisy Seed itself, but you will never hear sound coming from the Hothouse without a 9V supply powering the operational amplifiers.
 
 ### Other random tips
 
