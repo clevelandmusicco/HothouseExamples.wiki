@@ -4,6 +4,12 @@ Below is a list of questions that are frequently asked. This is a living documen
 
 A. [This is why](https://www.gofundme.com/f/hopeforhealing-support-joe-ruotos-battle-a). Joey (a.k.a. Jellybean) and I met at Berklee College of Music in Boston, MA in the early 1990s and we were roommates during and after college. He's been my best friend ever since and he even married my cousin to make us officially relatives. #HEYJELLYBEAN is an inside joke that will be printed *somewhere* on all Cleveland Music Co. products going forward.
 
+### Q. The knobs on my Hothouse don't turn smoothly. How do I fix that?
+
+A. It's likely the knob has slid down the shaft of the potentiometer and is no longer clearing the dressing nut below it. It can feel like the knob is "catching" on something at points in its rotation. This can happen due to jostling or vibration during shipping (if you bought an assembled pedal), or it can happen if you tend to push down on the knobs when you turn them (like I do, owing to my Neanderthal heritage). 
+
+The fix is super simple: using a small flathead screwdriver, loosen the brass set screw on the side of the knob, raise the knob up the shaft of the pot a tiny amount, re-tighten the set screw. Check for clearance and repeat as necessary.
+
 ### Q. How can I put the Daisy Seed into flashable (DFU) mode without pressing the buttons inside the Hothouse?
 
 A. Use `Hothouse::CheckResetToBootloader()` in your code. The suggested use is within the processing loop of your `main()` function. For example:
