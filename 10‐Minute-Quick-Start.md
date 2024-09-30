@@ -153,7 +153,7 @@ You can also do everything we just did above from within VS Code. Any of the eff
 
 To run the above make commands from within VS Code, you can use the tasks defined in `src/BasicTremolo/.vscode/tasks.json`. To see the available tasks in VS Code, select `Terminal -> Run Task...` in the menus. A drop down list will appear with the defined tasks. For example, to clean, compile, and flash the current effect binary over USB, run the `build_and_program_dfu` task. This task essentially runs `make clean; make; make program-dfu` in the project's root directory (`src/BasicTremolo`). The JTAG programmer task is `build_and_program`.
 
-The tasks are the same across all of the Hothouse examples (defined in `src/EXAMPLE_NAME/.vscode/tasks.json), so they will all work no matter which example you're working on.
+The tasks are the same across all of the Hothouse examples (defined in `src/EXAMPLE_NAME/.vscode/tasks.json`), so they will all work no matter which example you're working on.
 
 <a name="dwp"/>
 
