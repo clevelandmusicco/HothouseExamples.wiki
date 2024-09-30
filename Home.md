@@ -4,6 +4,6 @@ The [Cleveland Music Co. Hothouse](https://clevelandmusicco.com/hothouse-diy-dig
 ## Popular Links
 
 * [**Current Hothouse Build Guide**](https://github.com/clevelandmusicco/HothouseExamples/wiki/Cleveland-Music-Co.-Hothouse-DIY-Digital-Signal-Processing-Pedal-Kit-Build-Guide-(Stereo-Version)) - The official build documentation for the current hardware version of the Hothouse. Whether you have a kit or a pre-assembled pedal, this page walks you through getting the Hothouse ready for programming.
+* [**10-Minute Quick Start**](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start) - Once you've got an assembled Hothouse pedal in-hand, this is your next stop.
 * [**List of Hothouse Examples**](https://github.com/clevelandmusicco/HothouseExamples/wiki/Hothouse-Examples) - A definitive list of the examples in this repository, loosely-organized with brief descriptions.
 * [**Frequently Asked Questions**](https://github.com/clevelandmusicco/HothouseExamples/wiki/Frequently-Asked-Questions) - A growing list of questions and answers. Check here first if you're having trouble figuring something out.
-* [**10-Minute Quick Start**] - Coming soon ...
