@@ -149,8 +149,16 @@ You can also do everything we just did above from within VS Code. Any of the eff
 > [!IMPORTANT]
 > Be sure to open the effect sub-directory of `src` like the `src/BasicTremolo` example above. This ensures that the tasks in `tasks.json` and the debug executable in `launch.json` work properly.
 
+
+
 <a name="dwp"/>
 
 ## Using the Daisy Web Programmer
 
 Alternatively, you can flash the Daisy Seed with a USB cable using the [Daisy Web Programmer](https://electro-smith.github.io/Programmer/).
+
+![image](https://github.com/user-attachments/assets/48bb6f46-fc8a-4ac1-9394-e02ce4a6a74d)
+
+Using the Web Programmer, you can flash any of the `.bin` files available at our [latest release page](https://github.com/clevelandmusicco/HothouseExamples/releases) to the Hothouse. Just download some or all of the `.bin` files and store them in a directory of your choosing.
+
+The "Display Help" button on the Web Programmer page walks you through the process. Once you get to the point where you select a `.bin` file to flash, simply select one of the Hothouse example `.bin` files. It really is that easy.
