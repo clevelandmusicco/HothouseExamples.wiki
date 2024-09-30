@@ -17,11 +17,12 @@ Clone the repo:
 git clone https://github.com/clevelandmusicco/HothouseExamples
 ```
 
-If you cloned the repo at some point in the past (perhaps when you first became interested in the Hothouse), be sure to pull the latest code. It is an active code base often getting many commits each week. From the root directory:
-
-```console
-git pull
-```
+> [!NOTE]
+> If you cloned the repo at some point in the past (perhaps when you first became interested in the Hothouse), be sure to pull the latest code. It is an active code base often getting many commits each week. From the root directory:
+>
+>```console
+>git pull
+>```
 
 Init and build the [libDaisy](https://github.com/electro-smith/libDaisy.git) and [DaisySP](https://github.com/electro-smith/DaisySP.git) libraries; these are included as submodules:
 
