@@ -1,3 +1,8 @@
+So, you've got your assembled Hothouse and you're raring to go. You've come to the right place. Let's do this.
+
+> [!TIP]
+> This quick start begins with the assumption most folks will want to eventually write their own effects code. If you don't want to do that (or if you're just impatient), you can skip to the last section on [**Using the Daisy Web Programmer**](#dwp).
+
 ## Prerequisites
 
 * **[A functioning Daisy development environment](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment)** - Nothing that comes after this will work until you have the Daisy toolchain installed, configured, and working properly. **IF YOU CAN'T COMPILE CODE FROM [DAISYEXAMPLES](https://github.com/electro-smith/DaisyExamples), YOU WON'T BE ABLE TO COMPILE THE HOTHOUSE EXAMPLES.** So, be sure to get things functioning as per the Electrosmith documentation.
@@ -34,9 +39,11 @@ make: Leaving directory '/SOME_FILE_PATH/HothouseExamples/DaisySP'
 
 If the build fails, the Daisy toolchain is not setup properly on your computer. Go through the [toolchain setup](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment) again and ensure you can build the [DaisyExamples](https://github.com/electro-smith/DaisyExamples) code examples before coming back here.
 
-## Build an example
+If everything builds successfully, you're ready to continue!
 
-In this quick start, we'll build the `BasicTremolo` example:
+## Build a Hothouse example
+
+In this quick start, we'll build the `BasicTremolo` example. From the root of your `HothouseExamples` directory:
 
 ```console
 cd src/BasicTremolo
@@ -105,10 +112,6 @@ Don't worry about `Error 74` ... it's normal 🤷🏼
 >
 > Read more about this in the [FAQ section of the wiki](https://github.com/clevelandmusicco/HothouseExamples/wiki/Frequently-Asked-Questions#q-how-can-i-put-the-daisy-seed-into-flashable-dfu-mode-without-pressing-the-buttons-inside-the-hothouse).
 
-### Daisy Web Programmer
-
-Alternatively, you can flash the Daisy Seed with a USB cable using the [Daisy Web Programmer](https://electro-smith.github.io/Programmer/).
-
 ### Flashing with a JTAG/SWD Debugger
 
 If you're using a [JTAG/SWD debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) (**AND WE HIGHLY RECOMMEND YOU DO** if you're doing development work!) there's no need to enter flashable mode on the Daisy Seed. Make sure the Daisy Seed has power either via the USB cable **OR** plug a 9V center-negative power supply into the Hothouse's DC jack. Now, simply run this command with your debugger attached (again, from the `src/BasicTremolo` directory):
@@ -145,3 +148,9 @@ You can also do everything we just did above from within VS Code. Any of the eff
 
 > [!IMPORTANT]
 > Be sure to open the effect sub-directory of `src` like the `src/BasicTremolo` example above. This ensures that the tasks in `tasks.json` and the debug executable in `launch.json` work properly.
+
+<a name="dwp"/>
+
+## Using the Daisy Web Programmer
+
+Alternatively, you can flash the Daisy Seed with a USB cable using the [Daisy Web Programmer](https://electro-smith.github.io/Programmer/).
