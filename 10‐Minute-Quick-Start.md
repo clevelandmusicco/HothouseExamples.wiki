@@ -26,10 +26,10 @@ This will take a moment or two even on a powerful computer with a fast internet 
 
 ```console
 [stuff omitted...]
-arm-none-eabi-ar rcs build/libdaisysp-lgpl.a  build/line.o build/balance.o build/compressor.o build/bitcrush.o [stuff omitted...] 
-make[1]: Leaving directory '/some_file_path/HothouseExamples/DaisySP/DaisySP-LGPL'
+arm-none-eabi-ar rcs build/libdaisysp-lgpl.a  build/line.o [more stuff omitted...] 
+make[1]: Leaving directory '/SOME_FILE_PATH/HothouseExamples/DaisySP/DaisySP-LGPL'
 Building DaisySP-LGPL
-make: Leaving directory '/some_file_path/HothouseExamples/DaisySP'
+make: Leaving directory '/SOME_FILE_PATH/HothouseExamples/DaisySP'
 ```
 
 If the build fails, the Daisy toolchain is not setup properly on your computer. Go through the [toolchain setup](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment) again and ensure you can build the [DaisyExamples](https://github.com/electro-smith/DaisyExamples) code examples before coming back here.
@@ -65,9 +65,14 @@ The resulting `basic_tremolo.bin` will be in `src/BasicTremolo/build`.
 
 ## Flashing the Hothouse
 
-To load an effect to your Hothouse, you will flash a compiled binary on to the Daisy Seed. There are two ways to do this: via a USB cable (using DFU), or with a JTAG/SWD debugger. In either case, you'll need to take the back of the Hothouse off the first time you flash an effect, so you can reach the Daisy Seed's buttons.
+To load an effect to your Hothouse, you will flash the compiled `basic_tremolo.bin` binary on to the Daisy Seed. There are two ways to do this:
 
-### USB (DFU)
+1. Via a USB cable (using DFU)
+2. With a JTAG/SWD debugger
+
+Use whichever method you prefer. In either case, you'll need to take the back off the Hothouse the first time you flash an effect. This is so you can reach the Daisy Seed's buttons.
+
+### Flashing over USB (DFU)
 
 Now that you've compiled the `BasicTremolo` code, connect the Daisy Seed (accessible via the cutout on the side of the Hothouse) to your computer with a USB cable. Then, enter flashable mode on your Daisy Seed (see pic [here](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment#4a-flashing-the-daisy-via-usb)). Finally, flash with the following command (from the `src/BasicTremolo` directory):
 
@@ -104,7 +109,7 @@ Don't worry about `Error 74` ... it's normal 🤷🏼
 
 Alternatively, you can flash the Daisy Seed with a USB cable using the [Daisy Web Programmer](https://electro-smith.github.io/Programmer/).
 
-### JTAG/SWD Debugger
+### Flashing with a JTAG/SWD Debugger
 
 If you're using a [JTAG/SWD debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) (**AND WE HIGHLY RECOMMEND YOU DO** if you're doing development work!) there's no need to enter flashable mode on the Daisy Seed. Make sure the Daisy Seed has power either via the USB cable **OR** plug a 9V center-negative power supply into the Hothouse's DC jack. Now, simply run this command with your debugger attached (again, from the `src/BasicTremolo` directory):
 
