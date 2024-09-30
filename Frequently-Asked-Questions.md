@@ -1,14 +1,27 @@
 Below is a list of questions that are frequently asked. This is a living document, so check back often.
 
+* [Why does it say #HEYJELLYBEAN on the PCBs?](#jellybean)
+* [The knobs on my Hothouse don't turn smoothly. How do I fix that?](#knobs)
+* [How can I put the Daisy Seed into flashable (DFU) mode without pressing the buttons inside the Hothouse?](#dfu)
+* [Where can I find the Hothouse schematic(s)?](#schematics)
+* [DaisySP-LGPL classes like ReverbSc aren't recognized by VS Code IntelliSense. Why?](#lgpl)
+* [`uint32_t` is not recognized as a valid type by VS Code IntelliSense. Why?](#uint32)
+
+<a name="jellybean"/>
+
 ### Q. Why does it say #HEYJELLYBEAN on the PCBs?
 
 A. [This is why](https://www.gofundme.com/f/hopeforhealing-support-joe-ruotos-battle-a). Joey (a.k.a. Jellybean) and I met at Berklee College of Music in Boston, MA in the early 1990s and we were roommates during and after college. He's been my best friend ever since and he even married my cousin to make us officially relatives. #HEYJELLYBEAN is an inside joke that will be printed *somewhere* on all Cleveland Music Co. products going forward.
+
+<a name="jellybean"/>
 
 ### Q. The knobs on my Hothouse don't turn smoothly. How do I fix that?
 
 A. It's likely the knob has slid down the shaft of the potentiometer and is no longer clearing the dressing nut below it. It can feel like the knob is "catching" on something at one or more spots in its rotation. This can happen due to jostling or vibration during shipping (if you bought an assembled pedal), or it can happen if you tend to push down on the knobs when you turn them (like I do, owing to my Neanderthal heritage). 
 
 The fix is super simple: using a small flathead screwdriver, loosen the brass set screw on the side of the knob, raise the knob up the shaft of the pot a tiny amount, re-tighten the set screw. Check for clearance and repeat as necessary.
+
+<a name="dfu"/>
 
 ### Q. How can I put the Daisy Seed into flashable (DFU) mode without pressing the buttons inside the Hothouse?
 
@@ -35,8 +48,9 @@ This code enables the following functionality: if the left foot switch (_FOOTSWI
 >
 > ![reset-gif](https://github.com/user-attachments/assets/ecc2f62b-7adb-42c4-8da9-a02bfdb50be0)
 
-
 It's possible we'll add a dedicated hardware button somewhere on the Hothouse at a future date. For now, though, let us know how you get on with this approach.
+
+<a name="schematics"/>
 
 ### Q. Where can I find the Hothouse schematic(s)?
 
@@ -63,6 +77,8 @@ A. Right here.
 
 ![image](https://github.com/user-attachments/assets/fdcf3800-e20c-4987-839c-d6614ebb30d5)  
 *The DC Power & Audio I/O Daughterboard*
+
+<a name="lgpl"/>
 
 ### Q. DaisySP-LGPL classes like ReverbSc aren't recognized by VS Code IntelliSense. Why?
 
@@ -100,6 +116,8 @@ Another option might be to add it to the defines in the `c_cpp_properties.json` 
 This works because you're forcing the IntelliSense engine to use the same `-D` flag as is defined in the Makefile at compile time. (See the [schema reference](https://code.visualstudio.com/docs/cpp/c-cpp-properties-schema-reference); the defines is "a list of preprocessor definitions for the IntelliSense engine to use while parsing files".)
 
 Still another option (to be used as a last resort) is to add a macro to the top of your `.cpp` file: `#define USE_DAISYSP_LGPL=1`. However, this is not recommended for [various reasons](https://google.github.io/styleguide/cppguide.html#Preprocessor_Macros).
+
+<a name="uint32"/>
 
 ### Q. `uint32_t` is not recognized as a valid type by VS Code IntelliSense. Why?
 
