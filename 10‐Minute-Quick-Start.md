@@ -29,7 +29,7 @@ make -C DaisySP
 
 This will take a moment or two even on a powerful computer with a fast internet connection. There will be a lot of output from the build scripts and they'll end unceremoniously with something like:
 
-```console
+```text
 [stuff omitted...]
 arm-none-eabi-ar rcs build/libdaisysp-lgpl.a  build/line.o [more stuff omitted...] 
 make[1]: Leaving directory '/SOME_FILE_PATH/HothouseExamples/DaisySP/DaisySP-LGPL'
@@ -52,7 +52,7 @@ make clean; make
 
 This should only take a few seconds and end with output that looks like this:
 
-```console
+```text
 [stuff omitted...]
 Memory region         Used Size  Region Size  %age Used
            FLASH:       81524 B       128 KB     62.20%
@@ -89,7 +89,7 @@ make program-dfu
 
 It will take a few seconds to write the effect to the Daisy Seed, and the output should look something like this:
 
-```console
+```text
 [stuff omitted...]
 Downloading element to address = 0x08000000, size = 81524
 Erase   	[=========================] 100%        81524 bytes
@@ -122,7 +122,7 @@ make program
 
 You should see something similar to this:
 
-```console
+```text
 [stuff omitted...]
 ** Programming Started **
 Info : Device: STM32H74x/75x
@@ -143,7 +143,7 @@ Flashing the Daisy Seed with the JTAG/SWD debugger takes a fraction of the time 
 > [!IMPORTANT]
 > Be sure to supply 9V via the Hothouse’s DC jack or 5V via USB to the Daisy Seed. Otherwise, you will see an error similar to this when trying to program or debug:
   
-```console
+```text
 Info : STLINK V3J13M4 (API v3) VID:PID 0483:3754
 Info : Target voltage: 0.003204
 Error: target voltage may be too low for reliable debugging
