@@ -323,3 +323,5 @@ Info : Target voltage: 0.003204
 Error: target voltage may be too low for reliable debugging
 Error: init mode failed (unable to connect to the target)
 ```
+
+Now, to get some software running on your Hothouse! Head over the [10-Minute Quick Start](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start). 
