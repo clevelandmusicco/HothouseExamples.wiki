@@ -1,10 +1,22 @@
+* [Overview](#over)
+* [Prerequisites](#prereq)
+* [Using `create_new_proj.py`](#script)
+* [The README.md](#readme)
+* [Tips for programming the Hothouse](#tips)
+
+<a name="over"/>
+
 ## Overview
 
 In the root of the HothouseExamples repository there is a helper script named `create_new_proj.py`. You can use this script to "bootstrap" a fresh new effect project, complete with all of the necessary includes, bypass logic, and the minimum files needed for a VS Code project with basic tasks and debug capabilities. Of course, you don't have to use this script; if you've got the knowledge to do everything from scratch, rock on! :metal:
 
+<a name="prereq"/>
+
 ## Prerequisites
 
 * **Python 3.x** - The the helper script and the commands on this page have been tested with `Python 3.10.14` and `Python 3.12.3`. It's assumed you've aliased one of these versions to the local `python` command, but adjust the commands as needed. (For example, `python3.12 create_new_proj.py` might work on your system.)
+
+<a name="script"/>
 
 ## Using `create_new_proj.py`
 
@@ -112,11 +124,18 @@ Your new effect will also be automatically recognized by the `build_examples.py`
 > [!TIP]
 > When executed, the `create_new_proj.py` script copies content from a template project directory while replacing some string tokens along the way. The template project is in `resources/_template` and can be customized to your liking.
 
-### The README file
+<a name="readme"/>
+
+## The README file
 
 The script will give you a `README.md` file with a suggested template for describing your effect and how the Hothouse hardware interacts with it.
 
 ![image](https://github.com/user-attachments/assets/0a284d6e-64d8-4aaf-baab-b476052dec44)  
 *README.md in the VS Code Preview window*
 
-This is the preferred format if you plan to submit a pull request for your effect to be included in the HothouseExamples repository!
+> [!NOTE]
+> This is the preferred format if you plan to submit a pull request for your effect to be included in the HothouseExamples repository!
+
+<a name="tips"/>
+
+## Tips for programming the Hothouse
