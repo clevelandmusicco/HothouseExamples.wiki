@@ -35,7 +35,22 @@ python create_new_proj.py --proj_name MyAwesomeEffect \
                           --your_email john.developer@email.domain
 ```
 
-This results in a new directory under `src`:
+You should see output similar to this:
+
+```text
+Creating src/MyAwesomeEffect/Makefile ...
+Creating src/MyAwesomeEffect/README.md ...
+Creating src/MyAwesomeEffect/my_awesome_effect.cpp ...
+Creating src/MyAwesomeEffect/.vscode/.cortex-debug.peripherals.state.json ...
+Creating src/MyAwesomeEffect/.vscode/.cortex-debug.registers.state.json ...
+Creating src/MyAwesomeEffect/.vscode/STM32H750x.svd ...
+Creating src/MyAwesomeEffect/.vscode/c_cpp_properties.json ...
+Creating src/MyAwesomeEffect/.vscode/launch.json ...
+Creating src/MyAwesomeEffect/.vscode/tasks.json ...
+Done!
+```
+
+This results in a new directory under `src` with this structure:
 
 ```text
 src/MyAwesomeEffect
@@ -59,6 +74,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out,
   // Stuff omitted for brevity
 
   for (size_t i = 0; i < size; ++i) {
+    
     // Copy left input to both outputs
     out[0][i] = out[1][i] = in[0][i];
 
