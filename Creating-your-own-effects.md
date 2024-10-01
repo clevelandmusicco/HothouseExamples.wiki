@@ -152,7 +152,7 @@ Let's start with the definitions of each mode the Hothouse is capable of:
 * **Mono-to-Stereo:** A single-channel mono input is processed and split into two output channels (left and right), creating a stereo effect from the mono source. For example, a mono keyboard signal processed through a stereo reverb effect.
 * **Stereo-to-Stereo:** A two-channel stereo input signal is processed and output as two stereo channels, preserving the left and right channel information throughout.
 
-It's hard to say what the most common modes would be, but it's probably fair to call dual-mono the least common given the Hothouse's pedal form factor. (It's not a 2 two channel piece of rack gear, in essence.) Of course, you can program and use it this way, though!
+It's hard to say what the most common modes would be, but it's probably fair to call dual-mono the least common given the Hothouse's pedal form factor. (It's not a piece of rack gear with two separate channels, in essence.) Of course, you can program and use it this way if you like!
 
 #### Mono-to-mono
 
