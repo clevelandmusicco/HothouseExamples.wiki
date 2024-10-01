@@ -147,9 +147,9 @@ This is a living list of tips submitted by customers and some general pointers o
 Let's start with the definitions of each mode the Hothouse is capable of:
 
 * **Mono-to-Mono:** A single-channel input signal is processed and output as a single-channel signal, maintaining its mono format throughout. The other channel is not used. 
-* **Dual-Mono:** Two independent mono signals are processed separately on two channels, often used when left and right channels each carry distinct mono signals. For example, applying different effects to two distinct mono guitar parts (... for some bizarre reason :wink:)
-* **Mono-to-Dual-Mono:** A single-channel mono input is processed, then duplicated and sent to both left and right output channels, with each channel carrying the same signal.
-* **Mono-to-Stereo:** A single-channel mono input is processed and split into two output channels (left and right), creating a stereo effect from the mono source. For example, a mono keyboard signal processed through a stereo delay.
+* **Dual-Mono:** Two independent mono signals are processed separately on two channels, often used when left and right channels each carry distinct mono signals. For example, applying different effects to two distinct mono guitar parts (... for some exceptional reason!)
+* **Mono-to-Dual-Mono:** A single-channel mono input is duplicated and sent to both left and right output channels, often with each channel carrying the same signal. However, it's also common for the original and the duplicated signal to be processed separately, such as in "dry/wet" setups.
+* **Mono-to-Stereo:** A single-channel mono input is processed and split into two output channels (left and right), creating a stereo effect from the mono source. For example, a mono keyboard signal processed through a stereo reverb effect.
 * **Stereo-to-Stereo:** A two-channel stereo input signal is processed and output as two stereo channels, preserving the left and right channel information throughout.
 
 It's hard to say what the most common modes would be, but it's probably fair to call dual-mono the least common given the Hothouse's pedal form factor. (It's not a 2 two channel piece of rack gear, in essence.) Of course, you can program and use it this way, though!
