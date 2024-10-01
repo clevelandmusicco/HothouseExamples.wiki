@@ -185,3 +185,9 @@ Alternatively, you can flash the Daisy Seed with a USB cable using the [Daisy We
 Using the Web Programmer, you can flash any of the `.bin` files available at our [latest release page](https://github.com/clevelandmusicco/HothouseExamples/releases) to the Hothouse. Just download some or all of the `.bin` files and store them in a directory of your choosing.
 
 The "Display Help" button on the Web Programmer page walks you through the process. Once you get to the point where you select a `.bin` file to flash, simply select one of the Hothouse example `.bin` files. It really is that easy.
+
+## What's next?
+
+Ready to explore the examples? Head over to [Hothouse Examples](https://github.com/clevelandmusicco/HothouseExamples/wiki/Hothouse-Examples).
+
+Or maybe you're ready to dive in and write your own effects? Check out [Creating Your Own Effects](https://github.com/clevelandmusicco/HothouseExamples/wiki/Creating-your-own-effects).
