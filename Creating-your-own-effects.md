@@ -170,7 +170,8 @@ This is likely to be one of the most common modes you will work with. An example
   for (size_t i = 0; i < size; ++i) {
     if (!bypass) {
       // Process the mono input with a stereo effect
-      chorus.Process(in[0][i]);
+      auto dry_sig = in[0][i];
+      chorus.Process(dry_sig);
 
       // Send the stereo-processed outputs to left and right out
       out[0][i] = chorus.GetLeft() * 2;
