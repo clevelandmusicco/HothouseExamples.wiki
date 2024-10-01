@@ -66,7 +66,7 @@ src/MyAwesomeEffect
     └── tasks.json
 ```
 
-Straight away, the code can be compiled and flashed as usual, but until you add your own code, the new effect will just write silence to the output when not bypassed. By default, `AudioCallback()` looks something like this (note the `TODO` comment):
+Straight away, the project can be compiled and flashed as usual, but until you add your own code, the new effect will just write silence to the output when not bypassed. By default, `AudioCallback()` looks something like this (note the `TODO` comment):
 
 ```cpp
 void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out,
