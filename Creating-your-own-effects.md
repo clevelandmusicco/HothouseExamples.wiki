@@ -1,1 +1,96 @@
-Coming soon...
+In the root of the HothouseExamples repository there is a helper script named `create_new_proj.py`. You can use this script to "bootstrap" a fresh new effect project, complete with all of the necessary includes, bypass logic, and the minimum files needed for a VS Code project with basic tasks and debug capabilities. 
+
+## Prerequisites
+
+* **Python 3.x** - The the helper script and the commands on this page have been tested with `Python 3.10.14` and `Python 3.12.3`. It's assumed you've aliased one of these versions to the local `python` command, but adjust the commands as needed. (For example, `python3.12 build_examples.py` might work on your system.)
+
+## Creating your own effect
+
+Use the `create_new_proj.py` helper script to create a bare effect project in the `src` dir:
+
+```console
+python create_new_proj.py -h
+usage: create_new_proj.py [-h] --proj_name PROJ_NAME
+                              [--your_name YOUR_NAME]
+                              [--your_email YOUR_EMAIL]
+
+options:
+  -h, --help            show this help message and exit
+  --proj_name PROJ_NAME
+                        Name of the new project in camelCase or PascalCase.
+  --your_name YOUR_NAME
+                        Your name for use in the license and README.
+  --your_email YOUR_EMAIL
+                        Your email address for use in the license and README.
+
+```
+
+> [!NOTE]
+> `--your_name` and `--your_email` are optional. If they are omitted, the literal strings `Your Name` and `your@email` will be used in the new project code.
+
+```console
+cd HothouseExamples
+python create_new_proj.py --proj_name MyAwesomeEffect \
+                          --your_name "John Developer" \
+                          --your_email john.developer@email.domain
+```
+
+This results in a new directory under `src`:
+
+```text
+src/MyAwesomeEffect
+├── Makefile
+├── my_awesome_effect.cpp
+├── README.md
+└── .vscode
+    ├── c_cpp_properties.json
+    ├── .cortex-debug.peripherals.state.json
+    ├── .cortex-debug.registers.state.json
+    ├── launch.json
+    ├── STM32H750x.svd
+    └── tasks.json
+```
+
+Straight away, the code can be compiled and flashed as usual, but until you add your own code, the new effect will just write silence to the output when not bypassed. By default, `AudioCallback()` looks something like this (note the `TODO` comment):
+
+```cpp
+void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out,
+                   size_t size) {
+  // Stuff omitted for brevity
+
+  for (size_t i = 0; i < size; ++i) {
+    // Copy left input to both outputs
+    out[0][i] = out[1][i] = in[0][i];
+
+    if (!bypass) {
+      // TODO: replace silence with something awesome
+      out[0][i] = out[1][i] = 0.0f;
+    }
+  }
+}
+```
+
+Build your new effect as you would any other (`program-dfu` for USB and `program` for JTAG/SWD):
+
+```console
+cd src/MyAwesomeEffect
+make clean
+make
+```
+
+### Flash via USB (DFU)
+
+```console
+make program-dfu
+```
+
+### Flash via JTAG/SWD
+
+```console
+make program
+```
+
+Your new effect will also be automatically recognized by the `build_examples.py` helper script, and will be built along with all the other examples when running the script.
+
+> [!TIP]
+> When executed, the `create_new_proj.py` script copies content from a template project directory while replacing some string tokens along the way. The template project is in `resources/_template` and can be customized to your liking.
