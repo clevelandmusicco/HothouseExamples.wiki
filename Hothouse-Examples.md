@@ -1,7 +1,17 @@
 > [!IMPORTANT]
 > We (try to) keep this page up to date, so check back often and don't forget to `git pull` the repo as a habit!
 
-## Cleveland Music Co. examples
+## Getting the example `.bin` files
+
+To flash these examples on your Hothouse, you will need to either:
+
+* Setup a development environment as explained in the [10-Minute Quick Start](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start). Then you could compile the code and flash using `make` commands. **OR ...**
+
+* Download the compiled binaries from the [latest release page](https://github.com/clevelandmusicco/HothouseExamples/releases) and use the [Daisy Web Programmer](https://electro-smith.github.io/Programmer/) to flash them to the Hothouse.
+
+Neither approach is better than the other; it just comes down to your preference.
+
+## Official Cleveland Music Co. examples
 
 ### Stereo Examples
 
