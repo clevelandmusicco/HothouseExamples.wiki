@@ -89,7 +89,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out,
 
   for (size_t i = 0; i < size; ++i) {
     if (bypass) {
-      // Copy left input to both outputs (dual-mono)
+      // Copy left input to both outputs (mono to dual-mono)
       out[0][i] = out[1][i] = in[0][i];
     } else {
       // TODO: replace silence with something awesome
