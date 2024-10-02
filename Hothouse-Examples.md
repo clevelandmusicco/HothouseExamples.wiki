@@ -5,9 +5,11 @@
 
 To flash these examples on your Hothouse, you will need to either:
 
-* Setup a development environment as explained in the [10-Minute Quick Start](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start). Then you could compile the code and flash using `make` commands. **OR ...**
+* Setup a development environment as explained in the [10-Minute Quick Start](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start), after which, you could compile the code and flash using `make` commands
 
-* Download the compiled binaries from the [latest release page](https://github.com/clevelandmusicco/HothouseExamples/releases) and use the [Daisy Web Programmer](https://electro-smith.github.io/Programmer/) to flash them to the Hothouse (also explained at the [end of the 10-Minute Quick Start](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start#using-the-daisy-web-programmer)).
+**... OR ...**
+
+* Download the compiled binaries from the [latest release page](https://github.com/clevelandmusicco/HothouseExamples/releases) and use the [Daisy Web Programmer](https://electro-smith.github.io/Programmer/) to flash them to the Hothouse (also explained in the [10-Minute Quick Start](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start#using-the-daisy-web-programmer))
 
 Neither approach is better than the other; it just comes down to your preference.
 
