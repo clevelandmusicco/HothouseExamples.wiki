@@ -4,21 +4,71 @@ It can be confusing understanding the differences between _mono-to-mono_, _mono-
 
 ## Definitions
 
-Let's start with the definitions of each audio mode that stereo devices like the Hothouse are capable of:
+Let's start with the definitions of each audio mode that stereo devices like the Hothouse are capable of.
 
-* **Mono-to-Mono:** A single-channel input signal is processed and output as a single-channel signal, maintaining its mono format throughout. The other channel is not used. 
-* **Dual-Mono:** Two independent mono signals are processed separately on two channels, often used when left and right channels each carry distinct mono signals. For example, applying different effects to two distinct mono guitar parts (... for some exceptional reason!)
-* **Mono-to-Dual-Mono:** A single-channel mono input is duplicated and sent to both left and right output channels, often with each channel carrying the same signal. However, it's also common for the original and the duplicated signal to be processed separately, such as in "dry/wet" setups.
+### The Workhorses
+
+* **Mono-to-Mono:** A single-channel input signal is processed and output as a single-channel signal, maintaining its mono format throughout. The other channel is not used.
+* **Mono-to-Dual-Mono:** A single-channel mono input is (usually) processed, then duplicated and sent to both left and right output channels, each carrying the same signal.
 * **Mono-to-Stereo:** A single-channel mono input is processed and split into two output channels (left and right), creating a stereo effect from the mono source. For example, a mono keyboard signal processed through a stereo reverb effect.
 * **Stereo-to-Stereo:** A two-channel stereo input signal is processed and output as two stereo channels, preserving the left and right channel information throughout.
 
-It's hard to say what the most common modes would be, but it's probably fair to call dual-mono the least common given the Hothouse's pedal form factor. (It's not a piece of rack gear with two separate compressor channels, for example. Of course, you can program and use it this way if you like!)
+### The Outliers
+
+* **Dual-Mono:** Two independent mono signals are processed separately on two channels, where left and right channels each carry distinct mono signals. For example, applying the same (Or different!) processing to two distinct mono guitar parts.
+
+It's probably fair to call **dual-mono** the least common mode in our case, given the Hothouse's pedal form factor. (It's not a piece of rack gear with two separate compressor channels, for example. Of course, you can program and use it this way if you like!)
 
 ## Examples
 
+For consistency, all of the examples will use `daisysp::ReverbSc` because it has stereo inputs and outputs. The **mono-to-mono** example is the only complete code example; those that follow only present the code in the `AudioCallback` that makes them different.
+
 #### Mono-to-mono
 
-Example coming soon...
+Since the vast majority of guitar amplifier setups are mono, this is the typical mode for mono effects you find on a guitar pedal board. There are no controls for reverb decay, level, etc. here; we're just focused on how the audio channels and code interact.
+
+> [!IMPORTANT]
+> By convention,`in[0]` is wired to the tip of the Hothouse's TRS stereo input jack and is considered the left channel. `in[1]` is wired to the ring and considered the right channel. **So, if you plug a mono (TS) cable in, the signal will be at `in[0]` in your code.** The same is true for the TRS stereo output jack: `out[0]` is the tip (T or left), and `out[1]` is the ring (R or right).
+>
+> :bulb: **TIP:** Even if you are writing code with solely mono processing on the left channel in mind (guitar delay pedal, for example), it's a best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
+
+```cpp
+#include "daisysp.h"
+#include "hothouse.h"
+
+using namespace clevelandmusicco;
+using namespace daisy;
+using namespace daisysp;
+
+Hothouse hw;
+ReverbSc reverb;
+
+void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size) {
+  for (size_t i = 0; i < size; ++i) {
+    float dry_sig = in[0][i];  // Only use the left input
+    float wet_l, wet_r;
+
+    // Pass mono signal to reverb's left and right input;
+    // wet_l and wet_r are the outputs
+    reverb.Process(dry_sig, dry_sig, &wet_l, &wet_r);
+
+    out[0][i] = dry_sig + 0.5f * (wet_l + wet_r);  // Sum processed left and right
+    out[1][i] = 0.0f;                              // Mute the unused channel
+  }
+}
+
+int main() {
+  hw.Init();
+  hw.SetAudioBlockSize(48);
+  hw.SetAudioSampleRate(SaiHandle::Config::SampleRate::SAI_48KHZ);
+  reverb.Init(hw.AudioSampleRate());
+  hw.StartAdc();
+  hw.StartAudio(AudioCallback);
+
+  while (true) {
+  }
+}
+```
 
 #### Mono-to-dual-mono
 
