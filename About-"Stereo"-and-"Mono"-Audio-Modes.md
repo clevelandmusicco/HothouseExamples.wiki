@@ -94,6 +94,8 @@ Another (more practical example) is the default bypass behavior from most Hothou
 ```cpp
 void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size) {
   for (size_t i = 0; i < size; ++i) {
+    // Stuff omitted...
+
     if (bypass) {
       // Copy left input to both outputs (mono-to-dual-mono)
       out[0][i] = out[1][i] = in[0][i];
