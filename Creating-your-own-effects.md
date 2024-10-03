@@ -144,5 +144,7 @@ The script will give you a `README.md` file with a suggested template for descri
 
 This is a living list of tips submitted by customers and some general pointers on getting the most out of the Hothouse.
 
-Coming soon...
+* _Mono-to-mono? Mono-to-stereo?_ What's all this then? Read about [audio modes supported by the Hothouse](https://github.com/clevelandmusicco/HothouseExamples/wiki/About-%22Stereo%22-and-%22Mono%22-Audio-Modes) and see code that implements each mode.
+
+More coming soon...
 
