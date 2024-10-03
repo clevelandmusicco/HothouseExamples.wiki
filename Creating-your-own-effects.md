@@ -14,7 +14,7 @@ In the root of the HothouseExamples repository there is a helper script named `c
 
 ## Prerequisites
 
-* **Python 3.x** - The the helper script and the commands on this page have been tested with `Python 3.10.14` and `Python 3.12.3`. It's assumed you've aliased one of these versions to the local `python` command, but adjust the commands as needed. (For example, `python3.12 create_new_proj.py` might work on your system.)
+* **Python 3.x** - The helper script and the commands on this page have been tested with `Python 3.10.14` and `Python 3.12.3`. It's assumed you've aliased one of these versions to the local `python` command, but adjust the commands as needed. (For example, `python3.12 create_new_proj.py` might work on your system.)
 
 <a name="script"/>
 
