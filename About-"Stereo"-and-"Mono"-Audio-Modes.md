@@ -25,14 +25,14 @@ For consistency, all of the examples will use `daisysp::ReverbSc` because it has
 
 #### Mono-to-mono
 
-Since the vast majority of guitar amplifier setups are mono, this is the typical mode for mono effects you find on a guitar pedal board. There are no controls for reverb decay, level, etc. here; we're just focused on how the audio channels and code interact.
+Since the vast majority of guitar amplifier setups are mono, this is the typical mode for mono effects you find on a guitar pedal board. There are no controls for reverb decay, level, etc. in this example; we're just focused on how the audio channels and code interact.
 
 > [!IMPORTANT]
 > By convention,`in[0]` is wired to the tip of the Hothouse's TRS stereo input jack and is considered the left channel. `in[1]` is wired to the ring and considered the right channel. **So, when you plug a mono (TS) cable in, your code can access the signal at `in[0]`.** The ring of the jack is shorted to ground, so there will be no audio at `in[1]`.
 >
 > The same is true for the TRS stereo output jack: `out[0]` is the tip, T, or left, and `out[1]` is the ring, R, or right. The ring is shorted to ground when a mono cable is inserted.
 >
-> :bulb: **TIP** :bulb: Even if you are writing code with solely mono processing on the left channel in mind (for example, a mono guitar delay pedal), it's best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
+> :bulb: **TIP** - Even if you are writing code with solely mono processing on the left channel in mind (for example, a mono guitar delay pedal), it's best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
 
 ```cpp
 #include "daisysp.h"
@@ -47,11 +47,10 @@ ReverbSc reverb;
 
 void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size) {
   for (size_t i = 0; i < size; ++i) {
-    float dry_sig = in[0][i];  // Only use the left input
+    float dry_sig = in[0][i];  // Use left input channel (mono source)
     float wet_l, wet_r;
 
-    // Pass mono signal to reverb's left and right input;
-    // wet_l and wet_r are the outputs
+    // Process the dry signal into stereo (wet_l and wet_r)
     reverb.Process(dry_sig, dry_sig, &wet_l, &wet_r);
 
     out[0][i] = dry_sig + 0.5f * (wet_l + wet_r);  // Sum processed left and right
@@ -74,31 +73,63 @@ int main() {
 
 #### Mono-to-dual-mono
 
-Example coming soon...
+This may not be the most sensible example, but it is accurate; for mono-to-dual-mono, we copy the left output from the previous example to the right output. Just the affected `AudioCallback` code:
+
+```cpp
+void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size) {
+  for (size_t i = 0; i < size; ++i) {
+    float dry_sig = in[0][i];  // Use left input channel (mono source)
+    float wet_l, wet_r;
+
+    // Process the dry signal into stereo (wet_l and wet_r)
+    reverb.Process(dry_sig, dry_sig, &wet_l, &wet_r);
+
+    // Sum processed left and right and assign to both output channels
+    out[0][i] = out[1][i] = dry_sig + 0.5f * (wet_l + wet_r);
+  }
+}
+```
 
 #### Mono-to-stereo
 
-This is likely to be one of the most common modes you will work with. An example using `daisysp::Chorus`:
+This is likely to be one of the most common modes you will work with. Again, the relevant `AudioCallback` code:
 
 ```cpp
-  for (size_t i = 0; i < size; ++i) {
-    if (!bypass) {
-      // Process the mono input with a stereo effect
-      auto dry_sig = in[0][i];
-      chorus.Process(dry_sig);
+void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size) {
+    for (size_t i = 0; i < size; ++i) {
+        float dry_sig = in[0][i];  // Use left input channel (mono source)
+        float wet_l, wet_r;
+        
+        // Process the dry signal into stereo (wet_l and wet_r)
+        reverb.Process(dry_sig, dry_sig, &wet_l, &wet_r);
 
-      // Send the stereo-processed outputs to left and right out
-      out[0][i] = chorus.GetLeft() * 2;
-      out[1][i] = chorus.GetRight() * 2;
+        // Output the processed signal in stereo
+        out[0][i] = dry_sig + wet_l;  // Left output channel (dry + wet signal)
+        out[1][i] = dry_sig + wet_r;  // Right output channel (dry + wet signal)
     }
-  }
+}
 ```
 
-A typical variation if this pattern mixes the dry mono input signal with the stereo-processed output. This is essentially mixing two distinct modes; for example:
-
-1. The mono input sent to both output channels dry (mono-to-dual-mono);
-2. The mono input processed through a stereo reverb effect (mono-to-stereo mode).
+> [!NOTE]
+> You might notice that, technically speaking, the above example combines both _**mono-to-dual-mono**_ mode (the mono input signal is copied to both left and right outputs), and _**mono-to-stereo**_ mode (the mono input is processed and output in stereo). However, in practical application, your code could implement a mono-to-stereo "wet only" effect by omitting the dry signal from the output. Better yet: a dry/wet mix control... 
 
 #### Stereo-to-stereo
 
-Example coming soon...
+At this point, we barely need any comments. The relevant `AudioCallback` code:
+
+```cpp
+void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size) {
+    for (size_t i = 0; i < size; ++i) {
+        float dry_l = in[0][i];
+        float dry_r = in[1][i];
+        float wet_l, wet_r;
+        
+        // Process the left and right signals separately
+        reverb.Process(dry_l, dry_r, &wet_l, &wet_r);
+
+        // Output processed signals to stereo
+        out[0][i] = dry_left + wet_l;
+        out[1][i] = dry_right + wet_r;
+    }
+}
+```
