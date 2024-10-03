@@ -132,7 +132,7 @@ Your new effect will also be automatically recognized by the [`build_examples.py
 
 The script will give you a `README.md` file with a suggested template for describing your effect and how the Hothouse hardware interacts with it. If you specified your name and email with the `--your_name` and `--your_email` parameters, you'll see them near the top of the file.
 
-![image](https://github.com/user-attachments/assets/0a284d6e-64d8-4aaf-baab-b476052dec44)  
+![image](https://github.com/user-attachments/assets/f9680a68-a879-49c6-aac5-fd2993e60533)   
 *README.md in the VS Code Preview window*
 
 > [!NOTE]
