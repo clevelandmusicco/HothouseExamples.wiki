@@ -1,3 +1,11 @@
+* [Overview](#overview)
+* [Definitions](#definitions)
+* [Examples](#examples)
+  * [Mono-to-mono](#mono-to-mono)
+  * [Mono-to-dual-mono](#mono-to-dual-mono)
+  * [Mono-to-stereo](#mono-to-stereo)
+  * [Stereo-to-stereo](#stereo-to-stereo)
+
 ## Overview
 
 The differences between _mono-to-mono_, _mono-to-dual-mono_, _stereo-to-stereo_, and so on can be confusing. To make it easier to understand, some simple definitions and code examples are presented on this page.
@@ -24,7 +32,7 @@ It's probably fair to call **dual-mono** the least common mode in our case, give
 
 For consistency, all of the examples will use `daisysp::ReverbSc` because it has stereo inputs and outputs. The **mono-to-mono** example is the only complete code example; those that follow only present the code in the `AudioCallback` that makes them different.
 
-#### Mono-to-mono
+### Mono-to-mono
 
 Since the vast majority of guitar amplifier setups are mono, this is the typical mode for mono effects you find on a guitar pedal board. There are no controls for reverb decay, level, etc. in this example; we're just focused on how the audio channels and code interact.
 
@@ -72,7 +80,7 @@ int main() {
 >
 > :bulb: **TIP** - Even if you are writing code with solely mono processing on the left channel in mind (for example, a mono guitar delay pedal), it's best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
 
-#### Mono-to-dual-mono
+### Mono-to-dual-mono
 
 This may not be the most sensible example, but it is accurate; for mono-to-dual-mono, we copy the left output from the previous example to the right output. Just the affected `AudioCallback` code:
 
@@ -108,7 +116,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 }
 ```
 
-#### Mono-to-stereo
+### Mono-to-stereo
 
 This is likely one of the most common modes you will work with. Again, the relevant `AudioCallback` code:
 
@@ -131,7 +139,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 > [!NOTE]
 > You might notice that, technically speaking, the above example combines both _**mono-to-dual-mono**_ mode (the mono input signal is copied to both left and right outputs), and _**mono-to-stereo**_ mode (the mono input is processed and output in stereo). However, in practical application, your code might implement a true mono-to-stereo "wet only" effect by omitting the dry signal from the output. Better yet: a dry/wet mix control... 
 
-#### Stereo-to-stereo
+### Stereo-to-stereo
 
 At this point, we barely need any comments. The relevant `AudioCallback` code:
 
