@@ -28,9 +28,11 @@ For consistency, all of the examples will use `daisysp::ReverbSc` because it has
 Since the vast majority of guitar amplifier setups are mono, this is the typical mode for mono effects you find on a guitar pedal board. There are no controls for reverb decay, level, etc. here; we're just focused on how the audio channels and code interact.
 
 > [!IMPORTANT]
-> By convention,`in[0]` is wired to the tip of the Hothouse's TRS stereo input jack and is considered the left channel. `in[1]` is wired to the ring and considered the right channel. **So, if you plug a mono (TS) cable in, the signal will be at `in[0]` in your code.** The same is true for the TRS stereo output jack: `out[0]` is the tip (T or left), and `out[1]` is the ring (R or right).
+> By convention,`in[0]` is wired to the tip of the Hothouse's TRS stereo input jack and is considered the left channel. `in[1]` is wired to the ring and considered the right channel. **So, when you plug a mono (TS) cable in, your code can access the signal at `in[0]`.** The ring of the jack is shorted to ground, so there will be no audio at `in[1]`.
 >
-> :bulb: **TIP:** Even if you are writing code with solely mono processing on the left channel in mind (guitar delay pedal, for example), it's a best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
+> The same is true for the TRS stereo output jack: `out[0]` is the tip, T, or left, and `out[1]` is the ring, R, or right. The ring is shorted to ground when a mono cable is inserted.
+>
+> :bulb: **TIP:** Even if you are writing code with solely mono processing on the left channel in mind (for a guitar delay pedal, for example), it's a best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
 
 ```cpp
 #include "daisysp.h"
