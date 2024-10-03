@@ -40,13 +40,13 @@ options:
 ```
 
 > [!NOTE]
-> `--your_name` and `--your_email` are optional. If they are omitted, the literal strings `Your Name` and `your@email` will be used in the new project code.
+> `--your_name` and `--your_email` are optional. If they are omitted, the literal strings `Your Name` and `your@email` will be used in the new project code. Specifically, they will appear in the comments of the main `.cpp` file and in the generated `README.md`.
 
 ```console
 cd HothouseExamples
 python create_new_proj.py --proj_name MyAwesomeEffect \
                           --your_name "John Developer" \
-                          --your_email john.developer@email.domain
+                          --your_email john.dev72@email.domain
 ```
 
 You should see output similar to this:
@@ -99,13 +99,15 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out,
 }
 ```
 
-Build your new effect as you would any other (`program-dfu` for USB and `program` for JTAG/SWD):
+Build your new effect as you would any other:
 
 ```console
 cd src/MyAwesomeEffect
 make clean
 make
 ```
+
+Now flash the Hothouse with `program-dfu` for USB or `program` for JTAG/SWD.
 
 ### Flash via USB (DFU)
 
@@ -119,7 +121,7 @@ make program-dfu
 make program
 ```
 
-Your new effect will also be automatically recognized by the `build_examples.py` helper script, and will be built along with all the other examples when running the script.
+Your new effect will also be automatically recognized by the [`build_examples.py` helper script](https://github.com/clevelandmusicco/HothouseExamples/wiki/Using-the-build_examples.py-helper-script), and will be built along with all the other examples when running the script.
 
 > [!TIP]
 > When executed, the `create_new_proj.py` script copies content from a template project directory while replacing some string tokens along the way. The template project is in `resources/_template` and can be customized to your liking.
@@ -128,7 +130,7 @@ Your new effect will also be automatically recognized by the `build_examples.py`
 
 ## The README file
 
-The script will give you a `README.md` file with a suggested template for describing your effect and how the Hothouse hardware interacts with it.
+The script will give you a `README.md` file with a suggested template for describing your effect and how the Hothouse hardware interacts with it. If you specified your name and email with the `--your_name` and `--your_email` parameters, you'll see them near the top of the file.
 
 ![image](https://github.com/user-attachments/assets/0a284d6e-64d8-4aaf-baab-b476052dec44)  
 *README.md in the VS Code Preview window*
