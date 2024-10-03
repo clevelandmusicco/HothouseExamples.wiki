@@ -1,6 +1,6 @@
 ## Overview
 
-It can be confusing understanding the differences between _mono-to-mono_, _mono-to-dual-mono_, _stereo-to-stereo_, and so on. To make it easier, some simple definitions and code examples are presented on this page.
+The differences between _mono-to-mono_, _mono-to-dual-mono_, _stereo-to-stereo_, and so on can be confusing. To make it easier to understand, some simple definitions and code examples are presented on this page.
 
 ## Definitions
 
