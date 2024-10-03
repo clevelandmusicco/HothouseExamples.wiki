@@ -27,13 +27,6 @@ For consistency, all of the examples will use `daisysp::ReverbSc` because it has
 
 Since the vast majority of guitar amplifier setups are mono, this is the typical mode for mono effects you find on a guitar pedal board. There are no controls for reverb decay, level, etc. in this example; we're just focused on how the audio channels and code interact.
 
-> [!IMPORTANT]
-> By convention,`in[0]` is wired to the tip of the Hothouse's TRS stereo input jack and is considered the left channel. `in[1]` is wired to the ring and considered the right channel. **So, when you plug a mono (TS) cable in, your code can access the signal at `in[0]`.** The ring of the jack is shorted to ground, so there will be no audio at `in[1]`.
->
-> The same is true for the TRS stereo output jack: `out[0]` is the tip, T, or left, and `out[1]` is the ring, R, or right. The ring is shorted to ground when a mono cable is inserted.
->
-> :bulb: **TIP** - Even if you are writing code with solely mono processing on the left channel in mind (for example, a mono guitar delay pedal), it's best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
-
 ```cpp
 #include "daisysp.h"
 #include "hothouse.h"
@@ -71,6 +64,13 @@ int main() {
 }
 ```
 
+> [!IMPORTANT]
+> By convention,`in[0]` is wired to the tip of the Hothouse's TRS stereo input jack and is considered the left channel. `in[1]` is wired to the ring and considered the right channel. **So, when you plug a mono (TS) cable in, your code can access the signal at `in[0]`.** The ring of the jack is shorted to ground, so there will be no audio at `in[1]`.
+>
+> The same is true for the TRS stereo output jack: `out[0]` is the tip, T, or left, and `out[1]` is the ring, R, or right. The ring is shorted to ground when a mono cable is inserted.
+>
+> :bulb: **TIP** - Even if you are writing code with solely mono processing on the left channel in mind (for example, a mono guitar delay pedal), it's best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
+
 #### Mono-to-dual-mono
 
 This may not be the most sensible example, but it is accurate; for mono-to-dual-mono, we copy the left output from the previous example to the right output. Just the affected `AudioCallback` code:
@@ -89,10 +89,25 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
   }
 }
 ```
+Another (more practical example) is the default bypass behavior from most HothouseExamples effects:
+
+```cpp
+void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size) {
+  for (size_t i = 0; i < size; ++i) {
+    if (bypass) {
+      // Copy left input to both outputs (mono-to-dual-mono)
+      out[0][i] = out[1][i] = in[0][i];
+    } else {
+      // TODO: replace silence with something awesome
+      out[0][i] = out[1][i] = 0.0f;
+    }
+  }
+}
+```
 
 #### Mono-to-stereo
 
-This is likely to be one of the most common modes you will work with. Again, the relevant `AudioCallback` code:
+This is likely one of the most common modes you will work with. Again, the relevant `AudioCallback` code:
 
 ```cpp
 void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size) {
@@ -111,7 +126,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 ```
 
 > [!NOTE]
-> You might notice that, technically speaking, the above example combines both _**mono-to-dual-mono**_ mode (the mono input signal is copied to both left and right outputs), and _**mono-to-stereo**_ mode (the mono input is processed and output in stereo). However, in practical application, your code could implement a mono-to-stereo "wet only" effect by omitting the dry signal from the output. Better yet: a dry/wet mix control... 
+> You might notice that, technically speaking, the above example combines both _**mono-to-dual-mono**_ mode (the mono input signal is copied to both left and right outputs), and _**mono-to-stereo**_ mode (the mono input is processed and output in stereo). However, in practical application, your code might implement a true mono-to-stereo "wet only" effect by omitting the dry signal from the output. Better yet: a dry/wet mix control... 
 
 #### Stereo-to-stereo
 
