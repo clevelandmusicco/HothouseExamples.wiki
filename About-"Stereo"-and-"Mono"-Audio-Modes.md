@@ -15,7 +15,7 @@ Let's start with the definitions of each audio mode that stereo devices like the
 
 ### The Outliers
 
-* **Stereo-to-Mono:** Stereo left and right input signals are summed together, and then output on one mono channel.
+* **Stereo-to-Mono:** A two-channel stereo input signal is summed together and output as one mono channel.
 * **Dual-Mono:** Two independent mono signals are processed separately on two channels, where left and right channels each carry distinct mono signals. For example, applying the same (Or different!) processing to two distinct mono guitar parts.
 
 It's probably fair to call **dual-mono** the least common mode in our case, given the Hothouse's pedal form factor. (It's not a piece of rack gear with two separate compressor channels, for example. Of course, you can program and use it this way if you like!)
