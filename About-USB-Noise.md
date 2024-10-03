@@ -21,4 +21,4 @@
 > * Keep your cell phone on the other side of the room :wink: (I suspect everyone knows this, but just in case ...)
 > * And ... **IF** ... you still have issues, use a high-quality USB isolator. I have the Intona USB 2.0 Hi-Speed Isolator, and I have to use it when working on my development computer (which is decidedly NOT an audio setup). But when plugging the Hothouse directly into my DAW system through an audio interface, I don't need an isolator at all (not even with the USB cable plugged in).
 
-As with most technically complex things, your mileage may vary. There are so many variables specific to each setup, that it is impossible to diagnose and resolve all issues with a wiki page.
+As with most technically complex things, your mileage may vary. There are so many variables specific to each person's setup, that it is impossible to diagnose and resolve all issues with a wiki page. But if just one person finds this useful, it was worth posting here.
