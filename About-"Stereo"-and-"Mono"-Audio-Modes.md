@@ -32,7 +32,7 @@ Since the vast majority of guitar amplifier setups are mono, this is the typical
 >
 > The same is true for the TRS stereo output jack: `out[0]` is the tip, T, or left, and `out[1]` is the ring, R, or right. The ring is shorted to ground when a mono cable is inserted.
 >
-> :bulb: **TIP:** Even if you are writing code with solely mono processing on the left channel in mind (for a guitar delay pedal, for example), it's a best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
+> :bulb: **TIP** :bulb: Even if you are writing code with solely mono processing on the left channel in mind (for example, a mono guitar delay pedal), it's best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
 
 ```cpp
 #include "daisysp.h"
