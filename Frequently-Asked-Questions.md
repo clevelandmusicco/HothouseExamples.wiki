@@ -56,18 +56,7 @@ It's possible we'll add a dedicated hardware button somewhere on the Hothouse at
 
 A. Right here.
 
-**The mono version:**
-
-![main](https://github.com/user-attachments/assets/e188c8e9-03ed-448f-8c50-e51338edc8d3)  
-*The Main PCB (right-click and open in a new window or tab)*
-
-![sw_led](https://github.com/user-attachments/assets/632efdb6-b7bc-4f02-90d9-d861cda98834)  
-*The Footswitch & LED PCB*
-
-> [!NOTE]
-> Yes, there's a seemingly unnecessary ribbon cable in the mono version of the Hothouse (the long ribbon cable from the I/O PCB could just go straight to the main PCB instead of routing through the footswitch PCB). This is simply because the extra space on the footswitch PCB may be used for true bypass switching in a future version. The extra ribbon cable makes the main PCB forward-compatible. But none of this matters if you only need to see the schematic to help you better understand how your code interacts with the hardware.
-
-**The stereo version:**
+**The current stereo version:**
 
 ![image](https://github.com/user-attachments/assets/2f45a7f2-9597-4587-9ab9-f0e42bafcde1)  
 *The Main PCB (right-click and open in a new window or tab)*
@@ -77,6 +66,8 @@ A. Right here.
 
 ![image](https://github.com/user-attachments/assets/fdcf3800-e20c-4987-839c-d6614ebb30d5)  
 *The DC Power & Audio I/O Daughterboard*
+
+If you need the legacy mono version for some reason, let me know in the [Discussions](https://github.com/clevelandmusicco/HothouseExamples/discussions).
 
 <a name="lgpl"/>
 
