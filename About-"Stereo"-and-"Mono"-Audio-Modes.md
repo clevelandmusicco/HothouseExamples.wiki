@@ -5,6 +5,7 @@
   * [Mono-to-dual-mono](#mono-to-dual-mono)
   * [Mono-to-stereo](#mono-to-stereo)
   * [Stereo-to-stereo](#stereo-to-stereo)
+* [Switching between modes dynamically]
 
 ## Overview
 
@@ -160,4 +161,70 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 }
 ```
 
-## TODO: An example that switches between various modes...
+## Switching between modes dynamically
+
+In the real world, you might not always know beforehand how your code will be used, or maybe you just want the flexibility to handle most typical situations. Here's a simple way to use _TOGGLESWITCH_1_ to set the mode of the processing:
+
+* When the switch is UP, the code is _mono-to-mono_
+* When it's in the MIDDLE, we're in _mono-to-stereo_ mode
+* And DOWN gives us true _stereo-to-stereo_
+
+```cpp
+void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size) {
+    hw.ProcessAllControls();
+
+    Hothouse::ToggleswitchPosition sw1_pos = hw.GetToggleswitchPosition(Hothouse::TOGGLESWITCH_1);
+
+    for (size_t i = 0; i < size; ++i) {
+        float dry_l = in[0][i];  // Left input (mono for some modes)
+        float dry_r = (sw1_pos == Hothouse::TOGGLESWITCH_DOWN) ? in[1][i] : dry_l;
+
+        float wet_l, wet_r;
+        switch (sw1_pos) {
+            case Hothouse::TOGGLESWITCH_UP:
+            default:
+                // Mono-to-Mono with reverb applied
+                reverb.Process(dry_l, dry_l, &wet_l, &wet_r);
+                out[0][i] = dry_l + 0.5f * (wet_l + wet_r);
+                out[1][i] = 0.0f;
+                break;
+
+            case Hothouse::TOGGLESWITCH_MIDDLE:
+                // Mono-to-Stereo with reverb applied
+                reverb.Process(dry_l, dry_l, &wet_l, &wet_r);
+                out[0][i] = dry_l + wet_l;
+                out[1][i] = dry_l + wet_r;
+                break;
+
+            case Hothouse::TOGGLESWITCH_DOWN:
+                // Stereo-to-Stereo with reverb applied
+                reverb.Process(dry_l, dry_r, &wet_l, &wet_r);
+                out[0][i] = dry_l + wet_l;
+                out[1][i] = dry_r + wet_r;
+                break;
+        }
+    }
+}
+```
+
+Or, if you don't mind sacrificing readability for concision, here's a compact version (where it's a little tricky to follow the branching logic):
+
+```cpp
+void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size) {
+    hw.ProcessAllControls();
+
+    Hothouse::ToggleswitchPosition sw1_pos = hw.GetToggleswitchPosition(Hothouse::TOGGLESWITCH_1);
+
+    for (size_t i = 0; i < size; ++i) {
+        float dry_l = in[0][i];
+        float dry_r = (sw1_pos == Hothouse::TOGGLESWITCH_DOWN) ? in[1][i] : dry_l;
+
+        float wet_l, wet_r;
+        reverb.Process(dry_l, (sw1_pos == Hothouse::TOGGLESWITCH_DOWN) ? dry_r : dry_l, &wet_l, &wet_r);
+
+        // Handle output for each switch position
+        out[0][i] = dry_l + wet_l;  
+        out[1][i] = (sw1_pos == Hothouse::TOGGLESWITCH_UP) ? 0.0f : dry_r + wet_r;
+    }
+}
+```
