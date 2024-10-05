@@ -165,8 +165,8 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 
 In the real world, you might not always know beforehand how your code will be used, or maybe you just want the flexibility to handle most typical situations. Here's a simple way to use _TOGGLESWITCH_1_ to set the mode of the processing:
 
-* When the switch is UP, the code is _mono-to-mono_
-* When it's in the MIDDLE, we're in _mono-to-stereo_ mode
+* When the switch is UP, the processing is _mono-to-mono_
+* When the switch is in the MIDDLE, we're in _mono-to-stereo_ mode
 * And DOWN gives us true _stereo-to-stereo_
 
 ```cpp
@@ -183,21 +183,21 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
         switch (sw1_pos) {
             case Hothouse::TOGGLESWITCH_UP:
             default:
-                // Mono-to-Mono with reverb applied
+                // Mono-to-mono
                 reverb.Process(dry_l, dry_l, &wet_l, &wet_r);
                 out[0][i] = dry_l + 0.5f * (wet_l + wet_r);
                 out[1][i] = 0.0f;
                 break;
 
             case Hothouse::TOGGLESWITCH_MIDDLE:
-                // Mono-to-Stereo with reverb applied
+                // Mono-to-stereo
                 reverb.Process(dry_l, dry_l, &wet_l, &wet_r);
                 out[0][i] = dry_l + wet_l;
                 out[1][i] = dry_l + wet_r;
                 break;
 
             case Hothouse::TOGGLESWITCH_DOWN:
-                // Stereo-to-Stereo with reverb applied
+                // Stereo-to-stereo
                 reverb.Process(dry_l, dry_r, &wet_l, &wet_r);
                 out[0][i] = dry_l + wet_l;
                 out[1][i] = dry_r + wet_r;
