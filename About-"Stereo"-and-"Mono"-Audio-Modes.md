@@ -215,6 +215,11 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 
     Hothouse::ToggleswitchPosition sw1_pos = hw.GetToggleswitchPosition(Hothouse::TOGGLESWITCH_1);
 
+    // sw1_pos is handled like this:
+    //   TOGGLESWITCH_UP: mono-to-mono
+    //   TOGGLESWITCH_MIDDLE: mono-to-stereo
+    //   TOGGLESWITCH_DOWN: stereo-to-stereo
+
     for (size_t i = 0; i < size; ++i) {
         float dry_l = in[0][i];
         float dry_r = (sw1_pos == Hothouse::TOGGLESWITCH_DOWN) ? in[1][i] : dry_l;
@@ -222,7 +227,6 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
         float wet_l, wet_r;
         reverb.Process(dry_l, (sw1_pos == Hothouse::TOGGLESWITCH_DOWN) ? dry_r : dry_l, &wet_l, &wet_r);
 
-        // Handle output for each switch position
         out[0][i] = dry_l + wet_l;  
         out[1][i] = (sw1_pos == Hothouse::TOGGLESWITCH_UP) ? 0.0f : dry_r + wet_r;
     }
