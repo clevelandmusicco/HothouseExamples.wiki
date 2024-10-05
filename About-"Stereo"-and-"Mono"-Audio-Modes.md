@@ -5,7 +5,7 @@
   * [Mono-to-dual-mono](#mono-to-dual-mono)
   * [Mono-to-stereo](#mono-to-stereo)
   * [Stereo-to-stereo](#stereo-to-stereo)
-* [Switching between modes dynamically]
+* [Switching between modes dynamically](#switching-between-modes-dynamically)
 
 ## Overview
 
