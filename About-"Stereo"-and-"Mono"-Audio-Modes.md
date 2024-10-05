@@ -142,7 +142,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 ```
 
 > [!NOTE]
-> You might notice that, technically speaking, the above example combines both _**mono-to-dual-mono**_ mode (the mono input signal is copied to both left and right outputs), and _**mono-to-stereo**_ mode (the mono input is processed and output in stereo). However, in practical application, your code might implement a true mono-to-stereo "wet only" effect by omitting the dry signal from the output. Better yet: a dry/wet mix control... 
+> :neckbeard: _Technically_, the above example combines both _mono-to-dual-mono_ mode (the mono input signal is copied to both left and right outputs), **AND** _mono-to-stereo_ mode (the mono input is processed and output in stereo). However, in practical application, your code might implement a true mono-to-stereo "wet only" effect by omitting the dry signal from the output. Or better yet: a dry/wet mix control... 
 
 ### Stereo-to-stereo
 
