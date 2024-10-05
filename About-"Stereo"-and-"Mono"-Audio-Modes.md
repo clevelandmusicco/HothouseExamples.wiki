@@ -65,7 +65,10 @@ int main() {
   hw.Init();
   hw.SetAudioBlockSize(48);
   hw.SetAudioSampleRate(SaiHandle::Config::SampleRate::SAI_48KHZ);
+
   reverb.Init(hw.AudioSampleRate());
+  reverb.SetFeedback(0.7f); // Sensible default
+
   hw.StartAdc();
   hw.StartAudio(AudioCallback);
 
