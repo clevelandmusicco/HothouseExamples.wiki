@@ -97,6 +97,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
     // Process the dry signal into stereo (wet_l and wet_r)
     reverb.Process(dry_sig, dry_sig, &wet_l, &wet_r);
 
+    // Silly example; you likely wouldn't do this if you have stereo outputs:
     // Sum processed left and right and assign to both output channels
     out[0][i] = out[1][i] = dry_sig + 0.5f * (wet_l + wet_r);
   }
