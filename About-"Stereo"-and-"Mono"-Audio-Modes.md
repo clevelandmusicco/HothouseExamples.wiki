@@ -75,11 +75,11 @@ int main() {
 ```
 
 > [!IMPORTANT]
-> By convention,`in[0]` is wired to the tip of the Hothouse's TRS stereo input jack and is considered the left channel. `in[1]` is wired to the ring and considered the right channel. **So, when you plug a mono (TS) cable in, your code can access the signal at `in[0]`.** The ring of the jack is shorted to ground, so there will be no audio at `in[1]`.
+> By convention,`in[0]` is wired to the tip of the Hothouse's TRS stereo input jack and is considered the left channel. `in[1]` is wired to the ring and considered the right channel. **So, when you plug a mono (TS) cable in, your code accesses the signal at `in[0]`.** The ring of the jack is shorted to ground when using a TS cable, so there will be no audio at `in[1]`.
 >
-> The same is true for the TRS stereo output jack: `out[0]` is the tip, T, or left, and `out[1]` is the ring, R, or right. The ring is shorted to ground when a mono cable is inserted.
+> The same is true for the TRS stereo output jack: `out[0]` is the tip, T, or left, and `out[1]` is the ring, R, or right. The ring is shorted to ground when a TS cable is inserted.
 >
-> :bulb: **TIP** - Even if you are writing code with solely mono processing on the left channel in mind (for example, a mono guitar delay pedal), it's best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
+> :bulb: **TIP** - Even if you are writing code solely for mono processing on the left channel (for example, a mono guitar reverb pedal), it's best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
 
 ### Mono-to-dual-mono
 
