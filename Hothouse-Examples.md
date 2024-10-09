@@ -42,7 +42,7 @@ Most of these are mono-to-stereo for now.
 
 Just a handful of examples intended to show how to use the Hothouse with Pure Data/[Plugdata](https://github.com/plugdata-team/plugdata) patches and hvcc.
 
-* **[Pure Data (Pd) examples](./pd)**
+* **[Pure Data (Pd) examples](https://github.com/clevelandmusicco/HothouseExamples/tree/main/pd)**
 
 ## Community contributions
 
