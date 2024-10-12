@@ -9,15 +9,15 @@
 
 ## Overview
 
-The differences between _mono-to-mono_, _mono-to-dual-mono_, _stereo-to-stereo_, and so on can be confusing. To make it easier to understand, some simple definitions and code examples are presented on this page.
+The differences between _mono-to-mono_, _mono-to-dual-mono_, _stereo-to-stereo_, and so on, can be confusing. To make it easier to understand, some simple definitions and code examples are presented on this page.
 
 ## Definitions
 
-Let's start with the definitions of each audio mode that stereo devices like the Hothouse are capable of.
+Let's start by explaining each audio mode that stereo devices like the Hothouse are capable of.
 
 ### The Workhorses
 
-* **Mono-to-Mono:** A single-channel input signal is processed and output as a single-channel signal, maintaining its mono format throughout. The other channel is not used.
+* **Mono-to-Mono:** A single-channel input signal is processed and output as a single-channel signal, maintaining its mono format throughout. The other channel is not used. This is the typical mode for a mono guitar effect pedal.
 * **Mono-to-Dual-Mono:** A single-channel mono input is (usually) processed, then duplicated and sent to both left and right output channels, each carrying the same signal.
 * **Mono-to-Stereo:** A single-channel mono input is processed and split into two output channels (left and right), creating a stereo effect from the mono source. For example, a mono keyboard signal processed through a stereo reverb effect.
 * **Stereo-to-Stereo:** A two-channel stereo input signal is processed and output as two stereo channels, preserving the left and right channel information throughout.
@@ -81,8 +81,9 @@ int main() {
 > By convention,`in[0]` is wired to the tip of the Hothouse's TRS stereo input jack and is considered the left channel. `in[1]` is wired to the ring and considered the right channel. **So, when you plug a mono (TS) cable in, your code accesses the signal at `in[0]`.** The ring of the jack is shorted to ground when using a TS cable, so there will be no audio at `in[1]`.
 >
 > The same is true for the TRS stereo output jack: `out[0]` is the tip, T, or left, and `out[1]` is the ring, R, or right. The ring is shorted to ground when a TS cable is inserted.
->
-> :bulb: **TIP** - Even if you are writing code solely for mono processing on the left channel (for example, a mono guitar reverb pedal), it's best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
+
+> [!TIP]
+> Even if you are writing code solely for mono processing on the left channel (for example, a mono guitar reverb pedal), it's best practice to mute (write zeroes to) the unused right output channel. This ensures that if someone ever does use a stereo output cable, there won't be any unintended noise on the right channel.
 
 ### Mono-to-dual-mono
 
