@@ -62,6 +62,9 @@ When plugging the Hothouse output into your audio interface, use a Hi-Z (high-im
 
 Since it's almost impossible to accommodate every setup, it's ultimately up to the user to understand and implement appropriate gain-staging and impedance-matching in their environment.
 
+> [!CAUTION]
+> Eurorack VCA outputs use _modular level_, which can range from 5 V peak-to-peak to **as high as 10 V peak-to-peak**! This is significantly hotter than both instrument-level signals (100 mV to 1 V peak-to-peak) and even line-level signals (~1 V RMS or around 2.8 V peak-to-peak), and will result in severe distortion and clipping unless attenuated. While everything written above still applies, it's strongly recommended you use a reamp box or some other attenuator between a Eurorack VCA output and the Hothouse.
+
 <a name="knobs"/>
 
 ### Q. The knobs on my Hothouse don't turn smoothly. How do I fix that?
