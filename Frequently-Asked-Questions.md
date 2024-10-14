@@ -65,7 +65,7 @@ Since it's almost impossible to accommodate every setup, it's ultimately up to t
 > [!CAUTION]
 > Eurorack VCA outputs can send both AC (audio) signals and DC (control voltage or CV) signals. Don't send CV signals into the Hothouse; it was designed to work with AC-coupled audio signals only.
 >
-> Even if you can ensure that only AC signals are coming from your VCA outputs, it will still be at _modular level_, which can range from 5 V peak-to-peak to **as high as 10 V peak-to-peak**! This is significantly hotter than both instrument-level signals (100 mV to 1 V peak-to-peak) and even line-level signals (~1 V RMS or around 2.8 V peak-to-peak). This will result in severe distortion and clipping unless attenuated.
+> Even if you can ensure that only AC signals are coming from your VCA outputs, it will still be at _modular level_, which can range from 5 V peak-to-peak to **as high as 10 V peak-to-peak**! This is significantly hotter than both instrument-level signals and even line-level signals. This will almost certainly result in severe distortion and clipping unless attenuated.
 >
 > _**To avoid these issues altogether, it is strongly recommended you use a reamp box or some other DC-blocking attenuator between a Eurorack VCA output and the Hothouse.**_
 
