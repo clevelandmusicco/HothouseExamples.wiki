@@ -12,13 +12,13 @@ Below is a list of questions that are frequently asked. This is a living documen
 
 ### Q. Why does it say #HEYJELLYBEAN on the PCBs?
 
-A. [This is why](https://www.gofundme.com/f/hopeforhealing-support-joe-ruotos-battle-a). Joey (a.k.a. Jellybean) and I met at Berklee College of Music in Boston, MA in the early 1990s and we were roommates during and after college. He's been my best friend ever since and he even married my cousin to make us officially relatives. #HEYJELLYBEAN is an inside joke that will be printed *somewhere* on all Cleveland Music Co. products going forward.
+**A. [This is why](https://www.gofundme.com/f/hopeforhealing-support-joe-ruotos-battle-a).** Joey (a.k.a. Jellybean) and I met at Berklee College of Music in Boston, MA in the early 1990s and we were roommates during and after college. He's been my best friend ever since and he even married my cousin to make us officially relatives. #HEYJELLYBEAN is an inside joke that will be printed *somewhere* on all Cleveland Music Co. products going forward.
 
 <a name="dfu"/>
 
 ### Q. How can I put the Daisy Seed into flashable (DFU) mode without pressing the buttons inside the Hothouse?
 
-A. Use `Hothouse::CheckResetToBootloader()` in your code. The suggested use is within the processing loop of your `main()` function. For example:
+**A. Use `Hothouse::CheckResetToBootloader()` in your code.** The suggested use is within the processing loop of your `main()` function. For example:
 
 ```cpp
 int main() {
@@ -47,7 +47,7 @@ It's possible we'll add a dedicated hardware button somewhere on the Hothouse at
 
 ### Q. Can I use the Hothouse with my synthesizer / audio interface?
 
-A. Sure. And you might even be able to do it without using additional equipment for level- and impedance-matching. Here's a grossly-oversimplified explanation (in which, we will NOT be deep-diving into technical detail):
+**A. Sure. And you might even be able to do it without using additional equipment for level- and impedance-matching.** Here's a grossly-oversimplified explanation (in which, we will NOT be deep-diving into technical detail):
 
 The Hothouse was designed with instrument levels in mind, given that the primary use case was a guitar effect pedal board. Instrument level signals are usually in the range of 100 mV to 1 V peak-to-peak. A synthesizer line output, on the other hand, is usually around 1 V (RMS), which translates to about 2.8 V peak-to-peak, and is too hot for a typical guitar pedal. Don't worry: there will not be a test. In the most basic terms: the signal level from a synthesizer needs to be attenuated to prevent unwanted clipping and distortion when using the Hothouse.
 
@@ -63,7 +63,7 @@ Since it's almost impossible to accommodate every setup, it's ultimately up to t
 
 ### Q. The knobs on my Hothouse don't turn smoothly. How do I fix that?
 
-A. It's likely the knob has slid down the shaft of the potentiometer and is no longer clearing the dressing nut below it. It can feel like the knob is "catching" on something at one or more spots in its rotation. This can happen due to jostling or vibration during shipping (if you bought an assembled pedal), or it can happen if you tend to push down on the knobs when you turn them (like I do, owing to my Neanderthal heritage). 
+**A. It's likely the knob has slid down the shaft of the potentiometer and is no longer clearing the dressing nut below it.** It can feel like the knob is "catching" on something at one or more spots in its rotation. This can happen due to jostling or vibration during shipping (if you bought an assembled pedal), or it can happen if you tend to push down on the knobs when you turn them (like I do, owing to my Neanderthal heritage). 
 
 The fix is super simple: using a small flathead screwdriver, loosen the brass set screw on the side of the knob, raise the knob up the shaft of the pot a tiny amount, re-tighten the set screw. Check for clearance and repeat as necessary.
 
@@ -71,7 +71,7 @@ The fix is super simple: using a small flathead screwdriver, loosen the brass se
 
 ### Q. Where can I find the Hothouse schematic(s)?
 
-A. Right here.
+**A. Right here.**
 
 **The current stereo version:**
 
@@ -90,7 +90,7 @@ If you need the legacy mono version for some reason, let me know in the [Discuss
 
 ### Q. DaisySP-LGPL classes like ReverbSc aren't recognized by VS Code IntelliSense. Why?
 
-A. The short answer is, "It's hard to say."
+**A. The short answer is, "It's hard to say."**
 
 Multiple users have reported this but we haven't been able to reproduce it in our development environments (which run Ubuntu Linux 24.04). Apparently, in some VS Code configurations, the projects will compile just fine whether from the command line or using the tasks in `tasks.json`, but IntelliSense simply doesn't resolve the LGPL classes at development time.
 
