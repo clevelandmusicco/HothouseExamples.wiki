@@ -1,8 +1,9 @@
 Below is a list of questions that are frequently asked. This is a living document, so check back often.
 
 * [Why does it say #HEYJELLYBEAN on the PCBs?](#jellybean)
-* [The knobs on my Hothouse don't turn smoothly. How do I fix that?](#knobs)
 * [How can I put the Daisy Seed into flashable (DFU) mode without pressing the buttons inside the Hothouse?](#dfu)
+* [Can I use the Hothouse with my synthesizer / audio interface?](#levels)
+* [The knobs on my Hothouse don't turn smoothly. How do I fix that?](#knobs)
 * [Where can I find the Hothouse schematic(s)?](#schematics)
 * [DaisySP-LGPL classes like ReverbSc aren't recognized by VS Code IntelliSense. Why?](#lgpl)
 * [`uint32_t` is not recognized as a valid type by VS Code IntelliSense. Why?](#uint32)
@@ -12,14 +13,6 @@ Below is a list of questions that are frequently asked. This is a living documen
 ### Q. Why does it say #HEYJELLYBEAN on the PCBs?
 
 A. [This is why](https://www.gofundme.com/f/hopeforhealing-support-joe-ruotos-battle-a). Joey (a.k.a. Jellybean) and I met at Berklee College of Music in Boston, MA in the early 1990s and we were roommates during and after college. He's been my best friend ever since and he even married my cousin to make us officially relatives. #HEYJELLYBEAN is an inside joke that will be printed *somewhere* on all Cleveland Music Co. products going forward.
-
-<a name="jellybean"/>
-
-### Q. The knobs on my Hothouse don't turn smoothly. How do I fix that?
-
-A. It's likely the knob has slid down the shaft of the potentiometer and is no longer clearing the dressing nut below it. It can feel like the knob is "catching" on something at one or more spots in its rotation. This can happen due to jostling or vibration during shipping (if you bought an assembled pedal), or it can happen if you tend to push down on the knobs when you turn them (like I do, owing to my Neanderthal heritage). 
-
-The fix is super simple: using a small flathead screwdriver, loosen the brass set screw on the side of the knob, raise the knob up the shaft of the pot a tiny amount, re-tighten the set screw. Check for clearance and repeat as necessary.
 
 <a name="dfu"/>
 
@@ -49,6 +42,30 @@ This code enables the following functionality: if the left foot switch (_FOOTSWI
 > ![reset-gif](https://github.com/user-attachments/assets/ecc2f62b-7adb-42c4-8da9-a02bfdb50be0)
 
 It's possible we'll add a dedicated hardware button somewhere on the Hothouse at a future date. For now, though, let us know how you get on with this approach.
+
+<a name="levels"/>
+
+### Q. Can I use the Hothouse with my synthesizer / audio interface?
+
+A. Sure. And you might even be able to do it without using additional equipment for level-matching. Here's a grossly-oversimplified explanation (in which, we will NOT be deep-diving into technical detail):
+
+The Hothouse was designed with instrument levels in mind, given that the primary use case was a guitar effect pedal board. Instrument level signals are usually in the range of 100 mV to 1 V peak-to-peak. A synthesizer line output, on the other hand, is usually around 1 V RMS (or 2.8 V peak-to-peak), which is typically too hot for a guitar pedal. Don't worry: there will not be a test. In the most basic terms, the signal level from a synthesizer needs to be attenuated to avoid clipping and distortion in the Hothouse.
+
+You _**may**_ be able to simply turn down the output volume on your synthesizer and be perfectly happy with the results. However, impedance matching could be an issue (the Hothouse has an input impedance of 1 MΩ, whereas your synth likely has an output impedance in the range of 100 Ω to 1 kΩ). In addition, your synth may have a sweet spot in its internal gain-staging that is somewhere around 70-80% of its volume control. Again, your mileage may vary. Try it and draw your own conclusions; you won't damage the Hothouse with a line level signal.
+
+**The recommended way to match signal level and impedance between your synthesizer and the Hothouse is a _reamp box_.** I highly recommend the [L2A Passive Re-Amplifier Kit from DIY Recording Equipment](https://www.diyrecordingequipment.com/collections/studio-essentials/products/l2a). It is hands-down the best value out there for DIYers, and it's _great_ at its intended use case as well (reamping guitars). You could also use a DI box with a line-to-instrument level pad, or a simple passive attenuator (Google that for hundreds of DIY examples).
+
+As for plugging the Hothouse output into your audio interface, a Hi-Z input is recommended. If you don't have a Hi-Z input, then you'll likely need a DI box or a preamp.
+
+Since it's almost impossible to accommodate every setup, it's ultimately up to the user to understand and implement appropriate gain-staging in their environment.
+
+<a name="knobs"/>
+
+### Q. The knobs on my Hothouse don't turn smoothly. How do I fix that?
+
+A. It's likely the knob has slid down the shaft of the potentiometer and is no longer clearing the dressing nut below it. It can feel like the knob is "catching" on something at one or more spots in its rotation. This can happen due to jostling or vibration during shipping (if you bought an assembled pedal), or it can happen if you tend to push down on the knobs when you turn them (like I do, owing to my Neanderthal heritage). 
+
+The fix is super simple: using a small flathead screwdriver, loosen the brass set screw on the side of the knob, raise the knob up the shaft of the pot a tiny amount, re-tighten the set screw. Check for clearance and repeat as necessary.
 
 <a name="schematics"/>
 
