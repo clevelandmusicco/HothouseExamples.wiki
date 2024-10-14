@@ -49,7 +49,7 @@ It's possible we'll add a dedicated hardware button somewhere on the Hothouse at
 
 **A. Sure. And you might even be able to do it without using additional equipment for level- and impedance-matching.** Here's a grossly-oversimplified explanation (in which, we will NOT be deep-diving into technical detail):
 
-The Hothouse was designed with instrument levels in mind, given that the primary use case was a guitar effect pedal board. Instrument level signals are usually in the range of 100 mV to 1 V peak-to-peak. A synthesizer line output, on the other hand, is usually around 1 V (RMS), which translates to about 2.8 V peak-to-peak, and is too hot for a typical guitar pedal.
+The Hothouse was designed with instrument levels in mind, given that the primary use case was a guitar effect pedal board. Instrument level signals are usually in the range of 100 mV to 1 V peak-to-peak. A synthesizer line output, on the other hand, is usually around 1 V (RMS), which translates to about 2.8 V peak-to-peak. That is usually too hot for a guitar pedal.
 
 Don't worry, there will not be a test. In the most basic terms:
 > _The signal level from a synthesizer needs to be attenuated to prevent unwanted clipping and distortion when using the Hothouse._
