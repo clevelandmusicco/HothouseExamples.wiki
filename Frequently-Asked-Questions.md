@@ -63,13 +63,13 @@ When plugging the Hothouse output into your audio interface, use a Hi-Z (high-im
 Since it's almost impossible to accommodate every setup, it's ultimately up to the user to understand and implement appropriate gain-staging and impedance-matching in their environment.
 
 > [!CAUTION]
-> Eurorack VCA outputs use _modular level_, which can range from 5 V peak-to-peak to **as high as 10 V peak-to-peak**! This is significantly hotter than both instrument-level signals (100 mV to 1 V peak-to-peak) and even line-level signals (~1 V RMS or around 2.8 V peak-to-peak), and will result in severe distortion and clipping unless attenuated. While everything written above still applies, it's strongly recommended you use a reamp box or some other attenuator between a Eurorack VCA output and the Hothouse.
+> Eurorack VCA outputs use _modular level_, which can range from 5 V peak-to-peak to **as high as 10 V peak-to-peak**! This is significantly hotter than both instrument-level signals (100 mV to 1 V peak-to-peak) and even line-level signals (~1 V RMS or around 2.8 V peak-to-peak). This will result in severe distortion and clipping unless attenuated. While everything written above still applies, it's strongly recommended you use a reamp box or some other attenuator between a Eurorack VCA output and the Hothouse.
 
 <a name="knobs"/>
 
 ### Q. The knobs on my Hothouse don't turn smoothly. How do I fix that?
 
-**A. It's likely the knob has slid down the shaft of the potentiometer and is no longer clearing the dressing nut below it.** It can feel like the knob is "catching" on something at one or more spots in its rotation. This can happen due to jostling or vibration during shipping (if you bought an assembled pedal), or it can happen if you tend to push down on the knobs when you turn them (like I do, owing to my Neanderthal heritage). 
+**A. The knob has probably slid down the shaft of the potentiometer and is no longer clearing the dressing nut below it.** It can feel like the knob is "catching" on something at one or more spots in its rotation. This can happen due to jostling or vibration during shipping (if you bought an assembled pedal), or it can happen if you tend to push down on the knobs when you turn them (like I do, owing to my Neanderthal heritage). 
 
 The fix is super simple: using a small flathead screwdriver, loosen the brass set screw on the side of the knob, raise the knob up the shaft of the pot a tiny amount, re-tighten the set screw. Check for clearance and repeat as necessary.
 
