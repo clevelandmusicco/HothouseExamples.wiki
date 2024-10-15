@@ -47,7 +47,7 @@ It's possible we'll add a dedicated hardware button somewhere on the Hothouse at
 
 ### Q. Can I use the Hothouse with my synthesizer / audio interface?
 
-**A. Yes, but you may or may not need additional equipment for level- and impedance-matching.** Here's a grossly-oversimplified explanation (in which, we will NOT be deep-diving into technical detail):
+**A. Yes, but you _may_ need additional equipment for level- and impedance-matching.** Here's a grossly-oversimplified explanation (in which, we will NOT be deep-diving into technical detail):
 
 The Hothouse was designed with instrument level signals in mind, given its primary use case as a guitar effect pedal. Instrument level signals are usually in the range of 100 mV to 1 V peak-to-peak. A synthesizer line output, on the other hand, is typically around 1 V (RMS), which translates to about 2.8 V peak-to-peak. That is generally too hot for a guitar pedal.
 
