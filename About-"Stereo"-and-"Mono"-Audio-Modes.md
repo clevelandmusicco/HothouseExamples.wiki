@@ -36,7 +36,7 @@ It's probably fair to call **dual-mono** the least common mode in our case, give
 > * **SISO** – Stereo In, Stereo Out
 > * **SIMO** – Stereo In, Mono Out
 >
-> I'm not aware of an acronym for _mono-to-dual-mono_ (which is clearly different than true _mono-to-stereo_). So being pedantic, I prefer the _foo-to-bar_ format. :shrug:
+> I'm not aware of an acronym for _mono-to-dual-mono_ (which is clearly different than true _mono-to-stereo_). So, being pedantic, I prefer the _foo-to-bar_ format. :shrug:
 
 ## Examples
 
