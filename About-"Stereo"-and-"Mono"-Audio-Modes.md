@@ -29,6 +29,15 @@ Let's start by explaining each audio mode that stereo devices like the Hothouse 
 
 It's probably fair to call **dual-mono** the least common mode in our case, given the Hothouse's pedal form factor. (It's not a piece of rack gear with two separate compressor channels, for example. Of course, you can program and use it this way if you like!)
 
+> [!NOTE]
+> You may occasionally see common audio processing modes presented as acronyms, like this:
+> * **MIMO** – Mono In, Mono Out
+> * **MISO** – Mono In, Stereo Out
+> * **SISO** – Stereo In, Stereo Out
+> * **SIMO** – Stereo In, Mono Out
+>
+> I'm not aware of an acronym for _mono-to-dual-mono_ (which is clearly different than true _mono-to-stereo_). So being pedantic, I prefer the _foo-to-bar_ format. :shrug:
+
 ## Examples
 
 For consistency, all of the examples will use `daisysp::ReverbSc` because it has stereo inputs and outputs. The **mono-to-mono** example is the only complete code example; those that follow only present the code in the `AudioCallback` that makes them different.
