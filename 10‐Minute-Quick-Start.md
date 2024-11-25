@@ -9,6 +9,9 @@ So, you've got your assembled Hothouse and you're raring to go. You've come to t
 * **[A Daisy Seed with 65MB of memory](https://electro-smith.com/products/daisy-seed?variant=45234245108004)** - While the 65MB is not critical, it is highly recommended. Several of the examples in this repo will not compile on the 1MB version of the Daisy Seed. Just spend the extra few dollars for the additional capacity.
 * **[A Cleveland Music Co. Hothouse](https://clevelandmusicco.com/hothouse-diy-digital-signal-processing-platform-kit/) (with a Daisy Seed installed)** - Whether you acquired it as a kit or fully-assembled, either will work fine.
 
+>  [!CAUTION]
+> **Windows users:** Be sure to run all of the following commands from within Git Bash! Running them from cmd.exe or a Powershell terminal will not work.
+
 ## Getting and initializing the code
 
 Clone the repo:
