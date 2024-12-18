@@ -132,12 +132,15 @@ Prepare the potentiometers by removing the washers and nuts from each pot and se
 
 Place the 3 clear plastic pot covers on 3 of the 10K pots. There is a slight cutout in the lip of each pot cover; this cutout should be oriented toward the solder pins so the pot cover slides down as far as possible over the pot body. The covers keep the pots from shorting on the back of the PCB.
 
-Prepare the toggle switches by removing the washers and nuts from each switch. **Now, put a nut back on each toggle switch and tighten it all the way to the switch body, followed by a locking washer. This is important for keeping the PCB level while soldering.** Set the other three nuts aside for now. The tabbed finish washer can be discarded.
+Prepare the toggle switches by removing the washers and nuts from each switch. **Now, put a locking washer back on each toggle switch, followed by a nut. By hand, tighten the nut as far as it will go. This is important for keeping the PCB level while soldering.** Set the other three nuts aside for now. The tabbed finish washer can be discarded.
+
+> [!TIP]
+> Someone smarter than me suggested putting the locking washers on the toggle switches first, and the guide has been updated with this tip. Doing it the other way around can lead to frustration as you remove and reinsert the switches and pots in later steps. However, **THE PHOTOGRAPHS AREN'T UPDATED YET**. So, "do as we say; not as we show in the photos we post" 🫣  
 
 With the masked enclosure face-up, insert the two outer toggle switches, one covered pot in the _KNOB 5_ hole, and two bare pots into the _KNOB 1_ and _KNOB 3_ holes of the enclosure. Place the components with the solder pins and lugs facing up and oriented toward the bottom of the enclosure as in the picture below. Also, place the 2 toggle switches so that the text on the sides of the switches face the same direction. (We like the "ON OFF ON" text on the left, so the groove on the shaft of each switch points up.)
 
 ![pots-switches](https://github.com/user-attachments/assets/e994cc18-1413-4cbb-89a5-36ea34ada293)  
-*Place the pots and switches in the enclosure*
+*Place the pots and switches in the enclosure. NOTE: reverse the order of the locking washers and nuts from what is in this photo!*
 
 Now carefully lower the main PCB down over the solder pins and lugs as in the following picture. The pot pins should come through the POT3, POT1, and POT5 holes (three pins each). The solder lugs should come through the _SW_3_ and _SW_1_ holes (three lugs each).
 
