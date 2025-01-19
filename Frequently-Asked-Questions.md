@@ -12,7 +12,7 @@ Below is a list of questions that are frequently asked. This is a living documen
 
 ### Q. Why does it say #HEYJELLYBEAN on the PCBs?
 
-**A. [This is why](https://www.dignitymemorial.com/obituaries/charlottesville-va/joseph-ruoto-12146575).** Joey (a.k.a. Jellybean) and I met at Berklee College of Music in Boston, MA in the early 1990s and we were roommates during and after college. He's been my best friend ever since and he even married my cousin to make us officially relatives. #HEYJELLYBEAN is an inside joke that will be printed *somewhere* on all Cleveland Music Co. products going forward.
+**A. [This is why](https://clevelandmusicco.com/2025/01/19/goodnight-jellybean/).** Joey (a.k.a. Jellybean) and I met at Berklee College of Music in Boston, MA in the early 1990s and we were roommates during and after college. He's been my best friend ever since and he even married my cousin to make us officially relatives. #HEYJELLYBEAN is an inside joke that will be printed *somewhere* on all Cleveland Music Co. products going forward.
 
 <a name="dfu"/>
 
