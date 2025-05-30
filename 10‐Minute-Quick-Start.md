@@ -91,7 +91,7 @@ Use whichever method you prefer. In either case, you'll need to take the back of
 
 ### Flashing over USB (DFU)
 
-Now that you've compiled the `BasicTremolo` code, connect the Daisy Seed (accessible via the cutout on the side of the Hothouse) to your computer with a USB cable. Then, enter flashable mode on your Daisy Seed (see pic [here](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment#4a-flashing-the-daisy-via-usb)). Finally, flash with the following command (from the `src/BasicTremolo` directory):
+Now that you've compiled the `BasicTremolo` code, connect the Daisy Seed (accessible via the cutout on the side of the Hothouse) to your computer with a USB cable. Then, enter flashable mode on your Daisy Seed (see pic [here](https://daisy.audio/tutorials/cpp-dev-env/#4a-flashing-daisy-via-usb)). Finally, flash with the following command (from the `src/BasicTremolo` directory):
 
 ```console
 make program-dfu
@@ -181,9 +181,9 @@ The tasks are the same across all of the Hothouse examples (defined in `src/EXAM
 
 ## Using the Daisy Web Programmer
 
-Alternatively, you can flash the Daisy Seed with a USB cable using the [Daisy Web Programmer](https://electro-smith.github.io/Programmer/).
+Alternatively, you can flash the Daisy Seed with a USB cable using the [Daisy Web Programmer](https://flash.daisy.audio/).
 
-![image](https://github.com/user-attachments/assets/48bb6f46-fc8a-4ac1-9394-e02ce4a6a74d)
+![image](https://github.com/user-attachments/assets/8edea616-5446-4d80-9375-f01c318841ba)
 
 Using the Web Programmer, you can flash any of the `.bin` files available at our [latest release page](https://github.com/clevelandmusicco/HothouseExamples/releases) to the Hothouse. Just download some or all of the `.bin` files and store them in a directory of your choosing.
 
