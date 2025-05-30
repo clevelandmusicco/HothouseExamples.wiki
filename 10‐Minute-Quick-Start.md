@@ -91,7 +91,9 @@ Use whichever method you prefer. In either case, you'll need to take the back of
 
 ### Flashing over USB (DFU)
 
-Now that you've compiled the `BasicTremolo` code, connect the Daisy Seed (accessible via the cutout on the side of the Hothouse) to your computer with a USB cable. Then, enter flashable mode on your Daisy Seed (see pic [here](https://daisy.audio/tutorials/cpp-dev-env/#4a-flashing-daisy-via-usb)). Finally, flash with the following command (from the `src/BasicTremolo` directory):
+Now that you've compiled the `BasicTremolo` code, connect the Daisy Seed (accessible via the cutout on the side of the Hothouse) to your computer with a USB cable. Then, enter flashable mode on your Daisy Seed (see pic [here](https://daisy.audio/tutorials/cpp-dev-env/#4a-flashing-daisy-via-usb)).
+
+Finally, flash with the following command (from the `src/BasicTremolo` directory):
 
 ```console
 make program-dfu
