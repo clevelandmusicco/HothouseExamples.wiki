@@ -47,6 +47,7 @@ Ensure you have all of the components pictured above:
 * 3 – pot covers
 * 3 – ON-OFF-ON toggle switches with mounting nuts and washers
 * 2 – momentary foot switches with mounting nuts and washers
+* 1 - 100uF 25V Panasonic aluminum electrolytic capacitor **(NOT PICTURED and only applies to rev1 of the main PCB or later)**
 
 Occasionally, some of the solder pins on the potentiometers get slightly bent during shipping. This is completely normal and you can gently bend the pins back into position without any issue.
 
@@ -174,7 +175,16 @@ After soldering the first lug on _SW_3_, perform the following steps **while sti
 
 At this point you have a stable base for the rest of the switch and pot soldering operations. You have soldered 5 of 27 total pins and lugs. You can proceed to place and solder the remaining pots and switches in any order you like, _**but go slow and continue to focus on keeping the PCB level, and the pots and switches flush to the enclosure.**_
 
-### 5. Solder the 2” 6-pin ribbon cable
+### 5. Solder 100uF power filtering capacitor
+
+> [!IMPORTANT]
+> This only applies to "rev1" or later of the main PCB. If you have a previous version like "rev0.11", the power filtering capacitor is a pre-soldered SMD component. In that case, there will not be a through-hole 100uF capacitor included in your kit.
+
+1. Orient the capacitor on the top of the PCB so the long lead goes through the square solder pad marked "+". The shorter lead is on the side of the capacitor marked "-"; that lead goes through the round solder pad.
+2. Solder the capacitor in place applying the solder in the back of the PCB (the side that reads **#HEYJELLYBEAN**).
+3. Trim the excess leads.
+
+### 6. Solder the 2” 6-pin ribbon cable
        
 Remove the pre-scored insulation from one end of the 2” 6-pin ribbon cable. From the backside of the PCB, insert the pins of the ribbon cable through the 6 solder pads along the bottom edge of the PCB, so the wires protrude out the top of the PCB. The cable is stiff enough to act like a kickstand and hold the PCB up. Solder the 6 wires on the face of the PCB. In the picture below, you can see that the solder is on the top side of the PCB. 
 
