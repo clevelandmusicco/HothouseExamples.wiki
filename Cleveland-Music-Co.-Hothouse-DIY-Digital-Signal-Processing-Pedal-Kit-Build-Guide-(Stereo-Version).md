@@ -47,7 +47,7 @@ Ensure you have all of the components pictured above:
 * 3 – pot covers
 * 3 – ON-OFF-ON toggle switches with mounting nuts and washers
 * 2 – momentary foot switches with mounting nuts and washers
-* 1 - 100uF 25V Panasonic aluminum electrolytic capacitor **(NOT PICTURED and only applies to rev1 of the main PCB or later)**
+* **1 - 100uF 25V Panasonic aluminum electrolytic capacitor (NOT PICTURED and only applies to rev1 of the main PCB or later)**
 
 Occasionally, some of the solder pins on the potentiometers get slightly bent during shipping. This is completely normal and you can gently bend the pins back into position without any issue.
 
@@ -60,7 +60,7 @@ For reference, here’s a picture of an assembled Hothouse. As you go through th
 *Gut shot of a finished Hothouse pedal*
 
 > [!CAUTION] 
-> **YOUR MAIN PCB MIGHT LOOK SLIGHTLY DIFFERENT!** Most notably, as of *rev1* (May 2025), the large 100uF power filtering capacitor is a through-hole component that needs to be installed by you, and to the left of where it appears in this picture. Soldering this capacitor is described in the following steps; the pictures will be updated soon! 
+> **YOUR MAIN PCB MIGHT LOOK SLIGHTLY DIFFERENT!** Most notably, as of *rev1* (May 2025), the large 100uF power filtering capacitor is a through-hole component that needs to be installed by you, and to the left of where it appears in the pictures. Soldering this capacitor is described in the following steps; the pictures will be updated soon! 
 
 ## Assemble the main PCB
 
