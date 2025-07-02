@@ -112,7 +112,7 @@ Cover the face of the enclosure with blue painter’s tape making the overlappin
 ### 4. Solder the potentiometers (x6) and toggle switches (x3)
 
 > [!CAUTION]
-> In the following sections, it is stated many times that it is **CRITICAL** for the PCB to be soldered level to the pots, switches, and enclosure face. This can't be stressed enough. **If the PCB is not level, you may have difficulty aligning the Daisy Seed's USB port with the enclosure cutout later.**
+> In the following sections, it is stated many times that it is **CRITICAL** for the PCB to be soldered level to the pots, switches, and enclosure face. **If the PCB is not level, you may have difficulty aligning the Daisy Seed's USB port with the enclosure cutout later.**
 >
 > So, follow these steps, take your time and be extra meticulous. It will pay off later with a USB port that is perfectly centered in the cutout as in the picture below.
 >
@@ -153,7 +153,7 @@ This sounds trickier than it is in practice, so read that last bit again until y
 Now, while performing all three of these things, solder the the lug closest to the edge of the PCB on _SW_3_. **Be prepared to feed a lot of solder!** The PCB may not be flush against the base of the toggle switch lugs, and that's OK; it is far more important that the PCB is level and as far toward the footswitch end of the enclosure as possible. Refer to the below picture to see what you will eventually accomplish, but just focus on soldering this first lug for now.
 
 ![pots-and-switches-soldered](https://github.com/user-attachments/assets/dca99d19-c5b3-457d-935a-2e3c71939f7a)  
-*A level PCB with the switches and pots flush against the enclosure (note we used the optional locking washers here)*
+*A level PCB with the switches and pots flush against the enclosure*
 
 > [!TIP]
 > When soldering the toggle switches, if you hold the soldering iron to a lug for more than 2-3 seconds, it’s a good idea to take a break from that switch and wait a moment or two before returning to it. We don’t want to smell melting epoxy!
