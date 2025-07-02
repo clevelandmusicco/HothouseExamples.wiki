@@ -52,22 +52,15 @@ Ensure you have all of the components pictured above:
 Occasionally, some of the solder pins on the potentiometers get slightly bent during shipping. This is completely normal and you can gently bend the pins back into position without any issue.
 
 ### Order of operations
-As of this writing, we have not done a video of the build process ... but wait ...
-
-> [!IMPORTANT]
-> [Floyd Steinberg has!](https://www.youtube.com/watch?v=lpyahWmTahI) This is an awesome video presenting how he built, programmed, and uses the Hothouse.
-
-[![Electrosmith Daisy Seed with Cleveland Music Hothouse DIY pedal/synth tutorial and demo](https://img.youtube.com/vi/lpyahWmTahI/0.jpg)](https://www.youtube.com/watch?v=lpyahWmTahI)
-
-> [!CAUTION]
-> **The Hothouse in the thumbnail and video above is the legacy mono version!** It has an extra ribbon cable compared to the version you will be building in this guide. Just remember that your stereo pedal WILL NOT have a long ribbon cable that "flies" over the Daisy Seed like the one above, nor will it have two cables connecting the Main PCB to the Switching & LED daughterboard. The stereo Hothouse only has two ribbon cables in total, and is generally easier to build. Apologies for any confusion!
-
-As great as the above video is, there are a few things that differ from the build guide that follows: namely, Floyd assembles the MONO VERSION in the video. You are about to build the STEREO VERSION. So, watch the video, skim the guide, compare the two, and then engage your thinking gland. Just know that following the steps below in the presented order will help you avoid some frustrating pitfalls. So, even if you’re an experienced solder jockey, don’t go all [MacGyver](https://youtu.be/h2KTPmrT8xY?si=MdGozeW8IVImU9Pk); do the following and in the order listed!
+As of this writing, we have not done a video of the build process. Instead, this build guide is provided. Following the steps below in the presented order will help you avoid some frustrating pitfalls. So, even if you’re an experienced solder jockey, don’t go all [MacGyver](https://youtu.be/h2KTPmrT8xY?si=MdGozeW8IVImU9Pk); do the following and in the order listed!
 
 For reference, here’s a picture of an assembled Hothouse. As you go through the build, refer back to this image if you’re unsure of what the end product is supposed to look like. In particular, note which side of the PCBs the components go on, and which side gets soldered. It is extremely tricky to de-solder components with more than 2 solder pins, and this build is comprised of almost entirely such components.
 
 ![hothouse-stereo-guts](https://github.com/user-attachments/assets/c8018be4-bf6a-4546-8475-5d9b87e67c6f)  
 *Gut shot of a finished Hothouse pedal*
+
+> [!CAUTION] 
+> **YOUR MAIN PCB MIGHT LOOK SLIGHTLY DIFFERENT!** Most notably, as of *rev1* (May 2025), the large 100uF power filtering capacitor is a through-hole component that needs to be installed by you, and to the left of where it appears in this picture. Soldering this capacitor is described in the following steps; the pictures will be updated soon! 
 
 ## Assemble the main PCB
 
