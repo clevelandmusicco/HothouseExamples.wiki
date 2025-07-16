@@ -2,4 +2,4 @@
 
 * [**clevelandmusicco.com**](https://clevelandmusicco.com/hothouse-diy-digital-signal-processing-platform-kit/)
 * [**Electrosmith Daisy Forum**](https://forum.electro-smith.com/)
-* [**Electrosmith Daisy Discord**](https://discord.gg/SuCtUsbD)
+* [**Electrosmith Daisy Discord**](https://discord.com/invite/ByHBnMtQTR)
