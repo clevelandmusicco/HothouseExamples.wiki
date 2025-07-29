@@ -153,18 +153,14 @@ Once you have one 1 lug on each component soldered, check one last time that you
 
 ### 5. Solder 100uF power filtering capacitor
 
-> [!IMPORTANT]
-> This only applies to "rev1" or later of the main PCB. If you have a previous version like "rev0.11", the power filtering capacitor is a pre-soldered SMD component. In that case, there will not be a through-hole 100uF capacitor included in your kit and you can skip this step.
+1. Orient the capacitor on the top of the PCB so the long lead goes through the square solder pad marked "+". The shorter lead is on the side of the capacitor marked "-"; that lead goes through the round solder pad.
 
 ![filter-cap](https://github.com/user-attachments/assets/384fe8b2-5d05-4c31-b28f-9705cfaa5ced)  
 *The 100uF capacitor ready to solder*
 
-1. Orient the capacitor on the top of the PCB so the long lead goes through the square solder pad marked "+". The shorter lead is on the side of the capacitor marked "-"; that lead goes through the round solder pad.
 2. Solder the capacitor in place applying the solder in the back of the PCB (the side that reads **#HEYJELLYBEAN**).
-3. Trim the excess leads.
 
-![filter-cap-btm](https://github.com/user-attachments/assets/914af812-8aaf-4613-9e59-e9c386a89418)  
-*Solder the filter cap on the bottom of the PCB*
+3. Trim the excess leads.
 
 ### 6. Solder the 2” 6-pin ribbon cable
        
