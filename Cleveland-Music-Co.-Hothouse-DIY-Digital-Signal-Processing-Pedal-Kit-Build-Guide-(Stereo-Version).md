@@ -26,7 +26,7 @@ What you’ll need:
 
 ### Review the kit contents
 
-![inventory](https://github.com/user-attachments/assets/0a22bac0-827b-462f-9763-b5dfd686717f)  
+![inventory](https://github.com/user-attachments/assets/68a16fe4-6a6f-40e4-9e7c-ce2b61fb3468)  
 
 Ensure you have all of the components pictured above:
 * 1 – Enclosure with backplate and screws
@@ -58,8 +58,8 @@ For reference, here’s a picture of an assembled Hothouse. As you go through th
 
 ## Assemble the main PCB
 
-![main-pcb](https://github.com/user-attachments/assets/18ffbf93-3829-4a2e-bc04-331092c163e8)  
-*Hothouse Main PCB*
+![main_pcb](https://github.com/user-attachments/assets/2f32b322-0944-40bd-b90e-4fff1d01720d)  
+*Hothouse Main PCB (no SMD components pictured) - **TOP** on the left, **BOTTOM** on the right*
 
 ### 1. Solder the 20 pin female headers (x2)
 
