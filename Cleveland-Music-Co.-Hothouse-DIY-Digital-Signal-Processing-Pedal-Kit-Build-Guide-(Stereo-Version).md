@@ -29,27 +29,27 @@ What you’ll need:
 ![inventory](https://github.com/user-attachments/assets/0a22bac0-827b-462f-9763-b5dfd686717f)  
 
 Ensure you have all of the components pictured above:
-* 1 – enclosure with backplate and screws
+* 1 – Enclosure with backplate and screws
 * 1 – Audio and DC I/O PCB
 * 1 – Hothouse Main PCB
 * 1 – Switching and LED PCB
 * 1 – 2” 6-pin ribbon cable
 * 1 – 1” 6-pin ribbon cable
 * 2 – 20pin 2.54mm pitch female headers
-* 2 – red 3mm LEDs
+* 2 – Red 3mm LEDs
 * 1 – DC power jack
 * 2 – Neutrik audio jacks with mounting nuts
 * 6 – B10K potentiometers with mounting nuts and washers
-* 6 – knobs
-* 3 – dust seals
+* 6 – Knobs
+* 3 – Dust seals
 * 3 – ON-OFF-ON toggle switches with mounting nuts and washers
-* 2 – momentary foot switches with mounting nuts and washers
+* 2 – Momentary foot switches with mounting nuts and washers
 * 1 - 100uF 25V Panasonic aluminum electrolytic capacitor
 
-Occasionally, some of the solder pins on the potentiometers get slightly bent during shipping. This is completely normal and you can gently bend the pins back into position without any issue.
+Occasionally, some of the solder pins on the potentiometers get slightly bent during shipping. This is completely normal. Just gently bend the pins back into position.
 
 ### Order of operations
-As of this writing, we have not done a video of the build process. Instead, this build guide is provided. Following the steps below in the presented order will help you avoid some frustrating pitfalls. So, even if you’re an experienced solder jockey, don’t go all [MacGyver](https://youtu.be/h2KTPmrT8xY?si=MdGozeW8IVImU9Pk); do the following and in the order listed!
+Following the steps below in the presented order will help you avoid some frustrating pitfalls. So, even if you’re an experienced solder jockey, don’t go all [MacGyver](https://youtu.be/h2KTPmrT8xY?si=MdGozeW8IVImU9Pk); perform the following steps in the order presented!
 
 For reference, here’s a picture of an assembled Hothouse. As you go through the build, refer back to this image if you’re unsure of what the end product is supposed to look like. In particular, note which side of the PCBs the components go on, and which side gets soldered. It is extremely tricky to de-solder components with more than 2 solder pins, and this build is comprised of almost entirely such components.
 
@@ -69,13 +69,9 @@ For reference, here’s a picture of an assembled Hothouse. As you go through th
 There are 2 long lines of 20 staggered pads running left-to-right on the top half of the PCB. You will be soldering 1 header into each line. The headers should be assembled so the solder joints are on the back of the PCB and the black plastic bits are on the top side with all the components (refer to the pictures).
 
 Using the minimum amount of solder required, solder 1 pin on each header and ensure the positioning of the header is correct. Adjust and reflow the solder if necessary. Now, rinse and repeat 38 more times 😉 **DO NOT USE MORE SOLDER THAN NEEDED!**
-
  
 ![headers](https://github.com/user-attachments/assets/9dda98aa-8173-4d93-9325-9cfa49a56019)  
 *Headers install perpendicular to the PCB face ... NO LEANING!*
-
-> [!IMPORTANT]
-> Your Daisy Seed will eventually plug into these headers, so take care to ensure they are parallel and perpendicular to the PCB face as in the image above.
 
 > [!TIP]
 > Some builders have reported that putting the headers on the pins of their Daisy Seed before soldering them to the PCB makes it easy to keep the headers perpendicular. With this approach, the Daisy Seed is used as a makeshift jig.
@@ -89,7 +85,7 @@ Flip the main PCB over to the side that reads **#HEYJELLYBEAN**. Remove the pre-
 ![short-cable](https://github.com/user-attachments/assets/f0a19b5c-cf42-41ce-8c92-af6a1d66ae49)  
 *Use the ribbon cable like a kickstand*
 
-Use a small bead of solder on each of the bare wires. Reminder: the solder goes on the side that reads **#HEYJELLYBEAN**. Ultimately, this short cable will connect to the I/O & Power daughterboard as seen in the image a fully-assembled pedal near the beginning of this guide.
+Use a small bead of solder on each of the bare wires. Reminder: the solder goes on the side that reads **#HEYJELLYBEAN**. Ultimately, this short cable will connect to the I/O & Power daughterboard as seen in the image a fully-assembled pedal at the beginning of this guide.
 
 ### 3. Mask the enclosure with blue painter’s tape (optional but worth it)
 
@@ -102,7 +98,7 @@ Since the hole layout on the enclosure is symmetrical (making it identical on th
 
 ### 4. Solder the potentiometers (x6) and toggle switches (x3)
 
-> [!CAUTION]
+> [!WARNING]
 > In the following sections, it is stated many times that it is **CRITICAL** for the PCB to be soldered level to the pots, switches, and enclosure face. **If the PCB is not level, you may have difficulty aligning the Daisy Seed's USB port with the enclosure cutout later.**
 >
 > So, follow these steps, take your time and be extra meticulous. It will pay off later with a USB port that is perfectly centered in the cutout as in the picture below.
@@ -112,14 +108,14 @@ Since the hole layout on the enclosure is symmetrical (making it identical on th
 
 Prepare the potentiometers by removing the washers and nuts from each pot and set them aside for now. Use a pair of needle nose pliers to snap the small locating tabs off each pot. (Leaving these tabs in place would stop the pots from sitting flush against the enclosure.)
 
-Place the 3 clear plastic pot covers on 3 of the 10K pots. There is a slight cutout in the lip of each pot cover; this cutout should be oriented toward the solder pins so the pot cover slides down as far as possible over the pot body. The covers keep the pots from shorting on the back of the PCB.
+Place the 3 clear plastic dust seals on 3 of the 10K pots. There is a slight cutout in the lip of each seal; this cutout should be oriented toward the solder pins so the pot cover slides down as far as possible over the pot body. The seals keep the pots from shorting on the back of the PCB.
 
-Prepare the toggle switches by removing the washers and nuts from each switch. **Now, put a locking washer back on each toggle switch, followed by a nut. By hand, tighten the nut as far as it will go. This is important for keeping the PCB level while soldering.** Set the other three nuts aside for now. The tabbed finish washer can be discarded.
+Prepare the toggle switches by removing the washers and nuts from each switch. **Now, put a locking washer back on each toggle switch, followed by a nut. Tighten the nut by hand. This is important for keeping the PCB level while soldering.** Set the other three nuts aside until final assembly. The tabbed finish washer can be discarded.
 
 ![toggle-closeup](https://github.com/user-attachments/assets/90bbb44e-52b5-4ed7-903f-b71ef9e50ab3)  
 *Place a locking washer and **THEN** a mounting nut on each toggleswitch*
 
-With the masked enclosure face-up, insert the two outer toggle switches, one covered pot in the _KNOB 5_ hole, and two bare pots into the _KNOB 1_ and _KNOB 3_ holes of the enclosure. Place the components with the solder pins and lugs facing up and oriented toward the bottom of the enclosure as in the picture below. Also, place the 2 toggle switches so that the text on the sides of the switches face the same direction. (We like the "ON OFF ON" text on the left, so the groove on the shaft of each switch points up.)
+With the masked enclosure face-up, insert the two outer toggle switches, one pot with a dust seal in the _KNOB 5_ hole, and two bare pots into the _KNOB 1_ and _KNOB 3_ holes of the enclosure. Place the components with the solder pins and lugs facing up and oriented toward the bottom of the enclosure as in the picture below. Also, place the 2 toggle switches so that the text on the sides of the switches face the same direction. (We like the "ON OFF ON" text on the left, so the groove on the shaft of each switch points up.)
 
 ![first-components](https://github.com/user-attachments/assets/5cf91b4e-3474-45f4-87c0-e56de6722c94)  
 *Select pots and switches in the enclosure*
@@ -131,10 +127,10 @@ Now carefully lower the main PCB down over the solder pins and lugs as in the fo
 
 This first solder joint is important and the explanation is a little complex, so read it a few times before proceeding.
 
-You are going to solder the lug closest to the edge of the PCB on _SW_3_. While you do this, you need to obsessively do three things:
+You are going to solder the middle lug on _SW_3_. While you do this, you need to obsessively do three things:
 1. Ensure the PCB is level and parallel to the face of the enclosure,
 2. Keep the pots and switches flush and perpendicular to the enclosure face, and ...
-3. Gently apply pressure to slide the PCB toward the footswitch and LED end of the enclosure without tipping the pots or switches; just use enough pressure so that the PCB is as far toward that end of the enclosure as it can be.
+3. Gently apply pressure to slide the PCB toward the footswitch and LED end of the enclosure without tipping the pots or switches.
 
 This sounds trickier than it is in practice, so read that last bit again until you're confident.
 
@@ -143,22 +139,22 @@ Now, while performing all three of these things, solder the middle lug of _SW_3_
 > [!TIP]
 > When soldering toggle switches, if you hold the soldering iron to a lug for more than 2-3 seconds, it’s a good idea to take a break from that switch and wait a moment or two before returning to it. We don’t want to smell melting epoxy!
 
-After soldering the first lug on _SW_3_, perform the following steps **while still obsessing over the PCB level and position, and keeping the switches and pots flush to the enclosure**:
+After soldering the middle lug on _SW_3_, perform the following steps **while still obsessing over the PCB level and position, and keeping the switches and pots flush to the enclosure**:
 1. Solder the middle lug of _SW_1_. Recheck for level and position and reflow the solder if needed.
 2. Solder the middle pin on _POT5_. Recheck for level and position and reflow the solder if needed.
 3. Solder the middle pins on _POT3_ and _POT1_.
 
-At this point you have a stable base for the rest of the switch and pot soldering operations. You have soldered 5 of 27 total pins and lugs. You can proceed to place the remaining pots and switches in any order you like and solder the middle lugs of each.
+At this point you have a stable base for the rest of the switch and pot soldering operations. You have soldered 5 of 27 total pins and lugs. You can proceed to place the remaining pots and switches in any order you like and solder just the middle lugs of each. **Be sure to use the 2 remaining pots with dust seals for _POT4_ and _POT6_!**
 
 ![first-components-tacked](https://github.com/user-attachments/assets/9a4be08d-61bb-4705-96d1-e8a8de45408c)  
 *A level PCB with 1 lug on each component soldered*
 
-Once you have one 1 lug on each component soldered, check once more that you're happy with the level of the PCB. Adjust if needed. Now, solder the remaining lugs and pins. _**Go slowly and continue to focus on keeping the PCB level and parallel to the enclosure.**_
+Once you have one 1 lug on each component soldered, check one last time that you're happy with the level and position of the PCB. Adjust if needed. Finally, solder the remaining lugs and pins. _**Go slowly and continue to focus on keeping the PCB level and parallel to the enclosure.**_
 
 ### 5. Solder 100uF power filtering capacitor
 
 > [!IMPORTANT]
-> This only applies to "rev1" or later of the main PCB. If you have a previous version like "rev0.11", the power filtering capacitor is a pre-soldered SMD component. In that case, there will not be a through-hole 100uF capacitor included in your kit.
+> This only applies to "rev1" or later of the main PCB. If you have a previous version like "rev0.11", the power filtering capacitor is a pre-soldered SMD component. In that case, there will not be a through-hole 100uF capacitor included in your kit and you can skip this step.
 
 ![filter-cap](https://github.com/user-attachments/assets/384fe8b2-5d05-4c31-b28f-9705cfaa5ced)  
 *The 100uF capacitor ready to solder*
@@ -180,16 +176,15 @@ Remove the pre-scored insulation from one end of the 2” 6-pin ribbon cable. Fr
 Set the assembled main PCB aside and move on to the switching and LED PCB.
 
 ## Assemble the switching and LED PCB
-
   
 ![switching-led-pcb](https://github.com/user-attachments/assets/064ea50a-9434-4c55-9ea2-531a5efa6d5f)  
 *Hothouse Switching & LED PCB - **TOP** on the left, **BOTTOM** on the right*
 
 ### 1. Solder the foot switches (x2)
 
-Remove the washers and nuts from both momentary foot switches. Put a nut back on each foot switch and tighten it until about 3-4mm remain between the nut and switch body. This measurement isn’t critical, but it helps to keep the foot switches from sticking up too high on the face of the pedal. Set the other washers and nuts aside for later.
+Remove the washers and nuts from both momentary foot switches. Put a nut back on each foot switch and tighten it until about 3-4mm remain between the nut and switch body. This measurement isn’t critical, but it helps to keep the foot switches from sticking up too high on the face of the pedal later. Set the other washers and nuts aside for final assembly.
 
-Insert the foot switches into the corresponding _FOOTSWITCH 1_ and _FOOTSWITCH 2_ enclosure holes with the solder lugs sticking up and the switches oriented with the curved end facing out and the straight end facing in. (The back of the PCB indicates this orientation, but remember that this is the BACK of the PCB and you will be soldering on the TOP like the image below!)
+Insert the foot switches into the _FOOTSWITCH 1_ and _FOOTSWITCH 2_ enclosure holes with the solder lugs sticking up and the switches oriented with the curved end facing outward. (The back of the PCB indicates this orientation, but remember that this is the BACK of the PCB and you will be soldering on the TOP like the image below!)
 
 ![footswitch-solder2](https://github.com/user-attachments/assets/a886227f-9bb2-48a0-94e3-4a3818e506c9)  
 *Solder on this side!*
@@ -198,20 +193,20 @@ Place the PCB on the 4 solder lugs with the top side of the PCB up (matching the
 
 **Be ready to feed a lot of solder as you solder each of the 4 lugs!**
 
-> [!IMPORTANT]
+> [!CAUTION]
 > **DO NOT solder the LEDs yet!**
 
 ## Assemble the audio I/O and DC power PCB
 
-![image](https://github.com/user-attachments/assets/16628157-e360-4f05-b403-bd6495aec96e)  
-*Hothouse Audio I/O and DC Power PCB*
+![io-pcb](https://github.com/user-attachments/assets/75de20e4-b00f-4ded-a1c3-9d19b894c558)  
+*Hothouse Audio I/O and DC Power PCB - **TOP** on the left, **BOTTOM** on the right*
 
 ### 1. Solder the DC jack (x1)
 
 > [!NOTE]
 > A helping hand tool could be useful here.
 
-Place the DC power jack on the BACK of the PCB (there is a footprint on the silkscreen) and solder the pins on the TOP. The side you should be soldering reads “Solder this side”. The jack should protrude from the edge of the PCB.
+Place the DC power jack on the BACK of the PCB (there is a footprint on the silkscreen) and solder the pins on the TOP. The side you should be soldering reads “Solder this side”. The jack barrel will protrude past the edge of the PCB.
 
 > [!TIP]
 > If you don't have a helping hand tool, get creative; we like to use a pair of needle nose pliers.
@@ -220,7 +215,7 @@ Place the DC power jack on the BACK of the PCB (there is a footprint on the silk
 
 ### 2. Solder the audio jacks (x2)
 
-Insert the audio jack pins through the BACK of the PCB with the female jacks facing the same direction as the DC power jack. All three jacks should be oriented the same direction and slightly protrude from the edge of the PCB.
+Insert the audio jack pins through the BACK of the PCB with the openings facing the same direction as the DC power jack opening. All three jacks should be oriented the same direction and slightly protrude past the edge of the PCB.
 
 The audio jacks make a handy table that you can easily rest the PCB on while you solder.
        
@@ -248,7 +243,7 @@ Again, there are several ways you can do this, but here's a picture of how we do
 Insert the Main and Switching PCB assembly into the enclosure while gently bending the 2" ribbon cable that joins them. Remove the pre-scored insulation from the 1" ribbon cable and rest the Audio I/O & DC Power PCB on top of the 6 wires as in the picture. Now, solder the 2 outer wires, one at a time, while holding the PCB level. Once the 2 outer wires are soldered, you can solder the remaining 4 wires without needing to level the PCB.
 
 ![io-ribbon-outer](https://github.com/user-attachments/assets/7652df92-c4e9-4bde-b61a-aa0f50f7987e)  
-*The 2 outer wires soldered and holding the PCB level.
+*The 2 outer wires soldered and holding the PCB level
        
 ### 3. Final assembly
 
@@ -265,7 +260,7 @@ Insert the Main and Switching PCB assembly into the enclosure while gently bendi
 ![aligned-headers](https://github.com/user-attachments/assets/9c6273b9-b226-4c01-8f4a-6aec0a2b3f2c)  
 *All this attention to detail was about making sure these headers align perfectly*
 
-6. Holding the Main PCB in position, turn it over and place a nut (no washer needed) on each toggle switch and hand tighten
+6. Holding the Main PCB in position, turn it over and place a nut (no washer needed) on each toggle switch and hand tighten.
 7. Place a washer and nut on each potentiometer and hand tighten.
 8. Place a washer and a nut on each foot switch and hand tighten.
 9. Flip the enclosure over and carefully feed the LEDs down and through the LED holes so the bulbs poke through the face. The holes are just the right size and won’t let the LEDs fall through. Solder and trim the leads.
@@ -283,7 +278,7 @@ You’re just about done!
 1. Use your sockets to tighten all the nuts on the face of the enclosure.
 2. Use your small flat head screwdriver to put the knobs on the potentiometers.
 3. Secure the audio jacks sticking through the top holes of the enclosure with the provided nuts. There is a little bit of tolerance in this operation; use it to position the DC jack so it is roughly centered in the hole drilled for the barrel connector.
-4. Insert your Daisy Seed into the headers with pin 1 in the lower left hand position (and the USB connector facing left as in the pictures).
+4. Insert your Daisy Seed into the headers with pin 1 in the lower left hand position (and the USB connector facing left toward the rectangle cutout in the enclosure).
 
 > [!TIP]
 > The short ribbon cable will bend just slightly during this operation. To control the direction of the bend, use a small tool (screwdriver, needle nose pliers, etc.) to gently bow the ribbon cable away from the Daisy Seed headers.
@@ -301,7 +296,7 @@ You’re just about done!
 If the Hothouse is already assembled and you want to replace or install the Daisy Seed, the procedure is really simple.
 
 1. Use a Phillips head screwdriver to remove the screws from the enclosure backing and set the backing and screws aside.
-2. Insert the Daisy Seed into the headers with pin 1 in the lower left hand position (as seen in the pictures in this guide).
+2. Insert the Daisy Seed into the headers with pin 1 in the lower left hand position (USB connector pointed toward the enclosure cutout).
 3. Leave the enclosure backing off while you program the Daisy Seed (at least the first time!). This is because you will either be using a [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) or a USB cable to flash it. For the mini debugger you'll need access to the JTAG header on the Daisy Seed, while the USB approach requires access to the RESET and BOOT buttons. However, you can [program the hardware controls](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/ResetToBootloader) on the Hothouse to take care of the reset to bootloader operation for you, if you wish.
 4. Once the Daisy Seed is programmed as you like, put the enclosure backing on with the provided screws and a Phillips head screwdriver.
 
