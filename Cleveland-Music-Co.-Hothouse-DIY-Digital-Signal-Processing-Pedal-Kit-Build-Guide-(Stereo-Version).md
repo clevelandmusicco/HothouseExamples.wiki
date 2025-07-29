@@ -53,7 +53,7 @@ Following the steps below in the presented order will help you avoid some frustr
 
 For reference, here’s a picture of an assembled Hothouse. As you go through the build, refer back to this image if you’re unsure of what the end product is supposed to look like. In particular, note which side of the PCBs the components go on, and which side gets soldered. It is extremely tricky to de-solder components with more than 2 solder pins, and this build is comprised of almost entirely such components.
 
-![gutshot](https://github.com/user-attachments/assets/4e765695-1aa4-4304-a23b-c24d91fccf86)  
+![gutshot](https://github.com/user-attachments/assets/e5d9006d-0b8b-4fde-9e8d-bef56fe74ef0)  
 *Gut shot of a finished Hothouse pedal. Refer back to this image often as you proceed through this guide.*
 
 ## Assemble the main PCB
