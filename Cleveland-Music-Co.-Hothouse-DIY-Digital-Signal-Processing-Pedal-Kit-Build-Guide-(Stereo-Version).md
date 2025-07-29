@@ -151,7 +151,7 @@ After soldering the first lug on _SW_3_, perform the following steps **while sti
 At this point you have a stable base for the rest of the switch and pot soldering operations. You have soldered 5 of 27 total pins and lugs. You can proceed to place the remaining pots and switches in any order you like and solder the middle lugs of each.
 
 ![first-components-tacked](https://github.com/user-attachments/assets/9a4be08d-61bb-4705-96d1-e8a8de45408c)  
-*A level PCB with 1 lug on each components soldered*
+*A level PCB with 1 lug on each component soldered*
 
 Once you have one 1 lug on each component soldered, check once more that you're happy with the level of the PCB. Adjust if needed. Now, solder the remaining lugs and pins. _**Go slowly and continue to focus on keeping the PCB level and parallel to the enclosure.**_
 
@@ -167,11 +167,14 @@ Once you have one 1 lug on each component soldered, check once more that you're 
 2. Solder the capacitor in place applying the solder in the back of the PCB (the side that reads **#HEYJELLYBEAN**).
 3. Trim the excess leads.
 
+![filter-cap-btm](https://github.com/user-attachments/assets/914af812-8aaf-4613-9e59-e9c386a89418)  
+*Solder the filter cap on the bottom of the PCB*
+
 ### 6. Solder the 2” 6-pin ribbon cable
        
 Remove the pre-scored insulation from one end of the 2” 6-pin ribbon cable. From the backside of the PCB, insert the pins of the ribbon cable through the 6 solder pads along the bottom edge of the PCB, so the wires protrude out the top of the PCB. The cable is stiff enough to act like a kickstand and hold the PCB up. Solder the 6 wires on the face of the PCB. In the picture below, you can see that the solder is on the top side of the PCB. 
 
-![switching-ribbon-cable](https://github.com/user-attachments/assets/52a1eb1f-a1a4-4d3f-9832-2baa46bbf393)  
+![io-ribbon-cable-rdy](https://github.com/user-attachments/assets/ba4bf3f5-1334-4ee8-a59c-f04b3b01c276)  
 *2" 6-pin ribbon cable ready to solder*
 
 Set the assembled main PCB aside and move on to the switching and LED PCB.
@@ -227,9 +230,9 @@ The audio jacks make a handy table that you can easily rest the PCB on while you
 
 ### 1. Solder the Main PCB to the Switching & LED PCB with the ribbon cable.
 
-There are several ways to accomplish this using the enclosure as a jig (be creative), but below is a picture of how we like to do it.
-
-![main-to-switch-pcb](https://github.com/user-attachments/assets/284cb70d-28e5-4c6c-91b3-067b4fb00fb8)  
+There are several ways to accomplish this using the enclosure as a jig (be creative), but below is a picture of how we like to do it. The rigidity of the ribbon cable is enough to hold everything in place like a jig.
+ 
+![final-assembly-1](https://github.com/user-attachments/assets/8b319042-dde1-41b4-a8f6-e7d01493668a)  
 *Using the enclosure as a jig while soldering the ribbon cable to the Switching & LED PCB*
 
 Remove the pre-scored insulation from the ribbon cable. Insert the 6 wires through the back of the PCB and position the assembly as in the picture. Solder the 6 wires on the top side of the Switching & LED PCB.
@@ -238,17 +241,20 @@ Remove the pre-scored insulation from the ribbon cable. Insert the 6 wires throu
 
 Again, there are several ways you can do this, but here's a picture of how we do it.
 
-![io-to-main-pcb](https://github.com/user-attachments/assets/8ed606e3-31f1-497c-806f-296177cdc358)  
+![io-ribbon](https://github.com/user-attachments/assets/3c042dba-acf7-4274-8857-5acd61a7ae01)  
 *The 1" ribbon cable is stiff enough to hold the assembled PCB up*
 
 Insert the Main and Switching PCB assembly into the enclosure while gently bending the 2" ribbon cable that joins them. Remove the pre-scored insulation from the 1" ribbon cable and rest the Audio I/O & DC Power PCB on top of the 6 wires as in the picture. Now, solder the 2 outer wires, one at a time, while holding the PCB level. Once the 2 outer wires are soldered, you can solder the remaining 4 wires without needing to level the PCB.
+
+![io-ribbon-outer](https://github.com/user-attachments/assets/7652df92-c4e9-4bde-b61a-aa0f50f7987e)  
+*The 2 outer wires soldered and holding the PCB level.
        
 ### 3. Final assembly
 
 1. Remove the painter's tape from the enclosure.
 2. Insert the 2 LEDs through the provided pads on the Switching & LED PCB so that the LEDs will feed through from the back of the enclosure. The longer leg goes in the pad marked with a + (this is the anode). To hold the LEDs in place while you do final assembly, splay the legs just slightly; only enough to keep the LEDs from falling out easily.
 
-![splayed-leds](https://github.com/user-attachments/assets/96009985-3c34-47c4-983b-df8963e8b421)  
+![leds-splayed](https://github.com/user-attachments/assets/855b2347-6ed1-4729-af1c-f0b9692b0637)  
 *Gently splay the LEDs like this so they don't fall out*
 
 3. Gently push the Audio I/O & DC Power PCB toward the Daisy Seed headers, keeping the audio jacks slightly pointed down toward the Main PCB (this will allow clearance for the next step).
@@ -263,10 +269,10 @@ Insert the Main and Switching PCB assembly into the enclosure while gently bendi
 8. Place a washer and a nut on each foot switch and hand tighten.
 9. Flip the enclosure over and carefully feed the LEDs down and through the LED holes so the bulbs poke through the face. The holes are just the right size and won’t let the LEDs fall through. Solder and trim the leads.
 
-![leds-ready](https://github.com/user-attachments/assets/8a3fe7d0-7329-4d4a-8c63-a1c41bd43e07)  
+![leds-ready](https://github.com/user-attachments/assets/eca168fc-1f88-4f77-9e47-335025cc8e78)   
 *The LEDs ready to be pushed down through the holes*
-
-![leds-in](https://github.com/user-attachments/assets/2166134a-dbf7-4aad-a2ef-bbb18f5fe250)  
+  
+![leds-inserted](https://github.com/user-attachments/assets/d7d42146-7829-41e4-af8e-5e94a0beacea)  
 *The LEDs pushed down through the holes and ready to be soldered and trimmed*
 
 ### 4. Hardware dressing
@@ -286,7 +292,8 @@ You’re just about done!
 5. Leave the enclosure backing off while you program the Daisy Seed (at least the first time!). This is because you will either be using a [ST LINK V3 MINI Debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) or a USB cable to flash it. For the mini debugger you'll need access to the JTAG header on the Daisy Seed, while the USB approach requires access to the RESET and BOOT buttons. However, you can [program the hardware controls](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/ResetToBootloader) on the Hothouse to take care of the reset to bootloader operation for you, if you wish.
 6. Once you've got the Daisy Seed programmed as you like, put the enclosure backing on with the provided screws and a Phillips head screwdriver.
 
-Congratulations! You’re ready to use your Hothouse.
+![done](https://github.com/user-attachments/assets/4b071255-ddb2-4990-b42b-4a821fb9ead4)  
+***Congratulations! You’re ready to use your Hothouse.***
 
 ## Installing the Daisy Seed into an assembled Hothouse
 
