@@ -243,12 +243,12 @@ Again, there are several ways you can do this, but here's a picture of how we do
 Insert the Main and Switching PCB assembly into the enclosure while gently bending the 2" ribbon cable that joins them. Remove the pre-scored insulation from the 1" ribbon cable and rest the Audio I/O & DC Power PCB on top of the 6 wires as in the picture. Now, solder the 2 outer wires, one at a time, while holding the PCB level. Once the 2 outer wires are soldered, you can solder the remaining 4 wires without needing to level the PCB.
 
 ![io-ribbon-outer](https://github.com/user-attachments/assets/7652df92-c4e9-4bde-b61a-aa0f50f7987e)  
-*The 2 outer wires soldered and holding the PCB level
+*The 2 outer wires soldered and holding the PCB level*
        
 ### 3. Final assembly
 
 1. Remove the painter's tape from the enclosure.
-2. Insert the 2 LEDs through the provided pads on the Switching & LED PCB so that the LEDs will feed through from the back of the enclosure. The longer leg goes in the pad marked with a + (this is the anode). To hold the LEDs in place while you do final assembly, splay the legs just slightly; only enough to keep the LEDs from falling out easily.
+2. Insert the 2 LEDs through the provided pads on the Switching & LED PCB so that the LEDs will feed from the inside of the enclosure and out the LED holes. The longer leg goes in the pad marked with a + (this is the anode). To hold the LEDs in place while you do final assembly, splay the legs just slightly before inserting them; just enough to keep the LEDs from falling out easily.
 
 ![leds-splayed](https://github.com/user-attachments/assets/855b2347-6ed1-4729-af1c-f0b9692b0637)  
 *Gently splay the LEDs like this so they don't fall out*
