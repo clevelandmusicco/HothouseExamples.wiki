@@ -26,7 +26,7 @@ What you’ll need:
 
 ### Review the kit contents
 
-![inventory](https://github.com/user-attachments/assets/c07a7ccb-0f0e-4d2f-988c-ee5b99c89160)
+![inventory](https://github.com/user-attachments/assets/0a22bac0-827b-462f-9763-b5dfd686717f)  
 
 Ensure you have all of the components pictured above:
 * 1 – enclosure with backplate and screws
@@ -54,11 +54,11 @@ As of this writing, we have not done a video of the build process. Instead, this
 For reference, here’s a picture of an assembled Hothouse. As you go through the build, refer back to this image if you’re unsure of what the end product is supposed to look like. In particular, note which side of the PCBs the components go on, and which side gets soldered. It is extremely tricky to de-solder components with more than 2 solder pins, and this build is comprised of almost entirely such components.
 
 ![gutshot](https://github.com/user-attachments/assets/4e765695-1aa4-4304-a23b-c24d91fccf86)  
-*Gut shot of a finished Hothouse pedal*
+*Gut shot of a finished Hothouse pedal. Refer back to this image often as you proceed through this guide.*
 
 ## Assemble the main PCB
 
-![main-pcb](https://github.com/user-attachments/assets/b86e637f-e941-4462-8014-64ae4aa72601)  
+![main-pcb](https://github.com/user-attachments/assets/18ffbf93-3829-4a2e-bc04-331092c163e8)  
 *Hothouse Main PCB*
 
 ### 1. Solder the 20 pin female headers (x2)
@@ -181,8 +181,9 @@ Set the assembled main PCB aside and move on to the switching and LED PCB.
 
 ## Assemble the switching and LED PCB
 
-![image](https://github.com/user-attachments/assets/7fa015e9-d35f-42b1-9dc5-11d8e7b4b8ff)  
-*Hothouse Switching & LED PCB*
+  
+![switching-led-pcb](https://github.com/user-attachments/assets/064ea50a-9434-4c55-9ea2-531a5efa6d5f)  
+*Hothouse Switching & LED PCB - **TOP** on the left, **BOTTOM** on the right*
 
 ### 1. Solder the foot switches (x2)
 
