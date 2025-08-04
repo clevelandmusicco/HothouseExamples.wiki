@@ -130,7 +130,7 @@ This first solder joint is important and the explanation is a little complex, so
 You are going to solder the middle lug on _SW_3_. While you do this, you need to obsessively do three things:
 1. Ensure the PCB is level and parallel to the face of the enclosure,
 2. Keep the pots and switches flush and perpendicular to the enclosure face, and ...
-3. Gently apply pressure to slide the PCB toward the footswitch and LED end of the enclosure without tipping the pots or switches.
+3. Gently apply pressure to slide the PCB toward the footswitch end of the enclosure without tipping the pots or switches.
 
 This sounds trickier than it is in practice, so read that last bit again until you're confident.
 
@@ -144,16 +144,16 @@ After soldering the middle lug on _SW_3_, perform the following steps **while st
 2. Solder the middle pin on _POT5_. Recheck for level and position and reflow the solder if needed.
 3. Solder the middle pins on _POT3_ and _POT1_.
 
-At this point you have a stable base for the rest of the switch and pot soldering operations. You have soldered 5 of 27 total pins and lugs. You can proceed to place the remaining pots and switches in any order you like and solder just the middle lugs of each. **Be sure to use the 2 remaining pots with dust seals for _POT4_ and _POT6_!**
+At this point you have a stable base for the rest of the switch and pot soldering operations. You have soldered 5 of 27 total pins and lugs. You can proceed to place the remaining pots and switches in any order you like and solder just the middle lug of each. **Be sure to use the 2 remaining pots with dust seals for _POT4_ and _POT6_!**
 
 ![first-components-tacked](https://github.com/user-attachments/assets/9a4be08d-61bb-4705-96d1-e8a8de45408c)  
 *A level PCB with 1 lug on each component soldered*
 
-Once you have one 1 lug on each component soldered, check one last time that you're happy with the level and position of the PCB. Adjust if needed. Finally, solder the remaining lugs and pins. _**Go slowly and continue to focus on keeping the PCB level and parallel to the enclosure.**_
+Once you have one 1 lug soldered on each component, check one last time that you're happy with the level and position of the PCB. Adjust if needed. Finally, solder the remaining lugs and pins. _**Go slowly and continue to focus on keeping the PCB level and parallel to the enclosure.**_
 
 ### 5. Solder 100uF power filtering capacitor (x1)
 
-1. Orient the capacitor on the top of the PCB so the long lead goes through the square solder pad marked "+". The shorter lead is on the side of the capacitor marked "-"; that lead goes through the round solder pad.  
+1. Orient the capacitor on the top of the PCB so the long lead goes through the square solder pad marked "+". The shorter lead is on the side of the capacitor marked "-" and goes through the round solder pad.  
 ![filter-cap](https://github.com/user-attachments/assets/384fe8b2-5d05-4c31-b28f-9705cfaa5ced)  
 *The 100uF capacitor ready to solder*
 2. Solder the capacitor in place applying the solder in the back of the PCB (the side that reads **#HEYJELLYBEAN**).  
