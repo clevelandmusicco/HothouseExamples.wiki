@@ -68,7 +68,7 @@ For reference, here’s a picture of an assembled Hothouse. As you go through th
 
 There are 2 long lines of 20 staggered pads running left-to-right on the top half of the PCB. You will be soldering 1 header into each line. The headers should be assembled so the solder joints are on the back of the PCB and the black plastic bits are on the top side with all the components (refer to the pictures).
 
-Using the minimum amount of solder required, solder 1 pin on each header and ensure the positioning of the header is correct. Adjust and reflow the solder if necessary. Now, rinse and repeat 38 more times 😉 **DO NOT USE MORE SOLDER THAN NEEDED!**
+Using the minimum amount of solder required, solder the 2 outermost pins on each header and ensure the positioning of the headers is correct. "Correct" means the headers are perpendicular to and flush against the PCB. Adjust and reflow the solder if necessary. Now, rinse and repeat 36 more times 😉 **DO NOT USE MORE SOLDER THAN NEEDED!**
  
 ![headers](https://github.com/user-attachments/assets/9dda98aa-8173-4d93-9325-9cfa49a56019)  
 *Headers install perpendicular to the PCB face ... NO LEANING!*
