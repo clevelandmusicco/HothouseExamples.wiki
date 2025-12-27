@@ -46,7 +46,14 @@ Ensure you have all of the components pictured above:
 * 2 – Momentary foot switches with mounting nuts and washers
 * 1 - 100uF 25V Panasonic aluminum electrolytic capacitor
 
-Occasionally, some of the solder pins on the potentiometers get slightly bent during shipping. This is completely normal. Just gently bend the pins back into position.
+Occasionally, some of the solder pins on the potentiometers get slightly bent during shipping. This is normal. Gently bend the pins back into position before continuing.
+
+> [!IMPORTANT] 
+> **If you are providing your own custom enclosure for the Hothouse, a 125B size enclosure is recommended.** You can source your enclosure wherever you like, but the suggested options are:
+> 1. Order an enclosure from Tayda and purchase the custom drill services using [this template](https://drill.taydakits.com/box-designs/new?public_key=Q2luT1FRTVZRM3Bab01YbXd3eituUT09Cg==).
+> 2. If you'd like to drill your own enclosure, use [this template](https://clevelandmusicco.com/wp-content/uploads/2025/09/hothouse_drill_template.pdf) from the official web site.
+>
+> If you're using a different size enclosure, it must be larger than a 125B. And good luck to you, hacker! :neckbeard: 
 
 ### Order of operations
 Following the steps below in the presented order will help you avoid some frustrating pitfalls. So, even if you’re an experienced solder jockey, don’t go all [MacGyver](https://youtu.be/h2KTPmrT8xY?si=MdGozeW8IVImU9Pk); perform the following steps in the order presented!
