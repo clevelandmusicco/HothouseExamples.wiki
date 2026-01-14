@@ -126,7 +126,7 @@ Don't worry about `Error 74` ... it's normal 🤷🏼
 
 ### Flashing with a JTAG/SWD Debugger
 
-If you're using a [JTAG/SWD debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) (**AND WE HIGHLY RECOMMEND YOU DO** if you're doing development work!) there's no need to enter flashable mode on the Daisy Seed. Make sure the Daisy Seed has power either via the USB cable **OR** plug a 9V center-negative power supply into the Hothouse's DC jack. Now, simply run this command with your debugger attached (again, from the `src/BasicTremolo` directory):
+If you're using a [JTAG/SWD debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) (**AND WE HIGHLY RECOMMEND YOU DO** if you're doing development work!) there's no need to enter flashable mode on the Daisy Seed. Plug a 9V center-negative power supply into the Hothouse's DC jack. Now, simply run this command with your debugger attached (again, from the `src/BasicTremolo` directory):
 
 ```console
 make program
