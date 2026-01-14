@@ -153,7 +153,7 @@ shutdown command invoked
 Flashing the Daisy Seed with the JTAG/SWD debugger takes a fraction of the time compared to the DFU USB method, and you get the added benefit of being able to debug your code while it runs on the Daisy Seed. There are a few limitations that you may eventually discover, but we're focused on the basics of using your Hothouse here!
 
 > [!IMPORTANT]
-> Be sure to supply 9V via the Hothouse’s DC jack or 5V via USB to the Daisy Seed. Otherwise, you will see an error similar to this when trying to program or debug:
+> Be sure to supply 9V via the Hothouse’s DC jack. Otherwise, you may see an error similar to this when trying to program or debug:
   
 ```text
 Info : STLINK V3J13M4 (API v3) VID:PID 0483:3754
