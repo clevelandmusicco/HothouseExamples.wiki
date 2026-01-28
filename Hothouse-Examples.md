@@ -49,9 +49,17 @@ Just a handful of examples intended to show how to use the Hothouse with Pure Da
 > [!TIP]
 > Have a great effect you want to add to the repo? **PULL REQUESTS ARE WELCOME!**
 
+* **[Buzzbox Octa Squawker](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/buzzbox_octa_squawker)** - A versatile fuzz pedal with envelope-controlled autowah filter and octave generation. Contributed by [Chris Brandt](https://github.com/cbcbcbd). NOTE: this one provides its own `src` dir, scripts, and documentation; send any questions to Chris. 
 * **[Flick](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/Flick)** - A great-sounding reverb, tremolo, and delay pedal inspired by the Strymon Flint. Contributed by [Boyd Timothy](https://github.com/joulupukki)
+* **[Frippertronics](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/Frippertronics)** - A basic simulation of a "Frippertronics"-like effect, also loosely inspired by the Soma Cosmos. Contributed by [Jon Philpott](https://github.com/jonphilpott).
+* **[Funbox-to-Hothouse](https://github.com/clevelandmusicco/HothouseExamples/tree/main/Funbox-to-Hothouse-Port)** - Earth, Mars, and Venus effects by [Keith Bloemer of GuitarML](https://github.com/GuitarML/FunBox), ported for Hothouse by [Chris Brandt](https://github.com/cbcbcbd). Again, this pseudo-sub-project goes way off piste and should probably not be included in the HothouseExamples repo; but it's cool stuff, so ...
 * **[TapeSimulator](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/TapeSimulator)** - A vintage tape emulation effect featuring wow and flutter modulation, tape saturation, noise, and frequency filtering to recreate the character of analog tape machines. Contributed by [David Hilowitz](https://github.com/dhilowitz). 
 * **[TremVerb](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/TremVerb)** - Tremolo / reverb effect contributed by [tele_player](https://forum.electro-smith.com/u/tele_player/summary) on the [Electrosmith Forums](https://forum.electro-smith.com/t/hothouse-dsp-pedal-kit/5631/14).
+
+## Other
+
+* **[CVCHothouse](https://github.com/charlesvestal/CVCHothouse)** - A collection of Hothouse/Daisy Seed experiments by [charlesvestal](https://github.com/charlesvestal).
+* **[hothouse-effects](https://github.com/joulupukki/hothouse-effects)** - [Boyd Timothy's](https://github.com/joulupukki) personal collection of Hothouse effects.
 
 ## What's next?
 
