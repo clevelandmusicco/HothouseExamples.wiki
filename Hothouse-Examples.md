@@ -46,12 +46,12 @@ Just a handful of examples intended to show how to use the Hothouse with Pure Da
 
 ## Community contributions
 
-* **[TremVerb](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/TremVerb)** - Tremolo / reverb effect contributed by [tele_player](https://forum.electro-smith.com/u/tele_player/summary) on the [Electrosmith Forums](https://forum.electro-smith.com/t/hothouse-dsp-pedal-kit/5631/14).
-
-> [!NOTE]
-> This repo is in its early days. Over time, it will grow with contributions from Cleveland Music Co., as well as&mdash;if all goes well&mdash;many more contributions from the community!
->
+> [!TIP]
 > Have a great effect you want to add to the repo? **PULL REQUESTS ARE WELCOME!**
+
+* **[Flick](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/Flick)** - A great-sounding reverb, tremolo, and delay pedal inspired by the Strymon Flint. Contributed by [Boyd Timothy](https://github.com/joulupukki)
+* **[TapeSimulator](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/TapeSimulator)** - A vintage tape emulation effect featuring wow and flutter modulation, tape saturation, noise, and frequency filtering to recreate the character of analog tape machines. Contributed by [David Hilowitz](https://github.com/dhilowitz). 
+* **[TremVerb](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/TremVerb)** - Tremolo / reverb effect contributed by [tele_player](https://forum.electro-smith.com/u/tele_player/summary) on the [Electrosmith Forums](https://forum.electro-smith.com/t/hothouse-dsp-pedal-kit/5631/14).
 
 ## What's next?
 
