@@ -85,20 +85,7 @@ The fix is super simple: using a small flathead screwdriver, loosen the brass se
 
 ### Q. Where can I find the Hothouse schematic(s)?
 
-**A. Right here.**
-
-**The current stereo version:**
-
-![image](https://github.com/user-attachments/assets/2f45a7f2-9597-4587-9ab9-f0e42bafcde1)  
-*The Main PCB (right-click and open in a new window or tab)*
-
-![image](https://github.com/user-attachments/assets/2f508bec-98a4-4cea-8b90-7e27fb3d4e01)  
-*The Switching & LED Daughterboard*
-
-![image](https://github.com/user-attachments/assets/fdcf3800-e20c-4987-839c-d6614ebb30d5)  
-*The DC Power & Audio I/O Daughterboard*
-
-If you need the legacy mono version for some reason, let me know in the [Discussions](https://github.com/clevelandmusicco/HothouseExamples/discussions).
+**A. Right [here](https://github.com/clevelandmusicco/open-source-pedals/tree/main/hothouse).** The Hothouse is open source hardware and all of the source files used in its production can be found in my [open-source-pedals repo](https://github.com/clevelandmusicco/open-source-pedals).
 
 <a name="lgpl"/>
 
