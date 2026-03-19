@@ -59,6 +59,7 @@ Just a handful of examples intended to show how to use the Hothouse with Pure Da
 ## Other
 
 * **[CVCHothouse](https://github.com/charlesvestal/CVCHothouse)** - A collection of Hothouse/Daisy Seed experiments by [charlesvestal](https://github.com/charlesvestal).
+* **[Faust-Tutorial](https://github.com/DBraun/Faust-Tutorial/tree/main)** - Holy moly, what a great multi-day course created by [Daniel Braun](https://github.com/DBraun). He takes you through the basics and all the way to flashing Faust programs onto the Hothouse using Faust's `faust2hothouse` script (Day 3). BONUS: some truly fierce effects for the Hothouse, including an adaptation of the Fairfield Circuitry Shallow Water 🔥 
 * **[hothouse-effects](https://github.com/joulupukki/hothouse-effects)** - [Boyd Timothy's](https://github.com/joulupukki) personal collection of Hothouse effects.
 
 ## What's next?
