@@ -37,7 +37,7 @@ So, what do we have to change to make this run on the Hothouse?
 
 ### The Secret Sauce
 
-The secret sauce for flashing a Faust effect to the Hothouse: [`faust2hothouse`](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md). **The Faust team created the `faust2hothouse` tool for this very purpose!** If you followed along with the course and installed Faust on your computer, you already have the `faust2hothouse` tool. 🔥 
+[`faust2hothouse`](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md). **The Faust team created the `faust2hothouse` tool for this very purpose!** If you followed along with the course and installed Faust on your computer, you already have this tool. 🔥 
 
 So, with your Hothouse hooked up via USB, the above commands presented in the course can be replaced with:
 
@@ -45,7 +45,7 @@ So, with your Hothouse hooked up via USB, the above commands presented in the co
 faust2hothouse 3-knob-test.dsp
 ```
 
-That's it. Seriously. The tool will create the appropriate C++ and Makefile, compile it, and then prompt you to put the Hothouse in DFU mode (flash mode), before flashing your program. It even handles the `-sdram` option behind the scenes for you.
+That's it. Seriously. The tool will create the appropriate C++ and Makefile, compile it, and then prompt you to put the Hothouse in DFU mode (flash mode), before flashing your program. It even handles the `-sdram` option behind the scenes for you. Anywhere the course instructs you to use `faust2daisy`, just replace it with `faust2hothouse` (and omit the `-sdram` switch).
 
 > [!CAUTION]
 > As of mid-March 2026, there is a bug in the `faust2hothouse`tool. See the end of this article for a [workaround](#faust2hothouse-bug-workaround) until it is fixed.
