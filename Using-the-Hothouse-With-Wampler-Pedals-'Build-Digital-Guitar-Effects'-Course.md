@@ -1,0 +1,63 @@
+<img width="529" height="600" alt="image" src="https://github.com/user-attachments/assets/edfcda72-ff3f-48a2-9e67-56199ea74d7d" /> 
+
+## Overview
+
+Wampler Pedals offers a course named [Build Digital Guitar Effects](https://www.guitarpedalcourse.com/courses/beginner-digital-guitar-effects). In the course, students build several basic DSP effects using AI and Faust ([vibe coding](https://www.google.com/search?q=vibe+coding)). It's a great course for beginners who don't know how to write code.
+
+In Section 5 of the course, students are presented with a BOM (Bill of materials), audio buffer schematics, breadboard wiring diagrams, and instructions for drilling and constructing an enclosure for a simple three-potentiometer pedal housing for the Daisy Seed. This is a useful exercise for the completely uninitiated because it engages the learner in the down-and-dirty details of how a digital pedal interfaces with the analogue audio world in which it will live: on your pedalboard!
+
+### Enter The Hothouse
+
+While building the three-potentiometer test harness is useful from a learning standpoint, when you want to create more complex effects requiring more potentiometers or the addition of programmable switches, the Hothouse is a natural fit.
+
+## How To Make The Course Examples Work On The Hothouse
+
+The course examples are implemented with [Faust](https://github.com/grame-cncm/faust). So, the examples are provided as simple `<EffectName>.dsp` files, like `3-knob-test.dsp`:
+
+```dsp
+import("stdfaust.lib");
+
+freq = hslider("K1[knob:1]", 220, 100, 1000, 0.01) : si.smooth(0.99);
+gain = hslider("K2[knob:2]", 0.2, 0, 1, 0.01) : si.smooth(0.99);
+dist = hslider("K3[knob:3]", 0, 0, 1, 0.01) : si.smooth(0.99);
+
+// If Knob 3 works, the sound will get "sharper" or more "square" as you turn it
+process = os.sawtooth(freq) : ef.cubicnl(dist, 0) : *(gain) <: _, _;
+```
+
+The course instructs students to prepare and flash the example Faust programs for the Daisy Seed (and the three-knob pedal you've built) with these commands:
+
+```
+faust2daisy -sdram 3-knob-test.dsp
+make 
+make program-dfu
+```
+
+### The Secret Sauce
+
+The secret sauce to flashing a Faust effect to the Hothouse: [`faust2hothouse`](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md). **The Faust team created the `faust2hothouse` tool for this very purpose!** If you follow along with the course and installed Faust on your computer, you already have `faust2hothouse`.
+
+So, if you have a Hothouse hooked up via USB, the above commands presented in the course can be replaced with:
+
+```
+faust2hothouse 3-knob-test.dsp
+```
+
+That's it. Seriously. The tool will create the appropriate C++ and Makefile, compile it, and then prompt you to put the Hothouse in DFU mode (flash mode), before flashing your program. It even handles the `-sdram` option behind the scenes for you.
+
+> [!CAUTION]
+> As of mid-March 2026, there is a bug in the `faust2hothouse`tool. See the end of this article for a [workaround](#faust2hothouse-bug-workaround) until it is fixed.
+
+For more information, see the [`faust2hothouse` README](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md).
+
+### Why This Works
+
+In a word: _metadata_.
+
+In the `3-knob-test.dsp` code, you see references like `[knob:1]`. This is metadata that tells `faust2hothouse` which Hothouse knob to connect to a Faust UI controller. In the case of knobs, values 1-6 are supported. To see all the supported options and how to map to the Hothouse's other controls (toggle switches and foot switches), see [this section](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md#hothouse-pedal) of the `faust2hothouse` README.
+
+The examples provided in the Wampler course map the UI controllers to knobs 1, 2, and 3, which corresponds directly to the top row of knobs on the Hothouse. If you want to change that mapping, simply change the metadata values of the UI controllers.
+
+## `faust2hothouse` Bug Workaround
+
+Coming soon ...
