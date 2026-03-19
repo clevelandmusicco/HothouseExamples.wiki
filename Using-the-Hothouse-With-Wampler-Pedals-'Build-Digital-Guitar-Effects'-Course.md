@@ -10,6 +10,11 @@ In Section 5 - *Hardware Setup - Making It a Pedal*, students are presented with
 
 While building the three-potentiometer test harness is useful from a learning standpoint, when you want to create more complex effects requiring more potentiometers or the addition of programmable switches, the Hothouse is a natural next step.
 
+> [!TIP]
+> If we're being honest, some of us are allergic to breadboards and morasses of hookup wire. This is why the Hothouse was created in the first place. :wink: If you're an experienced builder who generally understands how DSP interfaces with analogue signals, or you just want to jump right into learning the DSP bit, the Hothouse might be more to your liking than the three-knob test harness built in the course.
+>
+> Having said that, following along with the breadboard exercises and the test harness construction is a truly educational process for anyone who thinks of digital pedals as some sort of voodoo magick. Either approach works!
+
 ## How To Make The Course Examples Work On The Hothouse
 
 The course examples are implemented with [Faust](https://github.com/grame-cncm/faust). So, the examples are provided as simple `<EffectName>.dsp` files, like `3-knob-test.dsp`:
