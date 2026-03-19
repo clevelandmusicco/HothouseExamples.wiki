@@ -99,26 +99,28 @@ The problem is the value of `LIBDAISY_DIR`: '`libdaisy`' *should* be '`libDaisy`
 
 `LIBDAISY_DIR ?= $(HOTHOUSE_DIR)/libDaisy`
 
-### Temporary Workflow
+This bug will likely be fixed. I've already submitted a pull request to the Faust project.
 
-This bug will likely be fixed. I've already submitted a pull request to the Faust project. But until then, you can override the value of LIBDAISY_DIR by setting an environment variable. Just to be thorough, consider overriding all of the default values in the Makefile, adjusting for where you cloned the HothouseExamples repo.
+### Temporary Solution
+
+Override the value of LIBDAISY_DIR by setting an environment variable. Just to be thorough, consider overriding all of the default values, adjusting for where you cloned the HothouseExamples repo.
 
 #### macOS/Linux
 
-```
+```cmd
 export LIBDAISY_DIR=~/GitHub/HothouseExamples/libDaisy
 export DAISYSP_DIR=~/GitHub/HothouseExamples/DaisySP
 export HOTHOUSE_DIR=~/GitHub/HothouseExamples
 ```
 #### Windows
 
-```
+```cmd
 set LIBDAISY_DIR=%USERPROFILE%/GitHub/HothouseExamples/libDaisy
 set DAISYSP_DIR=%USERPROFILE%/GitHub/HothouseExamples/DaisySP
 set HOTHOUSE_DIR=%USERPROFILE%/GitHub/HothouseExamples
 ```
 
-Once the environment variables are set, you can run `faust2hothouse 3-knob-test.dsp` as usual. This approach also gives you the flexibility to store your Faust code in a completely separate directory from HothouseExamples, as documented in the [`faust2hothouse` README](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md).
+Once the environment variables are set, you can run `faust2hothouse <filename>.dsp` as usual. This approach also gives you the flexibility to store your Faust code in a completely separate directory from HothouseExamples, as documented in the [`faust2hothouse` README](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md).
 
 This will (hopefully) be unnecessary in the near future!
 
