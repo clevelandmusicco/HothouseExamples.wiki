@@ -6,14 +6,14 @@ Wampler Pedals offers a course named [Build Digital Guitar Effects](https://www.
 
 In Section 5 - *Hardware Setup - Making It a Pedal*, students are presented with a BOM (Bill of materials), audio buffer schematics, breadboard wiring diagrams, and instructions for drilling and constructing an enclosure for a simple three-potentiometer pedal housing for the Daisy Seed. This is a useful exercise for the completely uninitiated because it engages the learner in the down-and-dirty details of how a digital pedal interfaces with the analogue signal world in which it will live: your pedalboard!
 
-### Enter The Hothouse
-
-While building the three-potentiometer test harness is useful from a learning standpoint, when you want to create more complex effects requiring more potentiometers or the addition of programmable switches, the Hothouse is a natural next step.
-
 > [!TIP]
 > If we're being honest, some of us are allergic to breadboards and morasses of hookup wire. This is why the Hothouse was created in the first place. :wink: If you're an experienced builder who generally understands how DSP interfaces with analogue signals, or you just want to jump right into learning the DSP bit, the Hothouse might be more to your liking than the three-knob test harness built in the course.
 >
 > Having said that, following along with the breadboard exercises and the test harness construction is a truly educational process for anyone who thinks of digital pedals as some sort of voodoo magick. Either approach works!
+
+### Enter The Hothouse
+
+While building the three-potentiometer test harness is useful from a learning standpoint, when you want to create more complex effects requiring more potentiometers or the addition of programmable switches, the Hothouse is a natural next step.
 
 ## How To Make The Course Examples Work On The Hothouse
 
