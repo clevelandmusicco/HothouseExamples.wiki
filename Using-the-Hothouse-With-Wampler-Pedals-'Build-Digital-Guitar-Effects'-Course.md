@@ -4,16 +4,18 @@
 
 Wampler Pedals offers a course named [Build Digital Guitar Effects](https://www.guitarpedalcourse.com/courses/beginner-digital-guitar-effects). In the course, students build several basic DSP effects using AI and Faust ([vibe coding](https://www.google.com/search?q=vibe+coding)). It's a great course for beginners who don't know how to write code.
 
-In Section 5 - *Hardware Setup - Making It a Pedal*, students are presented with a BOM (Bill of materials), audio buffer schematics, breadboard wiring diagrams, and instructions for drilling and constructing an enclosure for a simple three-potentiometer pedal housing for the Daisy Seed. This is a useful exercise for the completely uninitiated because it engages the learner in the down-and-dirty details of how a digital pedal interfaces with the analogue signal world in which it will live: your pedalboard!
+This article is for people who have at least **watched all of the course content!** If you haven't done that yet, much of this page will seem like an information fire hose. If that's the case, go through the course and get familiar with the ecosystems before coming back here.
+
+In *Section 5 - Hardware Setup - Making It a Pedal*, students are presented with a BOM (Bill of materials), audio buffer schematics, breadboard wiring diagrams, and instructions for drilling and constructing an enclosure for a simple three-potentiometer pedal housing for the Daisy Seed. This is a useful exercise for the newbies because it engages the learner in the down-and-dirty details of how a digital pedal interfaces with the analogue signal world where it will live: your pedalboard!
 
 > [!TIP]
-> If we're being honest, some of us are allergic to breadboards and morasses of hookup wire :wink: This is why the Hothouse was created in the first place. If you're an experienced builder who generally understands how DSP interfaces with analogue signals, or you just want to jump right into learning the DSP development workflow, the Hothouse might be more to your liking than the three-knob test harness built in the course.
+> If we're all being honest, some of us are allergic to breadboards and morasses of hookup wire :wink: This is why the Hothouse was created in the first place. If you're an experienced builder and understand how DSP interfaces with analogue signals, or you just want to jump right into learning the DSP development workflow, the Hothouse might be more to your liking than the three-knob test harness built in the course.
 >
-> Having said that, following along with the breadboard exercises and the test harness construction is a truly educational process for anyone who thinks of digital pedals as some sort of voodoo magick. Both approaches get you to the same place: running your own DSP effects on your pedalboard!
+> Having said that, following along with the breadboard exercises and the test harness construction is a valuable educational experience for anyone who thinks digital pedals are some sort of voodoo magick. Both approaches get you to the same place: running your own DSP effects on your pedalboard!
 
 ### Enter The Hothouse
 
-While building the three-potentiometer test harness is useful from a learning standpoint, when you want to create more complex effects requiring more potentiometers or the addition of programmable switches, the Hothouse is a natural next step.
+As mentioned, building the three-potentiometer test harness is useful from a learning standpoint, but when you want to create more complex effects requiring more potentiometers or the addition of programmable switches, the Hothouse is a natural next step.
 
 ## How To Make The Course Examples Work On The Hothouse
 
@@ -55,20 +57,20 @@ make -C libDaisy
 make -C DaisySP
 ```
 
-Then proceed with the other [instructions](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start#build-a-hothouse-example) for a Hothouse example. Once you've successfully deployed a Hothouse example such as the BasicTremolo, you can compile and flash Faust code with `faust2hothouse`.
+Then proceed with the other [instructions](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start#build-a-hothouse-example) for a Hothouse example. Once you've successfully deployed a Hothouse example such as the `BasicTremolo`, you can compile and flash Faust code with `faust2hothouse`.
 
-The `faust2daisy` commands presented in the course can be replaced with `faust2hothouse`. For example:
+Now, anywhere the `faust2daisy` command is used in the course, it can be replaced with `faust2hothouse` (omitting the `-sdram` switch). For example:
 
 ```
 faust2hothouse 3-knob-test.dsp
 ```
 
-That's it. Seriously. The tool will create the appropriate C++ and Makefile, compile it, and then prompt you to put the Hothouse in DFU mode (flash mode), before flashing your program. It even handles the `-sdram` option behind the scenes for you. Anywhere the course instructs you to use `faust2daisy`, just replace it with `faust2hothouse` (and omit the `-sdram` switch).
+That's it. Seriously. The tool will create the appropriate C++ and Makefile, compile it, and then prompt you to put the Hothouse in DFU mode (flash mode), before flashing your program. It even handles the `-sdram` option behind the scenes for you.
+
+For more information, see the [`faust2hothouse` README](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md). Actually, this is a **MUST READ** ... highly-recommended.
 
 > [!CAUTION]
 > As of mid-March 2026, there is a typo in the Makefile the `faust2hothouse` tool creates by default. See the end of this article for a [workaround](#faust2hothouse-bug-workaround) until it is fixed.
-
-For more information, see the [`faust2hothouse` README](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md). Actually, this is a **MUST READ** ...
 
 ### Why This Works
 
@@ -76,9 +78,9 @@ In a word: _metadata_.
 
 In the `3-knob-test.dsp` code, you see references like `[knob:1]`. This is metadata that tells `faust2hothouse` which Hothouse knob to connect to a Faust UI controller. In the case of knobs, values 1-6 are supported. To see all the supported options and how to map to the Hothouse's other controls (toggle switches and foot switches), see [this section](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md#hothouse-pedal) of the `faust2hothouse` README.
 
-The examples provided in the Wampler course map the UI controllers to knobs 1, 2, and 3, which corresponds directly to the top row of knobs on the Hothouse. If you want to change that mapping, simply change the metadata values of the UI controllers. 
+The examples provided in the Wampler course map the UI controllers to knobs 1, 2, and 3, which corresponds directly to the top row of knobs on the Hothouse. If you want to change that mapping, simply change the metadata values of the UI controllers. If you want to include the other controls in your effect, just declare the relevant metadata.
 
-## `faust2hothouse` Bug Workaround
+## `faust2hothouse` 'Bug' Workaround
 
 As of this writing, `faust2hothouse` uses an incorrect default path value for `libDaisy` in the Makefiles it generates. Here is an example:
 
@@ -95,7 +97,7 @@ DAISYSP_DIR ?= $(HOTHOUSE_DIR)/DaisySP
 [stuff omitted...]
 ```
 
-The problem is the value of `LIBDAISY_DIR`: '`libdaisy`' *should* be '`libDaisy`' (camelCase rather than lowercase). So, that line should read:
+The problem is the value of `LIBDAISY_DIR`: '`libdaisy`' *should* be '`libDaisy`' (camelCase rather than lowercase). So, that line *should* read:
 
 `LIBDAISY_DIR ?= $(HOTHOUSE_DIR)/libDaisy`
 
@@ -103,7 +105,7 @@ This bug will likely be fixed. I've already submitted a pull request to the Faus
 
 ### Temporary Solution
 
-Override the value of LIBDAISY_DIR by setting an environment variable. Just to be thorough, consider overriding all of the default values, adjusting for where you cloned the HothouseExamples repo.
+Override the value of `LIBDAISY_DIR` by setting an environment variable. Just to be thorough, consider overriding all of the default values, adjusting for where you cloned the HothouseExamples repo.
 
 #### macOS/Linux
 
