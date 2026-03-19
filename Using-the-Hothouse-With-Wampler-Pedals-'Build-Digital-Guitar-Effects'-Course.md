@@ -4,11 +4,11 @@
 
 Wampler Pedals offers a course named [Build Digital Guitar Effects](https://www.guitarpedalcourse.com/courses/beginner-digital-guitar-effects). In the course, students build several basic DSP effects using AI and Faust ([vibe coding](https://www.google.com/search?q=vibe+coding)). It's a great course for beginners who don't know how to write code.
 
-In Section 5 of the course, students are presented with a BOM (Bill of materials), audio buffer schematics, breadboard wiring diagrams, and instructions for drilling and constructing an enclosure for a simple three-potentiometer pedal housing for the Daisy Seed. This is a useful exercise for the completely uninitiated because it engages the learner in the down-and-dirty details of how a digital pedal interfaces with the analogue audio world in which it will live: on your pedalboard!
+In Section 5 - *Hardware Setup - Making It a Pedal*, students are presented with a BOM (Bill of materials), audio buffer schematics, breadboard wiring diagrams, and instructions for drilling and constructing an enclosure for a simple three-potentiometer pedal housing for the Daisy Seed. This is a useful exercise for the completely uninitiated because it engages the learner in the down-and-dirty details of how a digital pedal interfaces with the analogue signal world in which it will live: your pedalboard!
 
 ### Enter The Hothouse
 
-While building the three-potentiometer test harness is useful from a learning standpoint, when you want to create more complex effects requiring more potentiometers or the addition of programmable switches, the Hothouse is a natural fit.
+While building the three-potentiometer test harness is useful from a learning standpoint, when you want to create more complex effects requiring more potentiometers or the addition of programmable switches, the Hothouse is a natural next step.
 
 ## How To Make The Course Examples Work On The Hothouse
 
@@ -33,11 +33,13 @@ make
 make program-dfu
 ```
 
+So, what do we have to change to make this run on the Hothouse?
+
 ### The Secret Sauce
 
-The secret sauce to flashing a Faust effect to the Hothouse: [`faust2hothouse`](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md). **The Faust team created the `faust2hothouse` tool for this very purpose!** If you follow along with the course and installed Faust on your computer, you already have `faust2hothouse`.
+The secret sauce for flashing a Faust effect to the Hothouse: [`faust2hothouse`](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md). **The Faust team created the `faust2hothouse` tool for this very purpose!** If you followed along with the course and installed Faust on your computer, you already have the `faust2hothouse` tool. 🔥 
 
-So, if you have a Hothouse hooked up via USB, the above commands presented in the course can be replaced with:
+So, with your Hothouse hooked up via USB, the above commands presented in the course can be replaced with:
 
 ```
 faust2hothouse 3-knob-test.dsp
@@ -56,8 +58,47 @@ In a word: _metadata_.
 
 In the `3-knob-test.dsp` code, you see references like `[knob:1]`. This is metadata that tells `faust2hothouse` which Hothouse knob to connect to a Faust UI controller. In the case of knobs, values 1-6 are supported. To see all the supported options and how to map to the Hothouse's other controls (toggle switches and foot switches), see [this section](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md#hothouse-pedal) of the `faust2hothouse` README.
 
-The examples provided in the Wampler course map the UI controllers to knobs 1, 2, and 3, which corresponds directly to the top row of knobs on the Hothouse. If you want to change that mapping, simply change the metadata values of the UI controllers.
+The examples provided in the Wampler course map the UI controllers to knobs 1, 2, and 3, which corresponds directly to the top row of knobs on the Hothouse. If you want to change that mapping, simply change the metadata values of the UI controllers. 
 
 ## `faust2hothouse` Bug Workaround
 
-Coming soon ...
+As of this writing, `faust2hothouse` uses an incorrect value for `libDaisy` in the Makefiles it generates. Here is an example:
+
+```make
+TARGET = ex_faust
+
+USE_DAISYSP_LGPL=1
+
+# Library Locations
+HOTHOUSE_DIR ?= ../../HothouseExamples
+LIBDAISY_DIR ?= $(HOTHOUSE_DIR)/libdaisy
+DAISYSP_DIR ?= $(HOTHOUSE_DIR)/DaisySP
+
+# Sources
+CPP_SOURCES = $(TARGET).cpp $(HOTHOUSE_DIR)/src/hothouse.cpp
+C_INCLUDES = -I$(HOTHOUSE_DIR)/src/
+
+[stuff omitted...]
+```
+
+The problem is the value of `LIBDAISY_DIR`: '`libdaisy`' *should* be '`libDaisy`' (camelCase rather than lowercase). So, that line should read:
+
+`LIBDAISY_DIR ?= $(HOTHOUSE_DIR)/libDaisy`
+
+### Temporary Workflow
+
+This bug will be fixed. I've already submitted a pull request to the Faust project. But until then ...
+
+```
+faust2hothouse 3-knob-test.dsp 
+Press ENTER when Hothouse Pedal is in DFU mode
+```
+
+At this point, the tool has created a C++ and Makefile in a subdirectory named '3-knob-test' and is waiting. This gives you time to fix the issue. Before pressing enter, go into the newly-created subdirectory and edit the Makefile to use the correct value of '`libDaisy`' (*NOT* '`libdaisy`') on the appropriate line.
+
+Save the edit and press enter in the terminal window. 
+
+This will be unnecessary in the near future!
+
+
+
