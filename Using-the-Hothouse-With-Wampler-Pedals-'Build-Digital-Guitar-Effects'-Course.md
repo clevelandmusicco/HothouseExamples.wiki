@@ -44,7 +44,20 @@ So, what do we have to change to make this run on the Hothouse?
 
 [`faust2hothouse`](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md). **The Faust team created the `faust2hothouse` tool for this very purpose!** If you followed along with the course and installed Faust on your computer, you already have this tool. 🔥 
 
-So, with your Hothouse hooked up via USB, the above commands presented in the course can be replaced with:
+Before using `faust2hothouse`, you need to clone the [HothouseExamples repo](https://github.com/clevelandmusicco/HothouseExamples/) ([instructions](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start#getting-and-initializing-the-code)):
+
+```
+cd ~/GitHub # where we'll keep HothouseExamples
+git clone https://github.com/clevelandmusicco/HothouseExamples
+cd HothouseExamples
+git submodule update --init --recursive
+make -C libDaisy
+make -C DaisySP
+```
+
+Then proceed with the other [instructions](https://github.com/clevelandmusicco/HothouseExamples/wiki/10%E2%80%90Minute-Quick-Start#build-a-hothouse-example) for a Hothouse example. Once you've successfully deployed a Hothouse example such as the BasicTremolo, you can compile and flash Faust code with `faust2hothouse`.
+
+The `faust2daisy` commands presented in the course can be replaced with `faust2hothouse`. For example:
 
 ```
 faust2hothouse 3-knob-test.dsp
@@ -53,9 +66,9 @@ faust2hothouse 3-knob-test.dsp
 That's it. Seriously. The tool will create the appropriate C++ and Makefile, compile it, and then prompt you to put the Hothouse in DFU mode (flash mode), before flashing your program. It even handles the `-sdram` option behind the scenes for you. Anywhere the course instructs you to use `faust2daisy`, just replace it with `faust2hothouse` (and omit the `-sdram` switch).
 
 > [!CAUTION]
-> As of mid-March 2026, there is a bug in the `faust2hothouse`tool. See the end of this article for a [workaround](#faust2hothouse-bug-workaround) until it is fixed.
+> As of mid-March 2026, there is a typo in the Makefile the `faust2hothouse` tool creates by default. See the end of this article for a [workaround](#faust2hothouse-bug-workaround) until it is fixed.
 
-For more information, see the [`faust2hothouse` README](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md).
+For more information, see the [`faust2hothouse` README](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md). Actually, this is a **MUST READ** ...
 
 ### Why This Works
 
@@ -67,7 +80,7 @@ The examples provided in the Wampler course map the UI controllers to knobs 1, 2
 
 ## `faust2hothouse` Bug Workaround
 
-As of this writing, `faust2hothouse` uses an incorrect value for `libDaisy` in the Makefiles it generates. Here is an example:
+As of this writing, `faust2hothouse` uses an incorrect default path value for `libDaisy` in the Makefiles it generates. Here is an example:
 
 ```make
 TARGET = ex_faust
@@ -79,10 +92,6 @@ HOTHOUSE_DIR ?= ../../HothouseExamples
 LIBDAISY_DIR ?= $(HOTHOUSE_DIR)/libdaisy
 DAISYSP_DIR ?= $(HOTHOUSE_DIR)/DaisySP
 
-# Sources
-CPP_SOURCES = $(TARGET).cpp $(HOTHOUSE_DIR)/src/hothouse.cpp
-C_INCLUDES = -I$(HOTHOUSE_DIR)/src/
-
 [stuff omitted...]
 ```
 
@@ -92,18 +101,26 @@ The problem is the value of `LIBDAISY_DIR`: '`libdaisy`' *should* be '`libDaisy`
 
 ### Temporary Workflow
 
-This bug will be fixed. I've already submitted a pull request to the Faust project. But until then ...
+This bug will likely be fixed. I've already submitted a pull request to the Faust project. But until then, you can override the value of LIBDAISY_DIR by setting an environment variable. Just to be thorough, consider overriding all of the default values in the Makefile, adjusting for where you cloned the HothouseExamples repo.
+
+#### macOS/Linux
 
 ```
-faust2hothouse 3-knob-test.dsp 
-Press ENTER when Hothouse Pedal is in DFU mode
+export LIBDAISY_DIR=~/GitHub/HothouseExamples/libDaisy
+export DAISYSP_DIR=~/GitHub/HothouseExamples/DaisySP
+export HOTHOUSE_DIR=~/GitHub/HothouseExamples
+```
+#### Windows
+
+```
+set LIBDAISY_DIR=%USERPROFILE%/GitHub/HothouseExamples/libDaisy
+set DAISYSP_DIR=%USERPROFILE%/GitHub/HothouseExamples/DaisySP
+set HOTHOUSE_DIR=%USERPROFILE%/GitHub/HothouseExamples
 ```
 
-At this point, the tool has created a C++ and Makefile in a subdirectory named '3-knob-test' and is waiting. This gives you time to fix the issue. Before pressing enter, go into the newly-created subdirectory and edit the Makefile to use the correct value of '`libDaisy`' (*NOT* '`libdaisy`') on the appropriate line.
+Once the environment variables are set, you can run `faust2hothouse 3-knob-test.dsp` as usual. This approach also gives you the flexibility to store your Faust code in a completely separate directory from HothouseExamples, as documented in the [`faust2hothouse` README](https://github.com/grame-cncm/faust/blob/master-dev/architecture/hothouse/README.md).
 
-Save the edit and press enter in the terminal window. 
-
-This will be unnecessary in the near future!
+This will (hopefully) be unnecessary in the near future!
 
 
 
