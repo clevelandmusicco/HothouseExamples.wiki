@@ -6,12 +6,13 @@ Wampler Pedals offers a course named [Build Digital Guitar Effects](https://www.
 
 This article is for people who have at least **watched all of the course content!** If you haven't done that yet, much of this page will seem like an information fire hose. If that's the case, go through the course and get familiar with the ecosystems before coming back here.
 
-In *Section 5 - Hardware Setup - Making It a Pedal*, students are presented with a BOM (Bill of materials), audio buffer schematics, breadboard wiring diagrams, and instructions for drilling and constructing an enclosure for a simple three-potentiometer pedal housing for the Daisy Seed. This is a useful exercise for the newbies because it engages the learner in the down-and-dirty details of how a digital pedal interfaces with the analogue signal world where it will live: your pedalboard!
+### So Why Is This Article Necessary?
 
-> [!TIP]
-> If we're all being honest, some of us are allergic to breadboards and morasses of hookup wire :wink: This is why the Hothouse was created in the first place. If you're an experienced builder and understand how DSP interfaces with analogue signals, or you just want to jump right into learning the DSP development workflow, the Hothouse might be more to your liking than the three-knob test harness built in the course.
->
-> Having said that, following along with the breadboard exercises and the test harness construction is a valuable educational experience for anyone who thinks digital pedals are some sort of voodoo magick. Both approaches get you to the same place: running your own DSP effects on your pedalboard!
+In *Section 5 - Hardware Setup - Making It a Pedal*, students are presented with a BOM (Bill of materials), audio buffer schematics, breadboard wiring diagrams, and instructions for drilling and constructing an enclosure for a simple three-potentiometer pedal housing for the Daisy Seed. This is a useful exercise for the newbies because it engages the learner in the down-and-dirty details of how a digital pedal interfaces with the analogue signal world where it will live: your pedalboard.
+
+But if we're honest, many of us are allergic to breadboards and morasses of hookup wire :wink: This is why the Hothouse was created in the first place. If you're an experienced builder and understand how DSP interfaces with analogue signals, or you just want to jump right into learning the DSP development workflow, the Hothouse might be more to your liking than the three-knob test harness built in the course.
+
+Having said that, following along with the breadboard exercises and the test harness construction is a valuable educational experience for anyone who thinks digital pedals are some sort of voodoo magick. Both approaches get you to the same place: running your own DSP effects in a pedal form factor.
 
 ### Enter The Hothouse
 
