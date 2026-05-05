@@ -21,7 +21,7 @@ git clone https://github.com/clevelandmusicco/HothouseExamples
 ```
 
 > [!NOTE]
-> If you cloned the repo at some point in the past (perhaps when you first became interested in the Hothouse), be sure to pull the latest code. It is an active code base often getting many commits each week. From the root directory:
+> If you cloned the repo at some point in the past (perhaps when you first became interested in the Hothouse), be sure to pull the latest code.
 >
 >```console
 >git pull
@@ -32,7 +32,6 @@ Init and build the [libDaisy](https://github.com/electro-smith/libDaisy.git) and
 ```console
 cd HothouseExamples
 git submodule update --init --recursive
-
 make -C libDaisy
 make -C DaisySP
 ```
