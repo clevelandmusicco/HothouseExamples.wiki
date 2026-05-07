@@ -15,6 +15,13 @@ Neither approach is better than the other; it just comes down to your preference
 
 ## Official Cleveland Music Co. examples
 
+### DSP Models Of Classic Analog Pedals
+
+* [**Amnesia Delay**](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/AmnesiaDelay) - A BBD-style delay loosely-modeled on the Electro-Harmonix Deluxe Memory Man.
+* [**EchoKing Tape Delay**](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/EchoKing) - A digital model of the Maestro Echoplex family of tape delay units. Three models are selectable: the EP-1 (tube, wonky vintage), the EP-2 (tube, classic warm), and the EP-3 (solid state, tight and focused). Obviously, this one implements a "pre-amp only" mode 🤓
+* [**Glowjob Photon Vibe**](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/GlowjobPhotonVibe) - A reasonably accurate model of the original Shin-ei Uni-Vibe -- the photocell phaser/chorus pedal made famous by Jimi Hendrix and Robin Trower. I might be more proud of the name than I am of the effect.
+* [**TriPhase Theorem**](https://github.com/clevelandmusicco/HothouseExamples/tree/main/src/TriPhaseTheorem) - Sorta authentic digital models of three iconic 1970s analog phase shifter pedals in a single effect, switchable in real time: EHX Small Stone, MXR Phase 90 (earlier script version) and the MXR Phase 45.
+
 ### Stereo Examples
 
 More coming soon ...
