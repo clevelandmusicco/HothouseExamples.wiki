@@ -186,7 +186,7 @@ The [Hothouse Flasher](https://clevelandmusicco.github.io/HothouseFlasher/) is t
 
 <img width="688" height="922" alt="image" src="https://github.com/user-attachments/assets/bde6a304-e13b-4b60-97fa-e7b434acf6f3" />  
 
-Just open the URL (https://clevelandmusicco.github.io/HothouseFlasher/) in a Chrome-based browser, give the browser permission to connect to the Daisy Seed, and follow the prompts. You'll be able to browse the available pre-compiled effects, select one, and the flash it. There's no need to download binaries from the HothouseExamples release page manually. Dead simple. 
+Just open the URL (https://clevelandmusicco.github.io/HothouseFlasher/) in a Chrome-based browser, give the browser permission to connect to the Daisy Seed, and follow the prompts. You'll be able to browse the available pre-compiled effects, select one, and then flash it. There's no need to download binaries from the HothouseExamples release page manually. Dead simple. 
 
 <img width="685" height="881" alt="image" src="https://github.com/user-attachments/assets/515c6ca1-5217-438d-87df-5c85c51dfa80" />  
 
