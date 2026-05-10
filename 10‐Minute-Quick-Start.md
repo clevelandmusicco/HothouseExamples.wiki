@@ -184,15 +184,15 @@ The tasks are the same across all of the Hothouse examples (defined in `src/EXAM
 
 The [Hothouse Flasher](https://clevelandmusicco.github.io/HothouseFlasher/) is the easiest way to get the latest pre-compiled example effects onto your Hothouse.
 
-<img width="688" height="922" alt="image" src="https://github.com/user-attachments/assets/bde6a304-e13b-4b60-97fa-e7b434acf6f3" />  
+<img width="707" height="911" alt="image" src="https://github.com/user-attachments/assets/d126a91e-a3b5-4e8b-b9ca-870e3e361906" />
 
 Just open the URL (https://clevelandmusicco.github.io/HothouseFlasher/) in a Chrome-based browser, give the browser permission to connect to the Daisy Seed, and follow the prompts. You'll be able to browse the available pre-compiled effects, select one, and then flash it. There's no need to download binaries from the HothouseExamples release page manually. Dead simple. 
 
-<img width="685" height="881" alt="image" src="https://github.com/user-attachments/assets/515c6ca1-5217-438d-87df-5c85c51dfa80" />  
+<img width="705" height="879" alt="image" src="https://github.com/user-attachments/assets/44b42edd-d074-469f-84df-8b05f64fb4fb" />
 
 When your flash succeeds, you'll be given a link to the effect's README and source code, and you're ready to rock. Checking out the README is highly-recommended before you start twisting knobs and twiddling bits.
 
-<img width="702" height="545" alt="image" src="https://github.com/user-attachments/assets/a802558a-e0e4-4f76-8846-d0b59f301f26" />  
+<img width="722" height="545" alt="image" src="https://github.com/user-attachments/assets/11099a6e-a8a9-4c29-8769-4adb09c2c0db" />
 
 <a name="dwp"/>
 
