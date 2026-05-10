@@ -1,7 +1,7 @@
 So, you've got your assembled Hothouse and you're raring to go. You've come to the right place. Let's do this.
 
 > [!TIP]
-> This quick start begins with the assumption most folks will want to eventually write their own effects code. If you don't want to do that (or if you're just impatient), you can skip to the last section on [**Using the Daisy Web Programmer**](#dwp).
+> This quick start begins with the assumption most folks will want to eventually write their own effects code. If you don't want to do that (or if you're just impatient), you can skip to the last section on [**Using the Hothouse Flasher**](#hothouse-flasher).
 
 ## Prerequisites
 
