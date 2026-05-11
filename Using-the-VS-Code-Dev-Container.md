@@ -31,7 +31,7 @@ code .
 
 When prompted, choose: "Reopen in Container." If VS Code does not prompt you automatically, open the Command Palette and run: "Dev Containers: Reopen in Container".
 
-The first build may take a while because the container downloads and installs the Arm embedded toolchain. After the container is created, it will initialize submodules and build `libDaisy` and `DaisySP` automatically (each time you spin it up).
+The first build may take a while because the container downloads and installs the Arm embedded toolchain. After the container is created, it will initialize submodules and build `libDaisy` and `DaisySP` automatically.
 
 ### Build examples
 
