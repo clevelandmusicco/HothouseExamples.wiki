@@ -29,19 +29,15 @@ int main() {
 
  while (true) {
    hw.DelayMs(10);
-   hw.CheckResetToBootloader(); // If left footswitch is held down for 2 seconds, reset the Daisy Seed
+   hw.CheckResetToBootloader(); // If BOTH footswitches are held down for 2 seconds, reset the Daisy Seed
  }
  return 0;
 }
 ```
-This code enables the following functionality: if the left foot switch (_FOOTSWITCH_1_) is held down for 2 seconds, the LEDs will alternately flash 3 times and the Daisy Seed will reset into flashable mode. At that point you can `make program-dfu` to flash the Daisy Seed, or use the [Daisy Web Programmer](https://electro-smith.github.io/Programmer/) with a precompiled binary.
+This code enables the following functionality: if BOTH foot switches are held down for 2 seconds, the LEDs will alternately flash 3 times and the Daisy Seed will reset into flashable mode. At that point you can `make program-dfu` to flash the Daisy Seed, or use the [Hothouse Flasher](https://clevelandmusicco.github.io/HothouseFlasher/).
 
 > [!TIP]
-> As of 24 Sep 2024, most of the examples in this repo already have this code baked in. This way, it's easy to try different examples without having to write your own code or press the buttons on the Daisy Seed. Just plug in your micro USB cable and leave the enclosure backing on!
->
-> ![reset-gif](https://github.com/user-attachments/assets/ecc2f62b-7adb-42c4-8da9-a02bfdb50be0)
-
-It's possible we'll add a dedicated hardware button somewhere on the Hothouse at a future date. For now, though, let us know how you get on with this approach.
+> Most of the examples in this repo already have this code baked in. This way, it's easy to try different examples without having to write your own code or press the buttons on the Daisy Seed.
 
 <a name="levels"/>
 
