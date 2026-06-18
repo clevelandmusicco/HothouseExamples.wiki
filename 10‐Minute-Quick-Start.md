@@ -115,14 +115,6 @@ make: *** [../../libDaisy/core/Makefile:345: program-dfu] Error 74
 
 Don't worry about `Error 74` ... it's normal 🤷🏼 
 
-> [!TIP]
-> Once you've flashed one of the examples in this repository, there is a way to put the Daisy Seed into flashable mode *without pressing the RESET and BOOT buttons on the Daisy Seed:* **HOLD DOWN THE LEFT FOOTSWITCH FOR 2 SECONDS**. The LEDs will alternately flash and the Daisy Seed will be ready to program with a new effect.
->
-> ![reset-gif](https://github.com/user-attachments/assets/ecc2f62b-7adb-42c4-8da9-a02bfdb50be0)  
-> *Don't be jealous of my limited edition knobbage* :wink:
->
-> Read more about this in the [FAQ section of the wiki](https://github.com/clevelandmusicco/HothouseExamples/wiki/Frequently-Asked-Questions#q-how-can-i-put-the-daisy-seed-into-flashable-dfu-mode-without-pressing-the-buttons-inside-the-hothouse).
-
 ### Flashing with a JTAG/SWD Debugger
 
 If you're using a [JTAG/SWD debugger](https://electro-smith.com/products/st-link-v3-mini-debugger) (**AND WE HIGHLY RECOMMEND YOU DO** if you're doing development work!) there's no need to enter flashable mode on the Daisy Seed. Plug a 9V center-negative power supply into the Hothouse's DC jack. Now, simply run this command with your debugger attached (again, from the `src/BasicTremolo` directory):
