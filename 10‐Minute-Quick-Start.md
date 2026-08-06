@@ -46,7 +46,7 @@ Building DaisySP-LGPL
 make: Leaving directory '/SOME_FILE_PATH/HothouseExamples/DaisySP'
 ```
 
-If the build fails, the Daisy toolchain is not setup properly on your computer. Go through the [toolchain setup](https://github.com/electro-smith/DaisyWiki/wiki/1.-Setting-Up-Your-Development-Environment) again and ensure you can build the [DaisyExamples](https://github.com/electro-smith/DaisyExamples) code examples before coming back here.
+If the build fails, it's usually because the Daisy toolchain is not setup properly on your computer. Go through the [toolchain setup](https://docs.daisy.audio/tutorials/cpp-dev-env/) again and ensure you can build the [DaisyExamples](https://github.com/electro-smith/DaisyExamples) code examples before coming back here.
 
 If everything builds successfully, you're ready to continue!
 
